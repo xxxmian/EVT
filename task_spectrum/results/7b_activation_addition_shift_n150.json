@@ -1,0 +1,120 @@
+{
+  "model": "chameleon-7b",
+  "mode": "shift",
+  "n_samples": 150,
+  "intervention_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.37333333333333335,
+      "correct": 56,
+      "n": 150
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.02,
+      "correct": 3,
+      "n": 150
+    },
+    "boolean_expressions": {
+      "accuracy": 0.35333333333333333,
+      "correct": 53,
+      "n": 150
+    },
+    "causal_judgement": {
+      "accuracy": 0.20666666666666667,
+      "correct": 31,
+      "n": 150
+    }
+  },
+  "conditions": [
+    {
+      "type": "addition",
+      "beta": 0.3,
+      "mode": "shift",
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.32666666666666666,
+          "correct": 49,
+          "n": 150
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.04,
+          "correct": 6,
+          "n": 150
+        },
+        "boolean_expressions": {
+          "accuracy": 0.30666666666666664,
+          "correct": 46,
+          "n": 150
+        },
+        "causal_judgement": {
+          "accuracy": 0.18,
+          "correct": 27,
+          "n": 150
+        }
+      }
+    },
+    {
+      "type": "addition",
+      "beta": 0.5,
+      "mode": "shift",
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.13333333333333333,
+          "correct": 20,
+          "n": 150
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.006666666666666667,
+          "correct": 1,
+          "n": 150
+        },
+        "boolean_expressions": {
+          "accuracy": 0.26,
+          "correct": 39,
+          "n": 150
+        },
+        "causal_judgement": {
+          "accuracy": 0.20666666666666667,
+          "correct": 31,
+          "n": 150
+        }
+      }
+    },
+    {
+      "type": "addition",
+      "beta": 1.0,
+      "mode": "shift",
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.2,
+          "correct": 30,
+          "n": 150
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 150
+        },
+        "boolean_expressions": {
+          "accuracy": 0.38,
+          "correct": 57,
+          "n": 150
+        },
+        "causal_judgement": {
+          "accuracy": 0.4666666666666667,
+          "correct": 70,
+          "n": 150
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "condition": "early",
+  "model": "Emu3-Chat",
+  "method": "per-layer DiffMean axes (v2)",
+  "axes_source": "./pilot/emu3/results/layer_axes.pt",
+  "target_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "description": "Remove per-layer text\u2194visual DiffMean axis from hidden states at layers [0, 1, 2, 3, 4, 5, 6, 7]",
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.0,
+      "n_examples": 250,
+      "n_correct": 0
+    },
+    "geometric_shapes": {
+      "group": "spatial",
+      "accuracy": 0.02,
+      "n_examples": 250,
+      "n_correct": 5
+    },
+    "tracking_shuffled_objects_three_objects": {
+      "group": "grayzone",
+      "accuracy": 0.116,
+      "n_examples": 250,
+      "n_correct": 29
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.1,
+      "n_examples": 250,
+      "n_correct": 25
+    },
+    "multistep_arithmetic_two": {
+      "group": "control",
+      "accuracy": 0.04,
+      "n_examples": 250,
+      "n_correct": 10
+    }
+  }
+}

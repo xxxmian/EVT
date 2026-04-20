@@ -1,0 +1,146 @@
+{
+  "model": "chameleon-7b",
+  "mode": "amplify",
+  "n_samples": 150,
+  "intervention_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.37333333333333335,
+      "correct": 56,
+      "n": 150
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.02,
+      "correct": 3,
+      "n": 150
+    },
+    "boolean_expressions": {
+      "accuracy": 0.35333333333333333,
+      "correct": 53,
+      "n": 150
+    },
+    "causal_judgement": {
+      "accuracy": 0.20666666666666667,
+      "correct": 31,
+      "n": 150
+    }
+  },
+  "conditions": [
+    {
+      "type": "removal",
+      "alpha": 1.0,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.15333333333333332,
+          "correct": 23,
+          "n": 150
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.02,
+          "correct": 3,
+          "n": 150
+        },
+        "boolean_expressions": {
+          "accuracy": 0.3333333333333333,
+          "correct": 50,
+          "n": 150
+        },
+        "causal_judgement": {
+          "accuracy": 0.22666666666666666,
+          "correct": 34,
+          "n": 150
+        }
+      }
+    },
+    {
+      "type": "addition",
+      "beta": 0.3,
+      "mode": "amplify",
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.22,
+          "correct": 33,
+          "n": 150
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.04666666666666667,
+          "correct": 7,
+          "n": 150
+        },
+        "boolean_expressions": {
+          "accuracy": 0.36,
+          "correct": 54,
+          "n": 150
+        },
+        "causal_judgement": {
+          "accuracy": 0.2,
+          "correct": 30,
+          "n": 150
+        }
+      }
+    },
+    {
+      "type": "addition",
+      "beta": 0.5,
+      "mode": "amplify",
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.06666666666666667,
+          "correct": 10,
+          "n": 150
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.006666666666666667,
+          "correct": 1,
+          "n": 150
+        },
+        "boolean_expressions": {
+          "accuracy": 0.21333333333333335,
+          "correct": 32,
+          "n": 150
+        },
+        "causal_judgement": {
+          "accuracy": 0.06666666666666667,
+          "correct": 10,
+          "n": 150
+        }
+      }
+    },
+    {
+      "type": "addition",
+      "beta": 1.0,
+      "mode": "amplify",
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 150
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 150
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 150
+        },
+        "causal_judgement": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "n": 150
+        }
+      }
+    }
+  ]
+}

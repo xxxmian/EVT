@@ -1,0 +1,247 @@
+{
+  "n_samples": 50,
+  "exp1_layer_scan": [
+    {
+      "condition": "baseline",
+      "layers": [],
+      "pct": 0,
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0,
+      "drop_bool": 0
+    },
+    {
+      "condition": "L0-7",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "pct": 16.666666666666664,
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "condition": "L0-11",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "pct": 25.0,
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "condition": "L0-15",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "pct": 33.33333333333333,
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "condition": "L0-23",
+      "layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "pct": 50.0,
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "condition": "L8-15",
+      "layers": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "pct": 16.666666666666664,
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "condition": "L16-23",
+      "layers": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "pct": 16.666666666666664,
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    }
+  ],
+  "exp2_subspace": [
+    {
+      "k": 0,
+      "method": "baseline",
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0,
+      "drop_bool": 0
+    },
+    {
+      "k": 1,
+      "method": "centroid",
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "k": 1,
+      "method": "pca_diff",
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "k": 5,
+      "method": "pca_diff",
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "k": 10,
+      "method": "pca_diff",
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "k": 20,
+      "method": "pca_diff",
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    },
+    {
+      "k": 50,
+      "method": "pca_diff",
+      "nav": 0.54,
+      "bool": 0.8,
+      "nav_nm": 0.0,
+      "bool_nm": 0.0,
+      "drop_nav": 0.0,
+      "drop_bool": 0.0
+    }
+  ],
+  "exp3_combined": {
+    "best_layers": "L0-7",
+    "best_k": 1,
+    "best_method": "centroid",
+    "nav": 0.54,
+    "bool": 0.8,
+    "drop_nav": 0.0,
+    "drop_bool": 0.0,
+    "dd": 0.0,
+    "dissociation": false
+  }
+}

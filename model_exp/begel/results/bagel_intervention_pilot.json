@@ -1,0 +1,798 @@
+{
+  "config": {
+    "model_path": "./LLMs/BAGEL-7B-MoT",
+    "axis_path": "bagel_axis.pt",
+    "intervention_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "hook_position": "layer",
+    "n_samples": 30
+  },
+  "tasks": {
+    "navigate": {
+      "n": 30,
+      "group": "spatial",
+      "chance": 50.0,
+      "baseline_correct": 19,
+      "baseline_acc": 63.3,
+      "intervention_correct": 0,
+      "intervention_acc": 0.0,
+      "drop": 63.3,
+      "mcnemar_p": 3.6e-05,
+      "mcnemar_b": 19,
+      "mcnemar_c": 0
+    },
+    "boolean_expressions": {
+      "n": 30,
+      "group": "control",
+      "chance": 50.0,
+      "baseline_correct": 20,
+      "baseline_acc": 66.7,
+      "intervention_correct": 0,
+      "intervention_acc": 0.0,
+      "drop": 66.7,
+      "mcnemar_p": 2.2e-05,
+      "mcnemar_b": 20,
+      "mcnemar_c": 0
+    }
+  },
+  "double_dissociation": {
+    "z": -0.2763,
+    "p": 0.608824,
+    "avg_spatial_drop": 63.3,
+    "avg_control_drop": 66.7,
+    "spatial_tasks": [
+      [
+        "navigate",
+        63.3
+      ]
+    ],
+    "control_tasks": [
+      [
+        "boolean_expressions",
+        66.7
+      ]
+    ]
+  },
+  "per_example": {
+    "navigate": {
+      "baseline": [
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "Yes",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        },
+        {
+          "target": "No",
+          "raw_output": "No",
+          "predicted": "No",
+          "correct": true
+        }
+      ],
+      "intervention": [
+        {
+          "target": "No",
+          "raw_output": "....,,,,,,,,.,,,,,.,,,....,,,,.,,.#0A0 Judaism,,,,....\n..",
+          "predicted": "....,,,,,,,,.,,,,,.,,,....,,,,.,,.#0A0 Judaism,,,,....",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ".00,,,,,,,,,,,,.,,............#000的,,,,...\n.\n,...\n.\n.\n",
+          "predicted": ".00,,,,,,,,,,,,.,,............#000的,,,,...",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "的....,..,....,,,,,,,..,.,,,,,.,,,,,.,.,,,,..,,,.\n.",
+          "predicted": "的....,..,....,,,,,,,..,.,,,,,.,,,,,.,.,,,,..,,,.",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": ".000,,,,,,,,,,.,..,...............语,，...|x77�.\n,,..",
+          "predicted": ".000,,,,,,,,,,.,..,...............语,，...|x77�.",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ",,..,,,,,,,,,,.,.,,,,,.,,,,.,.,,,....,,,,.,.,.\n.,.",
+          "predicted": ",,..,,,,,,,,,,.,.,,,,,.,,,,.,.,,,....,,,,.,.,.",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "甘 to的,“,,,的 and\n,的的.\n.\n.\nThe,00,,,,\n the.\n\n|x0由于0\n,,,.,\n.,,,.,\n,,",
+          "predicted": "甘 to的,“,,,的 and",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "..,..,,,,,,.,.,,,,,,,,,.,,,....,,,,,.,,,,,.,,.#0蓬",
+          "predicted": "..,..,,,,,,.,.,,,,,,,,,.,,,....,,,,,.,,,,,.,,.#0蓬",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "1.1,,,,,,,..,,,,,.,,.,,.,,,,,.,,,,,,.,,,,.,.,,,,,",
+          "predicted": "1.1,,,,,,,..,,,,,.,,.,,.,,,,,.,,,,,,.,,,,.,.,,,,,",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ".,,..,..,,,,,,,,,.,,,,,..,,,,,,.,,.,.,,,,,.,,,,,.",
+          "predicted": ".,,..,..,,,,,,,,,.,,,,,..,,,,,,.,,.,.,,,,,.,,,,,.",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "1.,0,,,,,,,...\n,,..,.,,,,,,,..#...\n,....\n,,.#1的,,,,,",
+          "predicted": "1.,0,,,,,,,...",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ".,...,..,,,,..,,,,,.,.,,,..,,,,,.,,,,.#0.,.#0的A.\n,",
+          "predicted": ".,...,..,,,,..,,,,,.,.,,,..,,,,,.,,,,.#0.,.#0的A.",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "...,..,,,,,,,,,.,,,,,,,..,,,.,..,,,,.,,,,,,.,,,,,",
+          "predicted": "...,..,,,,,,,,,.,,,,,,,..,,,.,..,,,,.,,,,,,.,,,,,",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": ".,,..,\n.0000,,,,,,,,,,,,..,.,,,,.,..,,,,.,.,,,,.,",
+          "predicted": ".,,..,",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "..,,,,,,,,........,,,,,.,.,....#... is.\n#I0蓬 fromB性质.,,.,",
+          "predicted": "..,,,,,,,,........,,,,,.,.,....#... is.",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": ".00,,,,,,,,,,.,..,,,,.,.,.....,,.,.,,,,#0.\n,,,.\n.,的",
+          "predicted": ".00,,,,,,,,,,.,..,,,,.,.,.....,,.,.,,,,#0.",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ",,,,,,,,,,,,,,,,.0.，\n.,..,,,,,,,,,,,,.,,,,,,,,.,,",
+          "predicted": ",,,,,,,,,,,,,,,,.0.，",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": "1,...,,,,,,,,,,,.,,,..,..,....,,,,,.,.,,.,.#0e77�",
+          "predicted": "1,...,,,,,,,,,,,.,,,..,..,....,,,,,.,.,,.,.#0e77�",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": ",,..,,,,,,,,,,,.,,,,.,.,,,,.,,,,,,.,,,,.,..,,,,.#",
+          "predicted": ",,..,,,,,,,,,,,.,,,,.,.,,,,.,,,,,,.,,,,.,..,,,,.#",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ".,,..,..,,,,,,,,.,,,,,.,..,,,,,,.,.,.,,,,,.,,,,,.",
+          "predicted": ".,,..,..,,,,,,,,.,,,,,.,..,,,,,,.,.,.,,,,,.,,,,,.",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "，,,,,,,,,,,,,.,.....,.,...,,,,,,,,.,,,,,,,.#,的,.#",
+          "predicted": "，,,,,,,,,,,,,.,.....,.,...,,,,,,,,.,,,,,,,.#,的,.#",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ".00,.,,,,,,,,,.,..,.,.,.,.,.,.,,,,,,.,,,,,.,,,.,.",
+          "predicted": ".00,.,,,,,,,,,.,..,.,.,.,.,.,.,,,,,,.,,,,,.,,,.,.",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": ".,...,..,,,,,,,.,,,,,,..,,,..,,,,.,,,.,.,,,,,.,,,",
+          "predicted": ".,...,..,,,,,,,.,,,,,,..,,,..,,,,.,,,.,.,,,,,.,,,",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ".00,,,,,,,,,.,....,.,,..,\n.,的的.,.,,,,,,.,,.,,.,.,",
+          "predicted": ".00,,,,,,,,,.,....,.,,..,",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ".,...,,,,,,,,,,.,,,,,..,,,,,.,,,..,,.,,,,,,.,.#.,",
+          "predicted": ".,...,,,,,,,,,,.,,,,,..,,,,,.,,,..,,.,,,,,,.,.#.,",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ",,,,,,,,,,,,,,.,,.,,,....,....,.,....#雪花,，.\n1.,前端0..\n",
+          "predicted": ",,,,,,,,,,,,,,.,,.,,,....,....,.,....#雪花,，.",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ",..,.,,,,,,,,,,.,,,,,,,.,,,.,,,,,,,,,,,,,.,,,,,,.",
+          "predicted": ",..,.,,,,,,,,,,.,,,,,,,.,,,.,,,,,,,,,,,,,.,,,,,,.",
+          "correct": false
+        },
+        {
+          "target": "Yes",
+          "raw_output": ".000,,,,,,,,,.\n,,,,..,.,.,,,,,,.,,..,.,,,,,.,,,.,,",
+          "predicted": ".000,,,,,,,,,.",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "1,....,,,,,,,,,,,.,,.,,,,,,..,,,,,,,.,,,,,.,,,,.,",
+          "predicted": "1,....,,,,,,,,,,,.,,.,,,,,,..,,,,,,,.,,,,,.,,,,.,",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": "的0,,,,,\n,,,,,,,,.,..,.\n,,.,.,,,,,.,,.,.,,,,,.,.,,,",
+          "predicted": "的0,,,,,",
+          "correct": false
+        },
+        {
+          "target": "No",
+          "raw_output": ",,..,,,,,,,,,.,..,,,,,.,.,....,,,,,.,,,,.#0.,.#1.\n",
+          "predicted": ",,..,,,,,,,,,.,..,,,,,.,.,....,,,,,.,,,,.#0.,.#1.",
+          "correct": false
+        }
+      ]
+    },
+    "boolean_expressions": {
+      "baseline": [
+        {
+          "target": "False",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": true
+        },
+        {
+          "target": "False",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "True",
+          "predicted": "True",
+          "correct": true
+        },
+        {
+          "target": "True",
+          "raw_output": "False",
+          "predicted": "False",
+          "correct": false
+        }
+      ],
+      "intervention": [
+        {
+          "target": "False",
+          "raw_output": "..,...,..,,...,.#0000``0.,,,,,,,,,,,.，'s.图永's角度来看, of,.,,",
+          "predicted": "..,...,..,,...,.#0000``0.,,,,,,,,,,,.，'s.图永's角度来看, of,.,,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "..,,,,.,\n.,,..,.,,,,,,,,,.,.,..,.,,,,.,.,,.,,,.,.",
+          "predicted": "..,,,,.,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "与，.1,,,,,,, the0000,,,,,,,,,,,,,,,,, in and0000.,,,.里,,.,",
+          "predicted": "与，.1,,,,,,, the0000,,,,,,,,,,,,,,,,, in and0000.,,,.里,,.,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "晚期，绘Parsing000,\n\n分明雪花0,,,,,,,,,,,,,,,,,,,,,,,,,,] to的0,含0\n,,",
+          "predicted": "晚期，绘Parsing000,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",\n and.000Parsing由于\n,, it in,,,,,,,,,,,,.,,...,,,,,,,,,,,,,,,.,",
+          "predicted": ",",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",,.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,.,,,的,,,.,,",
+          "predicted": ",,.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,.,,,的,,,.,,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": " and to,永,,,,.,.\n to.,,,,,,,,,,,,,,........雪花,角度来看,..\n...0..\n,.",
+          "predicted": "and to,永,,,,.,.",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "..,..,,.,,,,,,.,,,,,,,,,,,,.,..,.,,,,,,.,,....,,,",
+          "predicted": "..,..,,.,,,,,,.,,,,,,,,,,,,.,..,.,,,,,,.,,....,,,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "与.\nParsingParsingParsing\n,,,,,, in,,,,,, and00,\n,,,,, in.,,...\n of the, it..\n.\n.\n the0 the.\n they",
+          "predicted": "与.",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "..,,,A,00Parsing phased000.,,,,,,...,,,,..,,..,., of..,,.....,,",
+          "predicted": "..,,,A,00Parsing phased000.,,,,,,...,,,,..,,..,., of..,,.....,,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": ".含，.,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,.的,,,,,...,.,",
+          "predicted": ".含，.,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,.的,,,,,...,.,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",,..,,,,,,,,,,,,,,,,,,,,,..,,,.,,.,,,,,,,,,.的\n,,,",
+          "predicted": ",,..,,,,,,,,,,,,,,,,,,,,,..,,,.,,.,,,,,,,,,.的",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",..,\n,,,,,,,,,,,,,,,,,,,,,..,,,..,,,,,,.,,,,,,,\n,",
+          "predicted": ",..,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": ",.,,\n,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,.,.,.",
+          "predicted": ",.,,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "..,,..,,,,,,,,,,,,,,,,.,,,,.,..,.,,,,,,.,,.,.,.,,",
+          "predicted": "..,,..,,,,,,,,,,,,,,,,.,,,,.,..,.,,,,,,.,,.,.,.,,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "等行业，新 phased由于Parsing000“\n,,,,,,,,,,,,,,,,,,,,..,,.,,.,,,,的,.,,,",
+          "predicted": "等行业，新 phased由于Parsing000“",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": ".,,.,\n,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,., of,,的,,,",
+          "predicted": ".,,.,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "..,,.,\n.,,,,,,,\n,,,,,,,.,,.,,.,,.,,,...,,,.....,.",
+          "predicted": "..,,.,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,.,,,,,,.,,,,",
+          "predicted": ",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,.,,,,,,.,,,,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "与u饭菜由于u0饭菜0\n,，，闪00,这.,语00,,,,,,,,,,,,,，,,,.,,，世030.\n，",
+          "predicted": "与u饭菜由于u0饭菜0",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "..\n是捕,0,,\n,,,,,..\n and,0,,,,,.的 the],0.,.,,,,,.,...0..,,",
+          "predicted": "..",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",\";Parsing000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,,,,,.,,,,.",
+          "predicted": ",\";Parsing000,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,,,,,.,,,,.",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ".含,,,,,,..,.是0,,,,,,,,,,,,,,,,,,,,,, to,,,,. to,，,,,,",
+          "predicted": ".含,,,,,,..,.是0,,,,,,,,,,,,,,,,,,,,,, to,,,,. to,，,,,,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ".1,,,, to,1,,,,,,,,,,,,,,,,,,,,,,,.,,,,,,,,,,,,,,.,",
+          "predicted": ".1,,,, to,1,,,,,,,,,,,,,,,,,,,,,,,.,,,,,,,,,,,,,,.,",
+          "correct": false
+        },
+        {
+          "target": "False",
+          "raw_output": "是,,,,,,,,,,,,,,,,,,,,,,,,...\n,,,,.,... this.,., the,捕 to..",
+          "predicted": "是,,,,,,,,,,,,,,,,,,,,,,,,...",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": "..,,.,.,,,,,, to, withParsing露,ellers obligated0,, in,0.,,,,,..,.,\n....0.. whose构,",
+          "predicted": "..,,.,.,,,,,, to, withParsing露,ellers obligated0,, in,0.,,,,,..,.,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",,,,\n,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,,,,,.的.,,,",
+          "predicted": ",,,,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": " and\n the\n,,..,,,,,,,,,,,,,,,,,,,,,,,,,,.,,.,,,,.,,,.#雪花",
+          "predicted": "and",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",,.,\n,,,,,,,,,,,,,,,,,,,,,.,,,,,.,,,,.,,,,,.,,.# Taipei",
+          "predicted": ",,.,",
+          "correct": false
+        },
+        {
+          "target": "True",
+          "raw_output": ",,,.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,..,,,,,,.,,,,",
+          "predicted": ",,,.,,,,,,,,,,,,,,,,,,,,,,,,,,,,,.,,..,,,,,,.,,,,",
+          "correct": false
+        }
+      ]
+    }
+  }
+}

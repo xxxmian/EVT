@@ -1,0 +1,78 @@
+{
+  "model": "Liquid_V1_7B",
+  "n_samples": 250,
+  "intervention_layers": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "tasks": {
+    "navigate": {
+      "spatial_score": 5,
+      "short_name": "navigate",
+      "baseline_accuracy": 0.548,
+      "baseline_n": 250,
+      "early_accuracy": 0.452,
+      "early_n": 250,
+      "delta": -0.09600000000000003
+    },
+    "relative_position": {
+      "spatial_score": 4,
+      "short_name": "relative_pos",
+      "baseline_accuracy": 0.672,
+      "baseline_n": 250,
+      "early_accuracy": 0.592,
+      "early_n": 250,
+      "delta": -0.08000000000000007
+    },
+    "reasoning_about_colored_objects": {
+      "spatial_score": 3,
+      "short_name": "colored_obj",
+      "baseline_accuracy": 0.4493927125506073,
+      "baseline_n": 247,
+      "early_accuracy": 0.0,
+      "early_n": 247,
+      "delta": -0.4493927125506073
+    },
+    "temporal_simple": {
+      "spatial_score": 2,
+      "short_name": "temporal",
+      "baseline_accuracy": 0.8,
+      "baseline_n": 250,
+      "early_accuracy": 0.804,
+      "early_n": 250,
+      "delta": 0.0040000000000000036
+    },
+    "date_understanding": {
+      "spatial_score": 1.5,
+      "short_name": "date",
+      "baseline_accuracy": 0.31983805668016196,
+      "baseline_n": 247,
+      "early_accuracy": 0.0,
+      "early_n": 247,
+      "delta": -0.31983805668016196
+    },
+    "causal_judgement": {
+      "spatial_score": 1,
+      "short_name": "causal",
+      "baseline_accuracy": 0.5668449197860963,
+      "baseline_n": 187,
+      "early_accuracy": 0.5614973262032086,
+      "early_n": 187,
+      "delta": -0.005347593582887722
+    },
+    "boolean_expressions": {
+      "spatial_score": 0,
+      "short_name": "boolean",
+      "baseline_accuracy": 0.5425101214574899,
+      "baseline_n": 247,
+      "early_accuracy": 0.5668016194331984,
+      "early_n": 247,
+      "delta": 0.02429149797570851
+    }
+  }
+}

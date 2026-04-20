@@ -1,0 +1,51 @@
+{
+  "task": "navigate",
+  "prompt_fix": "Answer with Yes or No only",
+  "n_samples": 150,
+  "baseline": {
+    "accuracy": 0.7066666666666667,
+    "n": 150
+  },
+  "interventions": [
+    {
+      "block": "early",
+      "layers": [
+        0,
+        15
+      ],
+      "accuracy": 0.5733333333333334,
+      "delta": -0.1333333333333333
+    },
+    {
+      "block": "mid",
+      "layers": [
+        16,
+        31
+      ],
+      "accuracy": 0.5266666666666666,
+      "delta": -0.18000000000000005
+    },
+    {
+      "block": "late",
+      "layers": [
+        32,
+        47
+      ],
+      "accuracy": 0.4266666666666667,
+      "delta": -0.27999999999999997
+    },
+    {
+      "block": "final",
+      "layers": [
+        48,
+        63
+      ],
+      "accuracy": 0.7666666666666667,
+      "delta": 0.06000000000000005
+    }
+  ],
+  "random_early": {
+    "accuracy": 0.6733333333333333,
+    "delta": -0.033333333333333326
+  }
+}

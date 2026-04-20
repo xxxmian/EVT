@@ -1,0 +1,67 @@
+{
+  "condition": "early",
+  "target_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "n_samples": 250,
+  "model": "chameleon-30b",
+  "prompt": "3-shot",
+  "tasks": {
+    "navigate": {
+      "spatial_level": 5,
+      "accuracy": 0.58,
+      "n": 250,
+      "correct": 145,
+      "no_match": 0
+    },
+    "relative_position": {
+      "spatial_level": 4,
+      "accuracy": 0.628,
+      "n": 250,
+      "correct": 157,
+      "no_match": 0
+    },
+    "reasoning_about_colored_objects": {
+      "spatial_level": 3,
+      "accuracy": 0.4574898785425101,
+      "n": 247,
+      "correct": 113,
+      "no_match": 0
+    },
+    "temporal_simple": {
+      "spatial_level": 2,
+      "accuracy": 0.672,
+      "n": 250,
+      "correct": 168,
+      "no_match": 0
+    },
+    "date_understanding": {
+      "spatial_level": 1.5,
+      "accuracy": 0.4493927125506073,
+      "n": 247,
+      "correct": 111,
+      "no_match": 0
+    },
+    "causal_judgement": {
+      "spatial_level": 1,
+      "accuracy": 0.5882352941176471,
+      "n": 187,
+      "correct": 110,
+      "no_match": 0
+    },
+    "boolean_expressions": {
+      "spatial_level": 0,
+      "accuracy": 0.8218623481781376,
+      "n": 247,
+      "correct": 203,
+      "no_match": 0
+    }
+  }
+}

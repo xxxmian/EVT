@@ -1,0 +1,1752 @@
+[
+  {
+    "input": "Take 2 steps west. Take 4 steps west. Take 3 steps east. Take 2 steps east. Take 1 steps south. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: Take 1 step north",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 4 steps west.\nC: Take 3 steps east.\nD: Take 2 steps east.\nE: Take 1 step south.\nF: Take 1 step north.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps west.\nB: Take 4 steps west.\nC: Take 3 steps east.\nD: Take 2 steps east.\nE: Take 1 step south.\nF: Take 1 step north"
+  },
+  {
+    "input": "Take 5 steps east. Take 1 steps east. Take 2 steps east. Take 3 steps west. Take 2 steps south. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "What's your next step?",
+    "correct": false,
+    "gen_text": " Take 5 steps east.\nB: Take 1 step east.\nC: Take 2 steps east.\nD: Take 3 steps west.\nE: Take 2 steps south.\nF: Take 2 steps north.\nG: What direction is your final position from the starting point?\n\nI'll give you a hint: it's not the same as the starting point.\n\nWhat's your next step?"
+  },
+  {
+    "input": "Take 2 steps north. Take 2 steps south. Take 4 steps east. Take 5 steps north. Take 2 steps east. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: Take 5 steps south",
+    "correct": false,
+    "gen_text": " Take 2 steps north.\nB: Take 2 steps south.\nC: Take 4 steps east.\nD: Take 5 steps north.\nE: Take 2 steps east.\nF: Take 5 steps south.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps north.\nB: Take 2 steps south.\nC: Take 4 steps east.\nD: Take 5 steps north.\nE: Take 2 steps east.\nF: Take 5 steps south"
+  },
+  {
+    "input": "Take 3 steps west. Take 5 steps north. Take 1 steps south. Take 3 steps west. Take 4 steps south. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "L: We are 4 steps west",
+    "correct": true,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps west.\nC: We take 5 steps north.\nD: We take 1 step south.\nE: We take 3 steps west.\nF: We take 4 steps south.\nG: We take 4 steps west.\nH: We are at the final position.\nI: We are 4 steps south of the starting point.\nJ: We are 3 steps west of the starting point.\nK: We are 1 step south of the starting point.\nL: We are 4 steps west"
+  },
+  {
+    "input": "Take 2 steps east. Take 3 steps north. Take 4 steps south. Take 2 steps west. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "D: 2, 3, 4,",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 3 steps north.\nC: Take 4 steps south.\nD: Take 2 steps west.\nE: Take 5 steps south.\nF: Your final position.\n\nWhat is the correct order of steps to reach your final position?\n\nA: 2, 3, 4, 2, 5\nB: 2, 3, 4, 2, 5\nC: 2, 3, 4, 2, 5\nD: 2, 3, 4,"
+  },
+  {
+    "input": "Take 1 steps east. Take 1 steps east. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step east.\nB: Take 1 step east.\nC: Take 5 steps east.\nD: Take 1 step east.\nE: Take 1 step east.\nF: Take 5 steps east.\nG: Take 1 step east.\nH: Take 1 step east.\nI: Take 5 steps east.\nJ: Take 1 step east.\nK: Take 1 step east.\nL: Take 5 steps east.\nM: Take 1 step east.\nN: Take 1 step east.\nO: Take "
+  },
+  {
+    "input": "Take 4 steps north. Take 3 steps east. Take 4 steps south. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: Your final position is 4 steps north",
+    "correct": false,
+    "gen_text": " First, take 4 steps north.\nB: Then, take 3 steps east.\nC: Next, take 4 steps south.\nD: Finally, take 1 step west.\nWhat direction is your final position from the starting point?\nA: Your final position is 4 steps north of the starting point.\nB: Your final position is 3 steps east of the starting point.\nC: Your final position is 4 steps south of the starting point.\nD: Your final position is 1 step west of the starting point.\nE: Your final position is 4 steps north"
+  },
+  {
+    "input": "Take 3 steps east. Take 2 steps south. Take 4 steps north. Take 1 steps north. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "A: Yes, this",
+    "correct": false,
+    "gen_text": " We start by taking 3 steps east. This brings us to a position 3 steps east of the starting point.\nB: Next, we take 2 steps south. This brings us to a position 2 steps south of the starting point.\nC: Then, we take 4 steps north. This brings us to a position 4 steps north of the starting point.\nD: Finally, we take 1 step north. This brings us back to the starting point.\nE: So, our final position is the same as the starting point.\n\nIs this correct?\n\nA: Yes, this"
+  },
+  {
+    "input": "Take 2 steps south. Take 1 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps south.\nB: Take 1 step north.\nC: Take 2 steps north.\nD: Take 1 step south.\nE: Take 2 steps south.\nF: Take 1 step north.\nG: Take 2 steps north.\nH: Take 1 step south.\nI: Take 2 steps south.\nJ: Take 1 step north.\nK: Take 2 steps north.\nL: Take 1 step south.\nM: Take 2 steps south.\nN: Take 1 step north.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps east. Take 2 steps east. Take 5 steps east. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps east.\nC: We take 2 steps east.\nD: We take 5 steps east.\nE: We take 5 steps east.\nF: We are at the final position.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 3 steps north. Take 2 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 3 steps north.\nB: Take 2 steps north.\nC: Take 2 steps north.\nD: Take 1 step north.\nE: Take 1 step south.\nF: Take 1 step east.\nG: Take 1 step west.\nH: Take 1 step northeast.\nI: Take 1 step southeast.\nJ: Take 1 step southwest.\nK: Take 1 step northwest.\nL: Take 1 step northeast.\nM: Take 1 step southeast.\nN: Take 1 step southwest.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps west. Take 2 steps west. Take 5 steps west. Take 4 steps west. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps west.\nC: We take 2 steps west.\nD: We take 5 steps west.\nE: We take 4 steps west.\nF: We take 4 steps west.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 5 steps west. Take 5 steps east. Take 2 steps west. Take 5 steps south. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "G: We are now 3 steps",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps west, so we are now 5 steps away from the starting point.\nC: We take 5 steps east, so we are now back at the starting point.\nD: We take 2 steps west, so we are now 3 steps away from the starting point.\nE: We take 5 steps south, so we are now 5 steps away from the starting point.\nF: We take 2 steps east, so we are now 3 steps away from the starting point.\nG: We are now 3 steps"
+  },
+  {
+    "input": "Take 1 steps north. Take 1 steps south. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 1 step south.\nC: Take 3 steps east.\nD: Take 1 step north.\nE: Take 1 step south.\nF: Take 3 steps east.\nG: Take 1 step north.\nH: Take 1 step south.\nI: Take 3 steps east.\nJ: Take 1 step north.\nK: Take 1 step south.\nL: Take 3 steps east.\nM: Take 1 step north.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps east. Take 4 steps west. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O:",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 4 steps west.\nC: Take 3 steps west.\nD: Take 1 step east.\nE: Take 2 steps west.\nF: Take 3 steps east.\nG: Take 4 steps west.\nH: Take 5 steps west.\nI: Take 6 steps west.\nJ: Take 7 steps west.\nK: Take 8 steps west.\nL: Take 9 steps west.\nM: Take 10 steps west.\nN: Take 11 steps west.\nO:"
+  },
+  {
+    "input": "Take 3 steps north. Take 5 steps south. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "A: We are at the final",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps north.\nC: We take 5 steps south.\nD: We take 1 step north.\nE: We are at the final position.\n\nWhat is the correct answer?\n\nA: We are at the final position.\n\nExplanation:\n\nWe start at the starting point.\nWe take 3 steps north.\nWe take 5 steps south.\nWe take 1 step north.\nWe are at the final position.\n\nTherefore, the correct answer is A: We are at the final"
+  },
+  {
+    "input": "Take 2 steps west. Take 5 steps west. Take 4 steps west. Take 5 steps east. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps west.\nC: We take 5 steps west.\nD: We take 4 steps west.\nE: We take 5 steps east.\nF: We take 5 steps west.\nG: We are at the final position.\nH: We are 5 steps west of the starting point.\nI: We are 5 steps east of the starting point.\nJ: We are 4 steps west of the starting point.\nK: We are 2 steps west of the starting point.\nL: We are"
+  },
+  {
+    "input": "Take 5 steps east. Take 4 steps east. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: Your final position is the same as the starting point",
+    "correct": false,
+    "gen_text": " Take 5 steps east.\nB: Take 4 steps east.\nC: Take 4 steps west.\nD: Take 5 steps west.\nE: Your final position is the same as the starting point.\n\nWhat is the correct answer?\n\nA: Take 5 steps east.\nB: Take 4 steps east.\nC: Take 4 steps west.\nD: Take 5 steps west.\nE: Your final position is the same as the starting point.\n\nThe correct answer is E: Your final position is the same as the starting point.\n\nEx"
+  },
+  {
+    "input": "Take 3 steps south. Take 2 steps east. Take 3 steps west. Take 4 steps west. Take 5 steps south. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "F: We take 5 steps south, which means we end up at (3,-4",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps south, which means we end up at (3,0).\nC: We take 2 steps east, which means we end up at (3,2).\nD: We take 3 steps west, which means we end up at (3,-1).\nE: We take 4 steps west, which means we end up at (3,-5).\nF: We take 5 steps south, which means we end up at (3,-4"
+  },
+  {
+    "input": "Take 2 steps north. Take 1 steps south. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps north.\nB: Take 1 step south.\nC: Take 1 step north.\nD: Take 2 steps north.\nE: Take 1 step south.\nF: Take 1 step north.\nG: Take 2 steps north.\nH: Take 1 step south.\nI: Take 1 step north.\nJ: Take 2 steps north.\nK: Take 1 step south.\nL: Take 1 step north.\nM: Take 2 steps north.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps north. Take 1 steps south. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps north.\nB: Take 1 step south.\nC: Take 2 steps south.\nD: Take 1 step north.\nE: Take 2 steps north.\nF: Take 1 step south.\nG: Take 2 steps south.\nH: Take 1 step north.\nI: Take 2 steps north.\nJ: Take 1 step south.\nK: Take 2 steps south.\nL: Take 1 step north.\nM: Take 2 steps north.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps east. Take 2 steps north. Take 2 steps south. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "E",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 2 steps north.\nC: Take 2 steps south.\nD: Take 3 steps west.\nE: Final position.\n\nWhat is the correct answer?\n\nA: The correct answer is E. The final position is east of the starting point.\n\nExplanation:\n\n1. Take 2 steps east: This moves the person 2 steps to the east.\n2. Take 2 steps north: This moves the person 2 steps to the north.\n3. Take 2 steps south: This moves the person "
+  },
+  {
+    "input": "Take 3 steps west. Take 5 steps west. Take 2 steps north. Take 5 steps south. Take 5 steps north. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: Take 2 steps south",
+    "correct": false,
+    "gen_text": " Take 3 steps west.\nB: Take 5 steps west.\nC: Take 2 steps north.\nD: Take 5 steps south.\nE: Take 5 steps north.\nF: Take 2 steps south.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 3 steps west.\nB: Take 5 steps west.\nC: Take 2 steps north.\nD: Take 5 steps south.\nE: Take 5 steps north.\nF: Take 2 steps south"
+  },
+  {
+    "input": "Take 1 steps north. Take 3 steps west. Take 4 steps east. Take 4 steps west. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "G: We take three steps east, which is 3 units in the",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take one step north, which is 1 unit in the positive y direction.\nC: We take three steps west, which is 3 units in the negative x direction.\nD: We take four steps east, which is 4 units in the positive x direction.\nE: We take three steps east, which is 3 units in the positive y direction.\nF: We take four steps west, which is 4 units in the negative x direction.\nG: We take three steps east, which is 3 units in the"
+  },
+  {
+    "input": "Take 2 steps north. Take 2 steps east. Take 5 steps east. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E) None of the above",
+    "correct": false,
+    "gen_text": " Take 2 steps north.\nB: Take 2 steps east.\nC: Take 5 steps east.\nD: Take 2 steps south.\nE: Final position.\n\nWhat is the final position from the starting point?\n\nA) North\nB) East\nC) South\nD) West\nE) None of the above\n\nAnswer: E) None of the above\n\nExplanation:\n\nThe steps taken are:\n\n1. Take 2 steps north.\n2. Take 2 steps east.\n3. Take 5 steps east.\n4"
+  },
+  {
+    "input": "Take 2 steps east. Take 2 steps west. Take 4 steps south. Take 1 steps east. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E: Your final position is to the west",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 2 steps west.\nC: Take 4 steps south.\nD: Take 1 step east.\nE: Take 1 step west.\nF: Your final position.\n\nWhat is the correct answer?\n\nA: Your final position is to the east of the starting point.\nB: Your final position is to the west of the starting point.\nC: Your final position is to the south of the starting point.\nD: Your final position is to the east of the starting point.\nE: Your final position is to the west"
+  },
+  {
+    "input": "Take 3 steps north. Take 4 steps north. Take 2 steps east. Take 5 steps south. Take 2 steps west. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "The final position is 4 steps south of the starting point",
+    "correct": true,
+    "gen_text": " Take 3 steps north.\nB: Take 4 steps north.\nC: Take 2 steps east.\nD: Take 5 steps south.\nE: Take 2 steps west.\nF: Take 4 steps south.\nG: What direction is your final position from the starting point?\n\nAnswer: The final position is 4 steps south of the starting point.\n\nExplanation:\n\n1. Take 3 steps north: This moves the position 3 steps north of the starting point.\n2. Take 4 steps north: This moves the position 4 steps north"
+  },
+  {
+    "input": "Take 3 steps west. Take 1 steps west. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: I take 1 step west, so I am now 2",
+    "correct": true,
+    "gen_text": " I take 3 steps west, so I am now 3 steps west of the starting point.\nB: I take 1 step west, so I am now 2 steps west of the starting point.\nC: I take 1 step east, so I am now 1 step east of the starting point.\nD: I take 1 step west, so I am now 2 steps west of the starting point.\nE: I take 1 step east, so I am now 1 step east of the starting point.\nF: I take 1 step west, so I am now 2"
+  },
+  {
+    "input": "Take 2 steps east. Take 5 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 5 steps east.\nC: Take 2 steps east.\nD: Take 5 steps east.\nE: Take 2 steps east.\nF: Take 5 steps east.\nG: Take 2 steps east.\nH: Take 5 steps east.\nI: Take 2 steps east.\nJ: Take 5 steps east.\nK: Take 2 steps east.\nL: Take 5 steps east.\nM: Take 2 steps east.\nN: Take 5 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps west. Take 5 steps east. Take 4 steps west. Take 4 steps west. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M: We took",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps west.\nC: We take 5 steps east.\nD: We take 4 steps west.\nE: We take 4 steps west.\nF: We take 3 steps west.\nG: We are now at the final position.\nH: What direction is our final position from the starting point?\nI: We started at the starting point.\nJ: We took 2 steps west.\nK: We took 5 steps east.\nL: We took 4 steps west.\nM: We took "
+  },
+  {
+    "input": "Take 1 steps north. Take 3 steps south. Take 4 steps south. Take 1 steps north. Take 5 steps north. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "M: We",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step north.\nC: We take three steps south.\nD: We take four steps south.\nE: We take one step north.\nF: We take five steps north.\nG: We take four steps south.\nH: We are at the final position.\nI: What direction is our final position from the starting point?\nJ: We are four steps south of the starting point.\nK: We are one step north of the starting point.\nL: We are five steps north of the starting point.\nM: We"
+  },
+  {
+    "input": "Take 4 steps west. Take 4 steps east. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "D) Your final position is 5 steps south of the starting point",
+    "correct": true,
+    "gen_text": " Take 4 steps west.\nB: Take 4 steps east.\nC: Take 5 steps south.\nD: Your final position is 5 steps south of the starting point.\n\nWhat is the correct answer?\n\nA) 4 steps west\nB) 4 steps east\nC) 5 steps south\nD) Your final position is 5 steps south of the starting point\n\nAnswer: D) Your final position is 5 steps south of the starting point.\n\nExplanation:\n\n1. Take 4 steps west: This moves you 4 steps to the"
+  },
+  {
+    "input": "Take 5 steps east. Take 4 steps west. Take 4 steps north. Take 4 steps south. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F:",
+    "correct": false,
+    "gen_text": " Take 5 steps east.\nB: Take 4 steps west.\nC: Take 4 steps north.\nD: Take 4 steps south.\nE: Take 2 steps east.\nF: Your final position.\n\nWhat is the correct order of steps to reach your final position?\n\nA: E, B, C, D, F\nB: E, D, C, B, F\nC: E, D, C, B, F\nD: E, D, C, B, F\nE: E, D, C, B, F\nF:"
+  },
+  {
+    "input": "Take 1 steps south. Take 1 steps north. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step south.\nB: Take 1 step north.\nC: Take 2 steps west.\nD: Take 1 step south.\nE: Take 1 step north.\nF: Take 2 steps west.\nG: Take 1 step south.\nH: Take 1 step north.\nI: Take 2 steps west.\nJ: Take 1 step south.\nK: Take 1 step north.\nL: Take 2 steps west.\nM: Take 1 step south.\nN: Take 1 step north.\nO: Take "
+  },
+  {
+    "input": "Take 4 steps south. Take 5 steps south. Take 3 steps north. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "G: We are 5 steps south of the starting point",
+    "correct": true,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps south, so we are now 4 steps south of the starting point.\nC: We take 5 steps south, so we are now 9 steps south of the starting point.\nD: We take 3 steps north, so we are now 6 steps north of the starting point.\nE: We take 1 step south, so we are now 5 steps south of the starting point.\nF: We are now 5 steps south of the starting point.\nG: We are 5 steps south of the starting point."
+  },
+  {
+    "input": "Take 4 steps east. Take 2 steps east. Take 1 steps south. Take 4 steps south. Take 5 steps north. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "1. We start at the starting point",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps east.\nC: We take 2 steps east.\nD: We take 1 step south.\nE: We take 4 steps south.\nF: We take 5 steps north.\nG: We take 2 steps east.\nH: We are at the final position.\n\nWhat is the final position from the starting point?\n\nA: The final position is 5 steps east and 2 steps north of the starting point.\n\nExplanation:\n\n1. We start at the starting point."
+  },
+  {
+    "input": "Take 4 steps east. Take 3 steps west. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take -",
+    "correct": false,
+    "gen_text": " Take 4 steps east.\nB: Take 3 steps west.\nC: Take 2 steps west.\nD: Take 1 step east.\nE: Take 1 step west.\nF: Take 0 steps.\nG: Take -1 step.\nH: Take -2 steps.\nI: Take -3 steps.\nJ: Take -4 steps.\nK: Take -5 steps.\nL: Take -6 steps.\nM: Take -7 steps.\nN: Take -8 steps.\nO: Take -"
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps north. Take 3 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "G: We are now at the point (8,6)",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps north, which means we move 4 units to the right.\nC: We take 3 steps north, which means we move 3 units to the right.\nD: We are now at the point (4,3).\nE: We take 4 steps north, which means we move 4 units to the right.\nF: We take 3 steps north, which means we move 3 units to the right.\nG: We are now at the point (8,6)."
+  },
+  {
+    "input": "Take 3 steps west. Take 3 steps north. Take 3 steps west. Take 3 steps south. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "H: Therefore, my final position is",
+    "correct": false,
+    "gen_text": " I'll start by taking 3 steps west.\nB: Then I'll take 3 steps north.\nC: Next, I'll take 3 steps west.\nD: Finally, I'll take 3 steps south.\nE: So, my final position is 3 steps west, 3 steps north, 3 steps west, 3 steps south, and 3 steps east.\nF: That's a total of 15 steps.\nG: My final position is 15 steps away from the starting point.\nH: Therefore, my final position is "
+  },
+  {
+    "input": "Take 2 steps east. Take 5 steps south. Take 5 steps north. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: We are now at (4,-2), which is 4 steps east and 2 steps",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take 2 steps east, so we are now at (2,0).\nC: We take 5 steps south, so we are now at (2,-5).\nD: We take 5 steps north, so we are now at (2,-2).\nE: We take 2 steps east, so we are now at (4,-2).\nF: We are now at (4,-2), which is 4 steps east and 2 steps"
+  },
+  {
+    "input": "Take 3 steps east. Take 2 steps west. Take 4 steps east. Take 3 steps east. Take 4 steps west. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps east.\nC: We take 2 steps west.\nD: We take 4 steps east.\nE: We take 3 steps east.\nF: We take 4 steps west.\nG: We take 5 steps west.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 3 steps east. Take 3 steps north. Take 3 steps north. Take 5 steps south. Take 2 steps north. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "G: We",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps east, so we end up at (3,0).\nC: We take 3 steps north, so we end up at (3,3).\nD: We take 5 steps south, so we end up at (3,-2).\nE: We take 2 steps north, so we end up at (3,1).\nF: We take 3 steps south, so we end up at (3,-3).\nG: We"
+  },
+  {
+    "input": "Take 1 steps north. Take 1 steps north. Take 4 steps south. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "G: We take one step north,",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take one step north, so we are now at (1,0).\nC: We take one step north, so we are now at (2,0).\nD: We take four steps south, so we are now at (-2,0).\nE: We take four steps north, so we are now at (-1,0).\nF: We take one step north, so we are now at (0,0).\nG: We take one step north,"
+  },
+  {
+    "input": "Take 4 steps east. Take 2 steps west. Take 2 steps west. Take 4 steps north. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: Therefore, our",
+    "correct": false,
+    "gen_text": " First, we take 4 steps east. This brings us to a position 4 steps east of the starting point.\nB: Next, we take 2 steps west. This brings us back to a position 2 steps west of the starting point.\nC: Then, we take 2 steps west again. This brings us back to the starting point.\nD: Finally, we take 4 steps north. This brings us to a position 4 steps north of the starting point.\nE: Now, we take 3 steps south. This brings us back to the starting point.\nF: Therefore, our"
+  },
+  {
+    "input": "Take 1 steps north. Take 5 steps south. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "A: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 1 step north.\nC: We take 5 steps south.\nD: We take 1 step south.\nE: We are at the final position.\n\nWhat is the correct answer?\n\nA: We are at the final position.\n\nExplanation:\nWe start at the starting point.\nWe take 1 step north.\nWe take 5 steps south.\nWe take 1 step south.\nWe are at the final position.\n\nTherefore, the correct answer is A: We are at the final position"
+  },
+  {
+    "input": "Take 3 steps south. Take 1 steps north. Take 1 steps north. Take 3 steps south. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "M: We take 1 step north",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps south.\nC: We take 1 step north.\nD: We take 1 step north.\nE: We take 3 steps south.\nF: We take 1 step north.\nG: We take 1 step north.\nH: We take 3 steps south.\nI: We take 1 step north.\nJ: We take 1 step north.\nK: We take 3 steps south.\nL: We take 1 step north.\nM: We take 1 step north.\n"
+  },
+  {
+    "input": "Take 4 steps east. Take 2 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: I take 2 steps east, so I am now",
+    "correct": true,
+    "gen_text": " I take 4 steps east, so I am now 4 steps east of the starting point.\nB: I take 2 steps east, so I am now 6 steps east of the starting point.\nC: I take 2 steps east, so I am now 8 steps east of the starting point.\nD: I take 2 steps east, so I am now 10 steps east of the starting point.\nE: I take 2 steps east, so I am now 12 steps east of the starting point.\nF: I take 2 steps east, so I am now"
+  },
+  {
+    "input": "Take 2 steps east. Take 5 steps west. Take 5 steps east. Take 4 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "Is this correct?",
+    "correct": false,
+    "gen_text": " You take 2 steps east, so you are now 2 steps east of the starting point.\nB: You take 5 steps west, so you are now 5 steps west of the starting point.\nC: You take 5 steps east, so you are now 5 steps east of the starting point again.\nD: You take 4 steps east, so you are now 4 steps east of the starting point.\nE: You are now 4 steps east of the starting point.\nTherefore, your final position is 4 steps east of the starting point.\n\nIs this correct?"
+  },
+  {
+    "input": "Take 2 steps east. Take 3 steps west. Take 4 steps west. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "E: Your final position is the same as your starting position",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 3 steps west.\nC: Take 4 steps west.\nD: Take 5 steps west.\nE: Your final position is the same as your starting position.\n\nWhat is the correct answer?\n\nA: Take 2 steps east.\nB: Take 3 steps west.\nC: Take 4 steps west.\nD: Take 5 steps west.\nE: Your final position is the same as your starting position.\n\nThe correct answer is E: Your final position is the same as your starting position.\n\nEx"
+  },
+  {
+    "input": "Take 3 steps north. Take 2 steps north. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "I hope this helps! Let me know if you have any other questions",
+    "correct": false,
+    "gen_text": " First, take 3 steps north. This will bring you to a point 3 steps north of the starting point.\nB: Next, take 2 steps north. This will bring you to a point 5 steps north of the starting point.\nC: Finally, take 4 steps south. This will bring you to a point 1 step south of the starting point.\nSo, your final position is 1 step south of the starting point.\n\nTherefore, the direction from the starting point is south.\n\nI hope this helps! Let me know if you have any other questions."
+  },
+  {
+    "input": "Take 3 steps east. Take 4 steps east. Take 4 steps east. Take 4 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: You take 2 steps east, so you are",
+    "correct": true,
+    "gen_text": " You take 3 steps east, so you are now 3 steps east of the starting point.\nB: You take 4 steps east, so you are now 7 steps east of the starting point.\nC: You take 4 steps east, so you are now 11 steps east of the starting point.\nD: You take 2 steps east, so you are now 13 steps east of the starting point.\nE: You take 2 steps east, so you are now 11 steps east of the starting point.\nF: You take 2 steps east, so you are"
+  },
+  {
+    "input": "Take 1 steps north. Take 2 steps north. Take 5 steps north. Take 5 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 2 steps north.\nC: Take 5 steps north.\nD: Take 5 steps north.\nE: Take 1 step north.\nF: Take 2 steps north.\nG: Take 5 steps north.\nH: Take 5 steps north.\nI: Take 1 step north.\nJ: Take 2 steps north.\nK: Take 5 steps north.\nL: Take 5 steps north.\nM: Take 1 step north.\nN: Take 2 steps north.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps south. Take 2 steps north. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps south.\nB: Take 2 steps north.\nC: Take 1 step east.\nD: Take 1 step west.\nE: Take 1 step north.\nF: Take 1 step south.\nG: Take 1 step east.\nH: Take 1 step west.\nI: Take 1 step north.\nJ: Take 1 step south.\nK: Take 1 step east.\nL: Take 1 step west.\nM: Take 1 step north.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps east. Take 4 steps west. Take 3 steps east. Take 1 steps west. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M:",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps east.\nC: We take 4 steps west.\nD: We take 3 steps east.\nE: We take 1 step west.\nF: We take 5 steps west.\nG: We are at the final position.\nH: We have taken a total of 10 steps.\nI: We have taken 5 steps west.\nJ: We have taken 5 steps east.\nK: We have taken 5 steps west.\nL: We have taken 5 steps east.\nM:"
+  },
+  {
+    "input": "Take 2 steps west. Take 2 steps west. Take 5 steps east. Take 2 steps south. Take 1 steps west. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "L: We are 2 steps",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps west.\nC: We take 2 steps west again.\nD: We take 5 steps east.\nE: We take 2 steps south.\nF: We take 1 step west.\nG: We take 4 steps south.\nH: We are at the final position.\nI: We are 4 steps south of the starting point.\nJ: We are 1 step west of the starting point.\nK: We are 5 steps east of the starting point.\nL: We are 2 steps"
+  },
+  {
+    "input": "Take 3 steps south. Take 3 steps west. Take 1 steps west. Take 3 steps north. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "B",
+    "correct": false,
+    "gen_text": " First, take 3 steps south.\nB: Then, take 3 steps west.\nC: Next, take 1 step west.\nD: Finally, take 3 steps north.\nE: What direction is your final position from the starting point?\n\nA: First, take 3 steps south.\nB: Then, take 3 steps west.\nC: Next, take 1 step west.\nD: Finally, take 3 steps north.\nE: What direction is your final position from the starting point?\n\nA: First, take 3 steps south.\nB"
+  },
+  {
+    "input": "Take 5 steps west. Take 3 steps east. Take 1 steps west. Take 2 steps east. Take 3 steps east. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "G: We take",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps west, so we are now 5 steps away from the starting point.\nC: We take 3 steps east, so we are now 2 steps away from the starting point.\nD: We take 1 step west, so we are now 1 step away from the starting point.\nE: We take 2 steps east, so we are now 3 steps away from the starting point.\nF: We take 1 step west, so we are now 2 steps away from the starting point.\nG: We take "
+  },
+  {
+    "input": "Take 1 steps west. Take 4 steps east. Take 5 steps east. Take 5 steps west. Take 4 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "N: We took",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step west.\nC: We take four steps east.\nD: We take five steps east.\nE: We take five steps west.\nF: We take four steps east.\nG: We are now at the final position.\nH: What direction is our final position from the starting point?\nI: We started at the starting point.\nJ: We took one step west.\nK: We took four steps east.\nL: We took five steps east.\nM: We took five steps west.\nN: We took"
+  },
+  {
+    "input": "Take 5 steps north. Take 5 steps south. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "F: I take 2 steps south, so I am now 3",
+    "correct": true,
+    "gen_text": " I take 5 steps north, so I am now 5 steps away from the starting point.\nB: I take 5 steps south, so I am now 5 steps away from the starting point.\nC: I take 2 steps south, so I am now 3 steps away from the starting point.\nD: I take 2 steps south, so I am now 3 steps away from the starting point.\nE: I take 2 steps south, so I am now 3 steps away from the starting point.\nF: I take 2 steps south, so I am now 3"
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps west. Take 5 steps west. Take 5 steps west. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "E: We take 5 steps west, which means we move 5 units down. Our new position",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps north, which means we move 4 units to the right. Our new position is (4,0).\nC: We take 4 steps west, which means we move 4 units down. Our new position is (4,-4).\nD: We take 5 steps west, which means we move 5 units down. Our new position is (4,-9).\nE: We take 5 steps west, which means we move 5 units down. Our new position"
+  },
+  {
+    "input": "Take 5 steps south. Take 2 steps south. Take 4 steps north. Take 1 steps north. Take 3 steps north. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "H: We take 2 steps north, so we end",
+    "correct": true,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps south, so we end up at point B.\nC: We take 2 steps south, so we end up at point C.\nD: We take 4 steps north, so we end up at point D.\nE: We take 1 step north, so we end up at point E.\nF: We take 3 steps north, so we end up at point F.\nG: We take 1 step north, so we end up at point G.\nH: We take 2 steps north, so we end"
+  },
+  {
+    "input": "Take 2 steps south. Take 4 steps south. Take 2 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E) Not enough information to determine the final position",
+    "correct": false,
+    "gen_text": " Take 2 steps south.\nB: Take 4 steps south.\nC: Take 2 steps north.\nD: Take 2 steps north.\nE: Final position.\n\nWhat is the final position of the person?\n\nA) 2 steps south of the starting point\nB) 4 steps south of the starting point\nC) 2 steps north of the starting point\nD) 2 steps north of the starting point\nE) Not enough information to determine the final position\n\nAnswer: E) Not enough information to determine the final position.\n\nExplanation:\n"
+  },
+  {
+    "input": "Take 3 steps south. Take 2 steps north. Take 2 steps north. Take 3 steps east. Take 1 steps west. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "L: We are 2 steps north",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps south.\nC: We take 2 steps north.\nD: We take 2 steps north.\nE: We take 3 steps east.\nF: We take 1 step west.\nG: We take 1 step south.\nH: We are at the final position.\nI: What direction is our final position from the starting point?\nJ: We are 3 steps south of the starting point.\nK: We are 2 steps north of the starting point.\nL: We are 2 steps north"
+  },
+  {
+    "input": "Take 1 steps north. Take 2 steps south. Take 3 steps east. Take 1 steps west. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "D: 1, 2, 3,",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 2 steps south.\nC: Take 3 steps east.\nD: Take 1 step west.\nE: Take 1 step north.\nF: Your final position.\n\nWhat is the correct order of steps to reach your final position?\n\nA: 1, 2, 3, 1, 1\nB: 1, 2, 3, 1, 2\nC: 1, 2, 3, 1, 3\nD: 1, 2, 3,"
+  },
+  {
+    "input": "Take 1 steps north. Take 5 steps south. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 5 steps south.\nC: Take 2 steps south.\nD: Take 1 step north.\nE: Take 5 steps south.\nF: Take 2 steps south.\nG: Take 1 step north.\nH: Take 5 steps south.\nI: Take 2 steps south.\nJ: Take 1 step north.\nK: Take 5 steps south.\nL: Take 2 steps south.\nM: Take 1 step north.\nN: Take 5 steps south.\nO: Take "
+  },
+  {
+    "input": "Take 4 steps south. Take 4 steps south. Take 1 steps north. Take 2 steps north. Take 2 steps north. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps south.\nC: We take 4 steps south.\nD: We take 1 step north.\nE: We take 2 steps north.\nF: We take 2 steps north.\nG: We take 1 step north.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 2 steps north. Take 1 steps north. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "L: Take 1 step north, then 2 steps east",
+    "correct": true,
+    "gen_text": " Take 2 steps north.\nB: Take 1 step north.\nC: Take 1 step south.\nD: Take 2 steps south.\nE: Take 1 step east.\nF: Take 1 step west.\nG: Take 2 steps east.\nH: Take 2 steps west.\nI: Take 1 step north, then 1 step south.\nJ: Take 1 step north, then 2 steps south.\nK: Take 2 steps north, then 1 step south.\nL: Take 1 step north, then 2 steps east"
+  },
+  {
+    "input": "Take 5 steps east. Take 1 steps east. Take 1 steps west. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: I take 1 step west, so I am now 3",
+    "correct": false,
+    "gen_text": " I take 5 steps east, so I am now 5 steps away from the starting point.\nB: I take 1 step east, so I am now 6 steps away from the starting point.\nC: I take 1 step west, so I am now 5 steps away from the starting point.\nD: I take 2 steps west, so I am now 3 steps away from the starting point.\nE: I take 1 step east, so I am now 4 steps away from the starting point.\nF: I take 1 step west, so I am now 3"
+  },
+  {
+    "input": "Take 2 steps west. Take 2 steps east. Take 3 steps west. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 2 steps east.\nC: Take 3 steps west.\nD: Take 5 steps east.\nE: Take 2 steps west.\nF: Take 2 steps east.\nG: Take 3 steps west.\nH: Take 5 steps east.\nI: Take 2 steps west.\nJ: Take 2 steps east.\nK: Take 3 steps west.\nL: Take 5 steps east.\nM: Take 2 steps west.\nN: Take 2 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps west. Take 1 steps east. Take 3 steps east. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " You take 3 steps west, so you are now 3 steps away from the starting point.\nB: You take 1 step east, so you are now 2 steps away from the starting point.\nC: You take 3 steps east, so you are now 1 step away from the starting point.\nD: You take 1 step east, so you are now 0 steps away from the starting point.\nE: You take 3 steps east, so you are now -2 steps away from the starting point.\n\nWhat is the final position of the person?\nA: "
+  },
+  {
+    "input": "Take 4 steps south. Take 3 steps south. Take 4 steps north. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps south.\nC: We take 3 steps south.\nD: We take 4 steps north.\nE: We take 4 steps north.\nF: We are at the final position.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 4 steps north. Take 3 steps north. Take 5 steps south. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "B) South",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps north.\nC: We take 3 steps north.\nD: We take 5 steps south.\nE: We take 4 steps north.\nF: We are at the final position.\n\nWhat is the direction of our final position from the starting point?\n\nA) North\nB) South\nC) East\nD) West\nE) None of the above\n\nAnswer: B) South\n\nExplanation:\nWe start at the starting point, which is the origin. We take 4 steps north"
+  },
+  {
+    "input": "Take 4 steps north. Take 5 steps south. Take 5 steps south. Take 4 steps north. Take 4 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps north.\nC: We take 5 steps south.\nD: We take 5 steps south.\nE: We take 4 steps north.\nF: We take 4 steps north.\nG: We take 2 steps north.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 2 steps east. Take 2 steps east. Take 3 steps west. Take 5 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps east.\nC: We take 2 steps east.\nD: We take 3 steps west.\nE: We take 5 steps east.\nF: We take 2 steps east.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 3 steps west. Take 2 steps west. Take 5 steps south. Take 1 steps north. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "Therefore, the",
+    "correct": false,
+    "gen_text": " We start by taking 3 steps west. This brings us to a position 3 steps west of the starting point.\nB: Next, we take 2 steps west. This brings us to a position 5 steps west of the starting point.\nC: Then, we take 5 steps south. This brings us to a position 5 steps south of the starting point.\nD: Finally, we take 1 step north. This brings us to a position 6 steps north of the starting point.\nE: So, our final position is 6 steps north of the starting point.\n\nTherefore, the"
+  },
+  {
+    "input": "Take 3 steps west. Take 5 steps west. Take 1 steps east. Take 3 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps west.\nC: We take 5 steps west.\nD: We take 1 step east.\nE: We take 3 steps east.\nF: We take 2 steps east.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 1 steps south. Take 5 steps north. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step south.\nB: Take 5 steps north.\nC: Take 2 steps south.\nD: Take 1 step south.\nE: Take 5 steps north.\nF: Take 2 steps south.\nG: Take 1 step south.\nH: Take 5 steps north.\nI: Take 2 steps south.\nJ: Take 1 step south.\nK: Take 5 steps north.\nL: Take 2 steps south.\nM: Take 1 step south.\nN: Take 5 steps north.\nO: Take "
+  },
+  {
+    "input": "Take 5 steps north. Take 2 steps east. Take 5 steps west. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "A: Yes, this is",
+    "correct": false,
+    "gen_text": " First, take 5 steps north. This will bring you to a point 5 steps north of the starting point.\nB: Next, take 2 steps east. This will bring you to a point 2 steps east of the starting point.\nC: Then, take 5 steps west. This will bring you back to the starting point.\nD: Finally, take 3 steps east. This will bring you to a point 3 steps east of the starting point.\nSo, your final position is 3 steps east of the starting point.\n\nIs this correct?\nA: Yes, this is"
+  },
+  {
+    "input": "Take 2 steps east. Take 3 steps south. Take 5 steps south. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 3 steps south.\nC: Take 5 steps south.\nD: Take 2 steps west.\nE: Take 1 step north.\nF: Take 1 step east.\nG: Take 1 step south.\nH: Take 1 step west.\nI: Take 1 step north.\nJ: Take 1 step east.\nK: Take 1 step south.\nL: Take 1 step west.\nM: Take 1 step north.\nN: Take 1 step east.\nO: Take "
+  },
+  {
+    "input": "Take 1 steps south. Take 4 steps south. Take 2 steps south. Take 3 steps south. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "M: We are now at",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step south.\nC: We take four steps south.\nD: We take two steps south.\nE: We take three steps south.\nF: We take two steps north.\nG: We are now at the final position.\nH: What direction is our final position from the starting point?\nI: We are now at the final position.\nJ: We are now at the final position.\nK: We are now at the final position.\nL: We are now at the final position.\nM: We are now at"
+  },
+  {
+    "input": "Take 1 steps south. Take 4 steps east. Take 4 steps east. Take 1 steps north. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "H: We are now at (1,4)",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take one step south, which is 1 unit down.\nC: We take four steps east, which is 4 units to the right.\nD: We take four steps east, which is another 4 units to the right.\nE: We take one step north, which is 1 unit up.\nF: We take one step west, which is 1 unit to the left.\nG: We are now at (1,4).\nH: We are now at (1,4).\n"
+  },
+  {
+    "input": "Take 5 steps east. Take 4 steps west. Take 2 steps south. Take 1 steps west. Take 5 steps west. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "The final position is 5 steps east of the starting point",
+    "correct": false,
+    "gen_text": " Take 5 steps east.\nB: Take 4 steps west.\nC: Take 2 steps south.\nD: Take 1 step west.\nE: Take 5 steps west.\nF: Take 2 steps north.\nG: What direction is your final position from the starting point?\n\nAnswer: The final position is 5 steps east of the starting point.\n\nExplanation:\n\n1. Take 5 steps east.\n2. Take 4 steps west.\n3. Take 2 steps south.\n4. Take 1 step west.\n5."
+  },
+  {
+    "input": "Take 2 steps south. Take 1 steps south. Take 1 steps north. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "F: I take 1 step south, so I am now 3",
+    "correct": true,
+    "gen_text": " I take 2 steps south, so I am now 2 steps south of the starting point.\nB: I take 1 step south, so I am now 3 steps south of the starting point.\nC: I take 1 step north, so I am now 2 steps north of the starting point.\nD: I take 1 step south, so I am now 3 steps south of the starting point.\nE: I take 1 step north, so I am now 2 steps north of the starting point.\nF: I take 1 step south, so I am now 3"
+  },
+  {
+    "input": "Take 3 steps west. Take 2 steps east. Take 1 steps south. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "A: Yes, that's correct! You took 3",
+    "correct": false,
+    "gen_text": " First, take 3 steps west. This will bring you to a point 3 steps west of the starting point.\nB: Next, take 2 steps east. This will bring you back to the starting point.\nC: Then, take 1 step south. This will bring you to a point 1 step south of the starting point.\nD: Finally, take 1 step east. This will bring you back to the starting point.\nSo, your final position is the same as your starting point.\n\nIs this correct?\n\nA: Yes, that's correct! You took 3"
+  },
+  {
+    "input": "Take 5 steps south. Take 2 steps east. Take 2 steps west. Take 2 steps south. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "D: Finally, we take 2 steps south. This brings us to a point 5 steps south, 2 steps east, 2 steps west, and",
+    "correct": true,
+    "gen_text": " We start by taking 5 steps south. This brings us to a point 5 steps south of the starting point.\nB: Next, we take 2 steps east. This brings us to a point 5 steps south and 2 steps east of the starting point.\nC: Then, we take 2 steps west. This brings us to a point 5 steps south, 2 steps east, and 2 steps west of the starting point.\nD: Finally, we take 2 steps south. This brings us to a point 5 steps south, 2 steps east, 2 steps west, and"
+  },
+  {
+    "input": "Take 5 steps north. Take 3 steps north. Take 5 steps north. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps north.\nC: We take 3 steps north.\nD: We take 5 steps north.\nE: We take 1 step north.\nF: We are at the final position.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 1 steps east. Take 3 steps west. Take 2 steps west. Take 1 steps east. Take 2 steps north. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: Take 3 steps east",
+    "correct": false,
+    "gen_text": " Take 1 step east.\nB: Take 3 steps west.\nC: Take 2 steps west.\nD: Take 1 step east.\nE: Take 2 steps north.\nF: Take 3 steps east.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 1 step east.\nB: Take 3 steps west.\nC: Take 2 steps west.\nD: Take 1 step east.\nE: Take 2 steps north.\nF: Take 3 steps east"
+  },
+  {
+    "input": "Take 1 steps west. Take 4 steps north. Take 1 steps east. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step west.\nB: Take 4 steps north.\nC: Take 1 step east.\nD: Take 1 step north.\nE: Take 1 step west.\nF: Take 4 steps north.\nG: Take 1 step east.\nH: Take 1 step north.\nI: Take 1 step west.\nJ: Take 4 steps north.\nK: Take 1 step east.\nL: Take 1 step north.\nM: Take 1 step west.\nN: Take 4 steps north.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps north. Take 4 steps south. Take 4 steps south. Take 3 steps north. Take 5 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps north.\nC: We take 4 steps south.\nD: We take 4 steps south.\nE: We take 3 steps north.\nF: We take 5 steps north.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 3 steps north. Take 4 steps north. Take 1 steps south. Take 5 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: We take",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps north, which means we move 3 units to the right and 0 units up. Our new position is (3,0).\nC: We take 4 steps north, which means we move 4 units to the right and 0 units up. Our new position is (7,0).\nD: We take 1 step south, which means we move 1 unit to the left and 0 units up. Our new position is (6,0).\nE: We take"
+  },
+  {
+    "input": "Take 1 steps north. Take 5 steps north. Take 3 steps south. Take 3 steps south. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "D: 1, 5, 3,",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 5 steps north.\nC: Take 3 steps south.\nD: Take 3 steps south.\nE: Take 1 step west.\nF: Your final position.\n\nWhat is the correct order of steps to reach your final position?\n\nA: 1, 5, 3, 3, 1\nB: 1, 5, 3, 3, 1\nC: 1, 5, 3, 3, 1\nD: 1, 5, 3,"
+  },
+  {
+    "input": "Take 3 steps west. Take 1 steps west. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: I take 1 step west, so I am now",
+    "correct": true,
+    "gen_text": " I take 3 steps west, so I am now 3 steps west of the starting point.\nB: I take 1 step west, so I am now 2 steps west of the starting point.\nC: I take 1 step west, so I am now 1 step west of the starting point.\nD: I take 1 step west, so I am now 0 steps west of the starting point.\nE: I take 1 step west, so I am now -1 steps west of the starting point.\nF: I take 1 step west, so I am now "
+  },
+  {
+    "input": "Take 1 steps south. Take 3 steps west. Take 5 steps south. Take 5 steps west. Take 5 steps north. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "L: We are 1 step north from",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step south.\nC: We take three steps west.\nD: We take five steps south.\nE: We take five steps west.\nF: We take five steps north.\nG: We take one step north.\nH: We are at the final position.\nI: What direction is our final position from the starting point?\nJ: We are 5 steps south and 5 steps west from the starting point.\nK: We are 5 steps north from the starting point.\nL: We are 1 step north from"
+  },
+  {
+    "input": "Take 4 steps east. Take 1 steps west. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 4 steps east.\nB: Take 1 step west.\nC: Take 3 steps east.\nD: Take 1 step west.\nE: Take 4 steps east.\nF: Take 1 step west.\nG: Take 3 steps east.\nH: Take 1 step west.\nI: Take 4 steps east.\nJ: Take 1 step west.\nK: Take 3 steps east.\nL: Take 1 step west.\nM: Take 4 steps east.\nN: Take 1 step west.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps south. Take 5 steps west. Take 4 steps south. Take 5 steps east. Take 5 steps south. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "F: Take 4 steps north",
+    "correct": false,
+    "gen_text": " Take 3 steps south.\nB: Take 5 steps west.\nC: Take 4 steps south.\nD: Take 5 steps east.\nE: Take 5 steps south.\nF: Take 4 steps north.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 3 steps south.\nB: Take 5 steps west.\nC: Take 4 steps south.\nD: Take 5 steps east.\nE: Take 5 steps south.\nF: Take 4 steps north"
+  },
+  {
+    "input": "Take 3 steps west. Take 2 steps north. Take 1 steps east. Take 2 steps north. Take 2 steps west. Take 4 steps east. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: We take 4 steps east, which means we end up at (7,5)",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps west, which means we end up at (3,0).\nC: We take 2 steps north, which means we end up at (3,2).\nD: We take 1 step east, which means we end up at (3,3).\nE: We take 2 steps north, which means we end up at (3,5).\nF: We take 4 steps east, which means we end up at (7,5).\n"
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps south. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E: We are now at the position (0,-5)",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps north, which means we move 4 units to the right. Our new position is (4,0).\nC: We take 4 steps south, which means we move 4 units to the left. Our new position is (0,-4).\nD: We take 1 step south, which means we move 1 unit to the left. Our new position is (0,-5).\nE: We are now at the position (0,-5).\n"
+  },
+  {
+    "input": "Take 2 steps west. Take 3 steps south. Take 4 steps east. Take 4 steps west. Take 4 steps east. Take 3 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "D",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 3 steps south.\nC: Take 4 steps east.\nD: Take 4 steps west.\nE: Take 4 steps east.\nF: Take 3 steps north.\nG: What direction is your final position from the starting point?\n\nI'll give you a hint: it's not the same as the starting point.\n\nHint: Think about the pattern of the steps.\n\nA: Take 2 steps west.\nB: Take 3 steps south.\nC: Take 4 steps east.\nD"
+  },
+  {
+    "input": "Take 3 steps north. Take 1 steps south. Take 5 steps east. Take 1 steps north. Take 5 steps west. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "L: So,",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps north.\nC: We take 1 step south.\nD: We take 5 steps east.\nE: We take 1 step north.\nF: We take 5 steps west.\nG: We take 2 steps north.\nH: We are at the final position.\nI: What direction is our final position from the starting point?\nJ: We are 2 steps north of the starting point.\nK: Therefore, our final position is 2 steps north of the starting point.\nL: So,"
+  },
+  {
+    "input": "Take 5 steps east. Take 5 steps south. Take 5 steps north. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: I am now 5 steps away from the starting point in the east direction, 5 steps away",
+    "correct": true,
+    "gen_text": " I take 5 steps east, so I am now 5 steps away from the starting point in the east direction.\nB: I take 5 steps south, so I am now 5 steps away from the starting point in the south direction.\nC: I take 5 steps north, so I am now 5 steps away from the starting point in the north direction.\nD: I take 1 step west, so I am now 1 step away from the starting point in the west direction.\nE: I am now 5 steps away from the starting point in the east direction, 5 steps away"
+  },
+  {
+    "input": "Take 1 steps north. Take 1 steps south. Take 4 steps north. Take 4 steps south. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "D: 1, 1, 4,",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 1 step south.\nC: Take 4 steps north.\nD: Take 4 steps south.\nE: Take 3 steps west.\nF: Your final position.\n\nWhat is the correct order of steps to reach your final position?\n\nA: 1, 1, 4, 4, 3\nB: 1, 1, 4, 4, 3\nC: 1, 1, 4, 4, 3\nD: 1, 1, 4,"
+  },
+  {
+    "input": "Take 3 steps east. Take 4 steps east. Take 2 steps north. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "Explanation:",
+    "correct": false,
+    "gen_text": " Take 3 steps east.\nB: Take 4 steps east.\nC: Take 2 steps north.\nD: Take 2 steps south.\nE: Your final position is east of the starting point.\nF: Your final position is north of the starting point.\nG: Your final position is south of the starting point.\nH: Your final position is west of the starting point.\nI: Your final position is not determined by the given steps.\n\nWhat is your answer?\n\nA: Your final position is east of the starting point.\n\nExplanation:\n\n"
+  },
+  {
+    "input": "Take 2 steps west. Take 1 steps west. Take 3 steps east. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 1 step west.\nC: Take 3 steps east.\nD: Take 3 steps south.\nE: Take 2 steps north.\nF: Take 1 step north.\nG: Take 3 steps east.\nH: Take 3 steps south.\nI: Take 2 steps west.\nJ: Take 1 step west.\nK: Take 3 steps east.\nL: Take 3 steps south.\nM: Take 2 steps north.\nN: Take 1 step north.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps west. Take 3 steps north. Take 5 steps east. Take 2 steps east. Take 1 steps south. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: Take 5 steps west",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 3 steps north.\nC: Take 5 steps east.\nD: Take 2 steps east.\nE: Take 1 step south.\nF: Take 5 steps west.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps west.\nB: Take 3 steps north.\nC: Take 5 steps east.\nD: Take 2 steps east.\nE: Take 1 step south.\nF: Take 5 steps west"
+  },
+  {
+    "input": "Take 5 steps north. Take 1 steps north. Take 5 steps north. Take 4 steps north. Take 3 steps north. Take 3 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps north.\nC: We take 1 step north.\nD: We take 5 steps north.\nE: We take 4 steps north.\nF: We take 3 steps north.\nG: We take 3 steps north.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 5 steps south. Take 2 steps west. Take 4 steps west. Take 5 steps east. Take 5 steps north. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "E: Finally, we take 5 steps north. This brings us to a point 5 steps north",
+    "correct": false,
+    "gen_text": " We start by taking 5 steps south. This brings us to a point 5 steps south of the starting point.\nB: Next, we take 2 steps west. This brings us to a point 2 steps west of the starting point.\nC: Then, we take 4 steps west. This brings us to a point 4 steps west of the starting point.\nD: After that, we take 5 steps east. This brings us to a point 5 steps east of the starting point.\nE: Finally, we take 5 steps north. This brings us to a point 5 steps north"
+  },
+  {
+    "input": "Take 5 steps north. Take 2 steps east. Take 3 steps south. Take 2 steps south. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: We take 5 steps east, which means we end up at (5,5)",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take 5 steps north, which means we end up at (5,0).\nC: We take 2 steps east, which means we end up at (5,2).\nD: We take 3 steps south, which means we end up at (5,-1).\nE: We take 2 steps south, which means we end up at (5,-3).\nF: We take 5 steps east, which means we end up at (5,5)"
+  },
+  {
+    "input": "Take 3 steps east. Take 2 steps south. Take 2 steps east. Take 1 steps north. Take 3 steps west. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "G",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps east, so we end up at (3,0).\nC: We take 2 steps south, so we end up at (3,-2).\nD: We take 2 steps east, so we end up at (5,-2).\nE: We take 1 step north, so we end up at (5,-1).\nF: We take 3 steps west, so we end up at (2,-1).\nG"
+  },
+  {
+    "input": "Take 5 steps east. Take 4 steps east. Take 4 steps east. Take 1 steps south. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps east.\nC: We take 4 steps east.\nD: We take 4 steps east.\nE: We take 1 step south.\nF: We take 1 step north.\nG: We are at our final position.\nH: What direction is our final position from the starting point?\nI: We are 5 steps east of the starting point.\nJ: We are 4 steps east of the starting point.\nK: We are 4 steps east of the starting point.\nL: We are"
+  },
+  {
+    "input": "Take 4 steps south. Take 3 steps north. Take 1 steps south. Take 4 steps south. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps south.\nC: We take 3 steps north.\nD: We take 1 step south.\nE: We take 4 steps south.\nF: We take 3 steps south.\nG: We are at the final position.\nH: We are 4 steps south of the starting point.\nI: We are 3 steps north of the starting point.\nJ: We are 1 step south of the starting point.\nK: We are 4 steps south of the starting point.\nL: We are"
+  },
+  {
+    "input": "Take 3 steps east. Take 3 steps west. Take 5 steps north. Take 4 steps north. Take 3 steps south. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "G: We take",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps east, so we are now 3 steps east of the starting point.\nC: We take 3 steps west, so we are now 3 steps west of the starting point.\nD: We take 5 steps north, so we are now 5 steps north of the starting point.\nE: We take 4 steps north, so we are now 4 steps north of the starting point.\nF: We take 3 steps south, so we are now 3 steps south of the starting point.\nG: We take "
+  },
+  {
+    "input": "Take 2 steps west. Take 1 steps east. Take 4 steps east. Take 2 steps east. Take 4 steps east. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "2. We take",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps west.\nC: We take 1 step east.\nD: We take 4 steps east.\nE: We take 2 steps east.\nF: We take 4 steps east.\nG: We take 1 step west.\nH: We are at the final position.\n\nWhat is the final position from the starting point?\n\nA: The final position is 4 steps east of the starting point.\n\nExplanation:\n\n1. We start at the starting point.\n2. We take"
+  },
+  {
+    "input": "Take 1 steps west. Take 1 steps west. Take 2 steps east. Take 1 steps west. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "K: We have taken 3",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step west.\nC: We take one step west.\nD: We take two steps east.\nE: We take one step west.\nF: We take five steps east.\nG: We are now at the final position.\nH: We have taken a total of 7 steps.\nI: We have taken 3 steps in the west direction and 4 steps in the east direction.\nJ: We have taken 3 steps in the west direction and 4 steps in the east direction.\nK: We have taken 3"
+  },
+  {
+    "input": "Take 3 steps east. Take 1 steps west. Take 1 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: I take 1 step east, so I am now 5",
+    "correct": true,
+    "gen_text": " I take 3 steps east, so I am now 3 steps east of the starting point.\nB: I take 1 step west, so I am now 2 steps east of the starting point.\nC: I take 1 step east, so I am now 3 steps east of the starting point.\nD: I take 2 steps east, so I am now 5 steps east of the starting point.\nE: I take 1 step west, so I am now 4 steps east of the starting point.\nF: I take 1 step east, so I am now 5"
+  },
+  {
+    "input": "Take 3 steps south. Take 4 steps west. Take 5 steps east. Take 3 steps north. Take 1 steps east. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: We take 1 step east, which means we end up at (-1",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps south, which means we end up at (0,-3).\nC: We take 4 steps west, which means we end up at (-4,0).\nD: We take 5 steps east, which means we end up at (-4,5).\nE: We take 3 steps north, which means we end up at (-1,5).\nF: We take 1 step east, which means we end up at (-1"
+  },
+  {
+    "input": "Take 5 steps west. Take 2 steps north. Take 2 steps south. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "A: 5 steps west, 2 steps north, 2 steps south, 1 step east = 5 steps west, 2 steps north, 2 steps south, 1 step east = 5 steps west, 2 steps north, 2 steps south, 1 step east = 5 steps west, 2 steps north,",
+    "correct": true,
+    "gen_text": " Take 5 steps west.\nB: Take 2 steps north.\nC: Take 2 steps south.\nD: Take 1 step east.\nE: Final position.\n\nWhat is the final position from the starting point?\n\nA: 5 steps west, 2 steps north, 2 steps south, 1 step east = 5 steps west, 2 steps north, 2 steps south, 1 step east = 5 steps west, 2 steps north, 2 steps south, 1 step east = 5 steps west, 2 steps north,"
+  },
+  {
+    "input": "Take 1 steps east. Take 3 steps east. Take 4 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "We start at the starting point, which is 0 steps east",
+    "correct": true,
+    "gen_text": " Take 1 step east.\nB: Take 3 steps east.\nC: Take 4 steps east.\nD: Take 5 steps east.\nE: Take 6 steps east.\n\nWhat is the final position from the starting point?\n\nA: 1 step east\nB: 3 steps east\nC: 4 steps east\nD: 5 steps east\nE: 6 steps east\n\nThe final position from the starting point is 4 steps east.\n\nExplanation:\n\nWe start at the starting point, which is 0 steps east.\n"
+  },
+  {
+    "input": "Take 2 steps south. Take 3 steps east. Take 5 steps south. Take 5 steps north. Take 4 steps west. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: Take 2 steps north",
+    "correct": false,
+    "gen_text": " Take 2 steps south.\nB: Take 3 steps east.\nC: Take 5 steps south.\nD: Take 5 steps north.\nE: Take 4 steps west.\nF: Take 2 steps north.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps south.\nB: Take 3 steps east.\nC: Take 5 steps south.\nD: Take 5 steps north.\nE: Take 4 steps west.\nF: Take 2 steps north"
+  },
+  {
+    "input": "Take 2 steps east. Take 5 steps south. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "H: Your final position is 5 steps south and 2 steps east of the starting point",
+    "correct": true,
+    "gen_text": " Take 2 steps east.\nB: Take 5 steps south.\nC: Take 2 steps west.\nD: Your final position is 2 steps east and 5 steps south of the starting point.\nE: Your final position is 2 steps west and 5 steps south of the starting point.\nF: Your final position is 2 steps east and 2 steps west of the starting point.\nG: Your final position is 5 steps south and 2 steps west of the starting point.\nH: Your final position is 5 steps south and 2 steps east of the starting point"
+  },
+  {
+    "input": "Take 1 steps east. Take 2 steps west. Take 4 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step east.\nB: Take 2 steps west.\nC: Take 4 steps east.\nD: Take 2 steps east.\nE: Take 1 step east.\nF: Take 2 steps west.\nG: Take 4 steps east.\nH: Take 2 steps east.\nI: Take 1 step east.\nJ: Take 2 steps west.\nK: Take 4 steps east.\nL: Take 2 steps east.\nM: Take 1 step east.\nN: Take 2 steps west.\nO: Take "
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps north. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: We take 4 steps south, which means we move 4 units to",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps north, which means we move 4 units to the right. Our new position is (4,0).\nC: We take 4 steps south, which means we move 4 units to the left. Our new position is (0,-4).\nD: We take 4 steps north, which means we move 4 units to the right. Our new position is (4,-4).\nE: We take 4 steps south, which means we move 4 units to"
+  },
+  {
+    "input": "Take 5 steps west. Take 4 steps east. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 5 steps west.\nB: Take 4 steps east.\nC: Take 2 steps west.\nD: Take 1 step east.\nE: Take 1 step west.\nF: Take 1 step east.\nG: Take 1 step west.\nH: Take 1 step east.\nI: Take 1 step west.\nJ: Take 1 step east.\nK: Take 1 step west.\nL: Take 1 step east.\nM: Take 1 step west.\nN: Take 1 step east.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps south. Take 3 steps south. Take 2 steps south. Take 3 steps south. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "M: We take 3 steps south",
+    "correct": true,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps south.\nC: We take 3 steps south.\nD: We take 2 steps south.\nE: We take 3 steps south.\nF: We take 2 steps north.\nG: We take 3 steps north.\nH: We take 2 steps north.\nI: We take 3 steps north.\nJ: We take 2 steps south.\nK: We take 3 steps south.\nL: We take 2 steps south.\nM: We take 3 steps south.\n"
+  },
+  {
+    "input": "Take 4 steps west. Take 3 steps south. Take 2 steps west. Take 3 steps north. Take 2 steps west. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "The final position is 4 steps west and 3 steps south of the starting point",
+    "correct": true,
+    "gen_text": " Take 4 steps west.\nB: Take 3 steps south.\nC: Take 2 steps west.\nD: Take 3 steps north.\nE: Take 2 steps west.\nF: Take 2 steps west.\nG: What direction is your final position from the starting point?\n\nAnswer: The final position is 4 steps west and 3 steps south of the starting point.\n\nExplanation:\n\n1. Take 4 steps west.\n2. Take 3 steps south.\n3. Take 2 steps west.\n4. Take 3 steps"
+  },
+  {
+    "input": "Take 3 steps south. Take 3 steps east. Take 2 steps east. Take 3 steps north. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: Now, we take 1 step west. This brings us to the point (5, 2)",
+    "correct": false,
+    "gen_text": " We start by taking 3 steps south. This brings us to the point (0, 3).\nB: Next, we take 3 steps east. This brings us to the point (3, 0).\nC: Then, we take 2 steps east. This brings us to the point (5, 0).\nD: Finally, we take 3 steps north. This brings us to the point (5, 3).\nE: Now, we take 1 step west. This brings us to the point (5, 2).\n"
+  },
+  {
+    "input": "Take 4 steps west. Take 5 steps east. Take 1 steps east. Take 3 steps east. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps west.\nC: We take 5 steps east.\nD: We take 1 step east.\nE: We take 3 steps east.\nF: We take 1 step east.\nG: We are at the final position.\nH: We are 1 step east from the starting point.\nI: We are 3 steps east from the starting point.\nJ: We are 5 steps east from the starting point.\nK: We are 4 steps west from the starting point.\nL: We are"
+  },
+  {
+    "input": "Take 2 steps north. Take 4 steps north. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "N: Take 16 steps",
+    "correct": false,
+    "gen_text": " Take 2 steps north.\nB: Take 4 steps north.\nC: Take 5 steps south.\nD: Take 6 steps north.\nE: Take 7 steps south.\nF: Take 8 steps north.\nG: Take 9 steps south.\nH: Take 10 steps north.\nI: Take 11 steps south.\nJ: Take 12 steps north.\nK: Take 13 steps south.\nL: Take 14 steps north.\nM: Take 15 steps south.\nN: Take 16 steps"
+  },
+  {
+    "input": "Take 2 steps north. Take 2 steps south. Take 1 steps east. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "A: 2 steps north, 2 steps south, 1 step east, 3 steps west = 2 steps north, 2 steps south, 1 step east, 3 steps west = 2 steps north, 2 steps south, 1 step east, 3 steps west = 2 steps north, 2 steps south,",
+    "correct": true,
+    "gen_text": " Take 2 steps north.\nB: Take 2 steps south.\nC: Take 1 step east.\nD: Take 3 steps west.\nE: Final position.\n\nWhat is the final position from the starting point?\n\nA: 2 steps north, 2 steps south, 1 step east, 3 steps west = 2 steps north, 2 steps south, 1 step east, 3 steps west = 2 steps north, 2 steps south, 1 step east, 3 steps west = 2 steps north, 2 steps south,"
+  },
+  {
+    "input": "Take 4 steps north. Take 5 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: We",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps north, which means we move 4 units to the right and 0 units up. Our new position is (4,0).\nC: We take 5 steps north, which means we move 5 units to the right and 0 units up. Our new position is (9,0).\nD: We take 2 steps north, which means we move 2 units to the right and 0 units up. Our new position is (11,0).\nE: We"
+  },
+  {
+    "input": "Take 5 steps west. Take 4 steps east. Take 2 steps west. Take 5 steps west. Take 2 steps east. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M: We take 5 steps west",
+    "correct": true,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps west.\nC: We take 4 steps east.\nD: We take 2 steps west.\nE: We take 5 steps west.\nF: We take 2 steps east.\nG: We take 4 steps west.\nH: We take 2 steps east.\nI: We take 5 steps west.\nJ: We take 2 steps east.\nK: We take 4 steps west.\nL: We take 2 steps east.\nM: We take 5 steps west.\n"
+  },
+  {
+    "input": "Take 3 steps north. Take 2 steps south. Take 5 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 3 steps north.\nB: Take 2 steps south.\nC: Take 5 steps north.\nD: Take 3 steps north.\nE: Take 2 steps south.\nF: Take 5 steps north.\nG: Take 3 steps north.\nH: Take 2 steps south.\nI: Take 5 steps north.\nJ: Take 3 steps north.\nK: Take 2 steps south.\nL: Take 5 steps north.\nM: Take 3 steps north.\nN: Take 2 steps south.\nO: Take "
+  },
+  {
+    "input": "Take 5 steps west. Take 5 steps east. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: I take 1 step east, so I am now 8 steps away from",
+    "correct": true,
+    "gen_text": " I take 5 steps west, so I am now 5 steps away from the starting point in a westward direction.\nB: I take 5 steps east, so I am now 5 steps away from the starting point in an eastward direction.\nC: I take 1 step east, so I am now 6 steps away from the starting point in an eastward direction.\nD: I take 1 step east, so I am now 7 steps away from the starting point in an eastward direction.\nE: I take 1 step east, so I am now 8 steps away from"
+  },
+  {
+    "input": "Take 3 steps east. Take 1 steps south. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 3 steps east.\nB: Take 1 step south.\nC: Take 1 step north.\nD: Take 3 steps east.\nE: Take 1 step south.\nF: Take 1 step north.\nG: Take 3 steps east.\nH: Take 1 step south.\nI: Take 1 step north.\nJ: Take 3 steps east.\nK: Take 1 step south.\nL: Take 1 step north.\nM: Take 3 steps east.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 1 steps north. Take 1 steps south. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 1 step south.\nC: Take 3 steps west.\nD: Take 1 step north.\nE: Take 1 step south.\nF: Take 3 steps west.\nG: Take 1 step north.\nH: Take 1 step south.\nI: Take 3 steps west.\nJ: Take 1 step north.\nK: Take 1 step south.\nL: Take 3 steps west.\nM: Take 1 step north.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps south. Take 4 steps south. Take 4 steps south. Take 4 steps north. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "F:",
+    "correct": false,
+    "gen_text": " We start by taking 3 steps south. This brings us to a position 3 steps south of the starting point.\nB: Next, we take 4 steps south. This brings us to a position 7 steps south of the starting point.\nC: Then, we take 4 steps south again. This brings us to a position 11 steps south of the starting point.\nD: Finally, we take 2 steps south. This brings us to a position 9 steps south of the starting point.\nE: So, our final position is 9 steps south of the starting point.\nF:"
+  },
+  {
+    "input": "Take 1 steps north. Take 3 steps north. Take 1 steps east. Take 1 steps west. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "G: We are now at (3,-2)",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take one step north, which is 1 unit in the positive y direction.\nC: We take three steps north, which is 3 units in the positive y direction.\nD: We take one step east, which is 1 unit in the positive x direction.\nE: We take one step west, which is 1 unit in the negative x direction.\nF: We take one step south, which is 1 unit in the negative y direction.\nG: We are now at (3,-2).\n"
+  },
+  {
+    "input": "Take 2 steps north. Take 1 steps east. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps north.\nB: Take 1 step east.\nC: Take 1 step west.\nD: Take 2 steps north.\nE: Take 1 step east.\nF: Take 1 step west.\nG: Take 2 steps north.\nH: Take 1 step east.\nI: Take 1 step west.\nJ: Take 2 steps north.\nK: Take 1 step east.\nL: Take 1 step west.\nM: Take 2 steps north.\nN: Take 1 step east.\nO: Take "
+  },
+  {
+    "input": "Take 1 steps west. Take 1 steps west. Take 5 steps west. Take 5 steps west. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M: We are now at",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step west.\nC: We take one step west.\nD: We take five steps west.\nE: We take five steps west.\nF: We take one step west.\nG: We are now at the final position.\nH: What direction is our final position from the starting point?\nI: We are now at the final position.\nJ: We are now at the final position.\nK: We are now at the final position.\nL: We are now at the final position.\nM: We are now at"
+  },
+  {
+    "input": "Take 3 steps south. Take 5 steps north. Take 4 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "G: We are now 2 steps north of the starting point",
+    "correct": true,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps south, so we are now 3 steps south of the starting point.\nC: We take 5 steps north, so we are now 5 steps north of the starting point.\nD: We take 4 steps north, so we are now 4 steps north of the starting point.\nE: We take 2 steps north, so we are now 2 steps north of the starting point.\nF: We are now 2 steps north of the starting point.\nG: We are now 2 steps north of the starting point"
+  },
+  {
+    "input": "Take 2 steps east. Take 5 steps north. Take 1 steps west. Take 5 steps west. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "G: We are now",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 2 steps east, so we are now at (2,0).\nC: We take 5 steps north, so we are now at (2,5).\nD: We take 1 step west, so we are now at (2,4).\nE: We take 5 steps west, so we are now at (2,9).\nF: We take 5 steps south, so we are now at (2,4).\nG: We are now"
+  },
+  {
+    "input": "Take 4 steps west. Take 3 steps west. Take 2 steps south. Take 4 steps west. Take 4 steps north. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps west.\nC: We take 3 steps west.\nD: We take 2 steps south.\nE: We take 4 steps west.\nF: We take 4 steps north.\nG: We take 2 steps south.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 5 steps north. Take 5 steps north. Take 2 steps south. Take 1 steps east. Take 5 steps west. Take 4 steps east. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: Finally, we take 5 steps west. This brings us to a point 4 steps",
+    "correct": false,
+    "gen_text": " We start by taking 5 steps north. This brings us to a point 5 steps north of the starting point.\nB: Next, we take 5 steps north. This brings us to a point 10 steps north of the starting point.\nC: Then, we take 2 steps south. This brings us to a point 8 steps north of the starting point.\nD: After that, we take 1 step east. This brings us to a point 9 steps north of the starting point.\nE: Finally, we take 5 steps west. This brings us to a point 4 steps"
+  },
+  {
+    "input": "Take 4 steps west. Take 2 steps east. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 4 steps west.\nB: Take 2 steps east.\nC: Take 5 steps east.\nD: Take 4 steps west.\nE: Take 2 steps east.\nF: Take 5 steps east.\nG: Take 4 steps west.\nH: Take 2 steps east.\nI: Take 5 steps east.\nJ: Take 4 steps west.\nK: Take 2 steps east.\nL: Take 5 steps east.\nM: Take 4 steps west.\nN: Take 2 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps north. Take 1 steps north. Take 3 steps west. Take 4 steps east. Take 1 steps west. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: We take 4 steps east, which means we move 4 units to the left. Our new position",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps north, which means we move 3 units up. Our new position is (3,0).\nC: We take 1 step north, which means we move 1 unit up. Our new position is (4,0).\nD: We take 3 steps west, which means we move 3 units to the right. Our new position is (4,3).\nE: We take 4 steps east, which means we move 4 units to the left. Our new position"
+  },
+  {
+    "input": "Take 5 steps north. Take 5 steps south. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "D: Now, let's add up the distances you have moved. You have moved 5 steps north, 5 steps south, and 1 step west, for a total of 5 +",
+    "correct": true,
+    "gen_text": " First, take 5 steps north. This will move you 5 steps away from the starting point in a northward direction.\nB: Next, take 5 steps south. This will move you 5 steps away from the starting point in a southward direction.\nC: Finally, take 1 step west. This will move you 1 step away from the starting point in a westward direction.\nD: Now, let's add up the distances you have moved. You have moved 5 steps north, 5 steps south, and 1 step west, for a total of 5 + "
+  },
+  {
+    "input": "Take 3 steps north. Take 4 steps south. Take 2 steps north. Take 3 steps south. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps north.\nC: We take 4 steps south.\nD: We take 2 steps north.\nE: We take 3 steps south.\nF: We take 1 step south.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 4 steps east. Take 5 steps east. Take 1 steps north. Take 3 steps west. Take 2 steps north. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: Finally, we take 2 steps north. This brings us to a position 12",
+    "correct": false,
+    "gen_text": " We start by taking 4 steps east. This brings us to a position 4 steps east of the starting point.\nB: Next, we take 5 steps east. This brings us to a position 9 steps east of the starting point.\nC: Then, we take 1 step north. This brings us to a position 10 steps north of the starting point.\nD: After that, we take 3 steps west. This brings us to a position 7 steps west of the starting point.\nE: Finally, we take 2 steps north. This brings us to a position 12"
+  },
+  {
+    "input": "Take 3 steps north. Take 4 steps south. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "M: I take 3 steps north",
+    "correct": false,
+    "gen_text": " I take 3 steps north.\nB: I take 4 steps south.\nC: I take 4 steps south.\nD: I take 3 steps north.\nE: I take 4 steps south.\nF: I take 4 steps south.\nG: I take 3 steps north.\nH: I take 4 steps south.\nI: I take 4 steps south.\nJ: I take 3 steps north.\nK: I take 4 steps south.\nL: I take 4 steps south.\nM: I take 3 steps north.\n"
+  },
+  {
+    "input": "Take 4 steps west. Take 3 steps east. Take 1 steps east. Take 2 steps west. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "Therefore, our final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps west, so we are now 4 steps away from the starting point.\nC: We take 3 steps east, so we are now 1 step away from the starting point.\nD: We take 1 step east, so we are now 2 steps away from the starting point.\nE: We take 2 steps west, so we are now 4 steps away from the starting point.\nF: We take 5 steps west, so we are now 9 steps away from the starting point.\nTherefore, our final position"
+  },
+  {
+    "input": "Take 5 steps east. Take 2 steps west. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: I take 1 step west, so I am now 1",
+    "correct": false,
+    "gen_text": " I take 5 steps east, so I am now 5 steps away from the starting point.\nB: I take 2 steps west, so I am now 3 steps away from the starting point.\nC: I take 1 step west, so I am now 2 steps away from the starting point.\nD: I take 1 step east, so I am now 4 steps away from the starting point.\nE: I take 2 steps west, so I am now 2 steps away from the starting point.\nF: I take 1 step west, so I am now 1"
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps south. Take 2 steps east. Take 4 steps west. Take 5 steps west. Take 4 steps east. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "We start at the starting point",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps north.\nC: We take 4 steps south.\nD: We take 2 steps east.\nE: We take 4 steps west.\nF: We take 5 steps west.\nG: We take 4 steps east.\nH: We are at the final position.\nI: What direction is our final position from the starting point?\n\nAnswer: We start at the starting point. We take 4 steps north. We take 4 steps south. We take 2 steps east. We take 4 steps"
+  },
+  {
+    "input": "Take 5 steps east. Take 5 steps west. Take 5 steps east. Take 2 steps east. Take 2 steps west. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: I take 2 steps west, so I end up at (10,-2)",
+    "correct": false,
+    "gen_text": " I start at the origin (0,0).\nB: I take 5 steps east, so I end up at (5,0).\nC: I take 5 steps west, so I end up at (-5,0).\nD: I take 5 steps east, so I end up at (10,0).\nE: I take 2 steps east, so I end up at (12,0).\nF: I take 2 steps west, so I end up at (10,-2).\n"
+  },
+  {
+    "input": "Take 3 steps east. Take 5 steps west. Take 1 steps west. Take 5 steps west. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps east.\nC: We take 5 steps west.\nD: We take 1 step west.\nE: We take 5 steps west.\nF: We take 2 steps east.\nG: We are at the final position.\nH: We are 2 steps east from the starting point.\nI: We are 5 steps west from the starting point.\nJ: We are 1 step west from the starting point.\nK: We are 5 steps west from the starting point.\nL: We are"
+  },
+  {
+    "input": "Take 3 steps north. Take 5 steps north. Take 3 steps north. Take 4 steps north. Take 1 steps south. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "L: We are 4 steps south",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps north.\nC: We take 5 steps north.\nD: We take 3 steps north.\nE: We take 4 steps north.\nF: We take 1 step south.\nG: We take 4 steps south.\nH: We are at the final position.\nI: What direction is our final position from the starting point?\nJ: We are 4 steps north of the starting point.\nK: We are 1 step south of the starting point.\nL: We are 4 steps south"
+  },
+  {
+    "input": "Take 5 steps north. Take 3 steps east. Take 3 steps west. Take 5 steps south. Take 2 steps north. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "So, our final position is",
+    "correct": false,
+    "gen_text": " We start by taking 5 steps north. This brings us to a point 5 steps north of the starting point.\nB: Next, we take 3 steps east. This brings us to a point 3 steps east of the starting point.\nC: Then, we take 3 steps west. This brings us back to the starting point.\nD: After that, we take 5 steps south. This brings us to a point 5 steps south of the starting point.\nE: Finally, we take 2 steps north. This brings us back to the starting point.\nSo, our final position is"
+  },
+  {
+    "input": "Take 5 steps west. Take 1 steps north. Take 5 steps east. Take 2 steps west. Take 2 steps south. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "K: We are 5 steps east and 2 steps south from the starting point",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps west.\nC: We take 1 step north.\nD: We take 5 steps east.\nE: We take 2 steps west.\nF: We take 2 steps south.\nG: We take 1 step north.\nH: We are at the final position.\nI: What direction is our final position from the starting point?\nJ: We are 5 steps west and 1 step north from the starting point.\nK: We are 5 steps east and 2 steps south from the starting point"
+  },
+  {
+    "input": "Take 3 steps north. Take 3 steps south. Take 4 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "D: The final position is",
+    "correct": false,
+    "gen_text": " First, take 3 steps north.\nB: Then, take 3 steps south.\nC: Finally, take 4 steps east.\nD: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: First, take 3 steps north.\nB: Then, take 3 steps south.\nC: Finally, take 4 steps east.\n\nThe final position is 4 steps east of the starting point.\n\nTherefore, the direction from the starting point is east.\n\nSo, the answer is D: The final position is"
+  },
+  {
+    "input": "Take 2 steps north. Take 5 steps south. Take 3 steps south. Take 3 steps south. Take 1 steps north. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "B: South",
+    "correct": true,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps north.\nC: We take 5 steps south.\nD: We take 3 steps south.\nE: We take 3 steps south.\nF: We take 1 step north.\nG: We take 5 steps south.\nH: We are at the final position.\n\nWhat is the final position from the starting point?\n\nA: North\nB: South\nC: East\nD: West\nE: None of the above\n\nAnswer: B: South\n\nExplanation:\n\n"
+  },
+  {
+    "input": "Take 4 steps west. Take 3 steps north. Take 4 steps east. Take 3 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: We take 3 steps north, which means we move 3 units up. Our new position",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps west, which means we move 4 units to the right. Our new position is (4,0).\nC: We take 3 steps north, which means we move 3 units up. Our new position is (4,3).\nD: We take 4 steps east, which means we move 4 units to the left. Our new position is (4,3).\nE: We take 3 steps north, which means we move 3 units up. Our new position"
+  },
+  {
+    "input": "Take 4 steps west. Take 3 steps west. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: You take 3 steps west, so you are",
+    "correct": true,
+    "gen_text": " You take 4 steps west, so you are now 4 steps away from the starting point.\nB: You take 3 steps west, so you are now 7 steps away from the starting point.\nC: You take 3 steps west, so you are now 10 steps away from the starting point.\nD: You take 3 steps west, so you are now 13 steps away from the starting point.\nE: You take 3 steps west, so you are now 16 steps away from the starting point.\nF: You take 3 steps west, so you are"
+  },
+  {
+    "input": "Take 5 steps south. Take 4 steps east. Take 5 steps north. Take 3 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: Finally, we take 2 steps east. This brings us to a point 2 steps east",
+    "correct": true,
+    "gen_text": " We start by taking 5 steps south. This brings us to a point 5 steps south of the starting point.\nB: Next, we take 4 steps east. This brings us to a point 4 steps east of the starting point.\nC: Then, we take 5 steps north. This brings us to a point 5 steps north of the starting point.\nD: After that, we take 3 steps east. This brings us to a point 3 steps east of the starting point.\nE: Finally, we take 2 steps east. This brings us to a point 2 steps east"
+  },
+  {
+    "input": "Take 3 steps south. Take 5 steps north. Take 3 steps west. Take 2 steps south. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: Therefore, our",
+    "correct": false,
+    "gen_text": " First, we take 3 steps south. This brings us to the point (0, -3).\nB: Next, we take 5 steps north. This brings us to the point (0, 2).\nC: Then, we take 3 steps west. This brings us to the point (-3, 2).\nD: Finally, we take 2 steps south. This brings us back to the starting point (0, -3).\nE: So, our final position is the same as our starting point.\nF: Therefore, our"
+  },
+  {
+    "input": "Take 1 steps west. Take 5 steps south. Take 1 steps south. Take 3 steps east. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "N: We are at",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step west.\nC: We take five steps south.\nD: We take one step south.\nE: We take three steps east.\nF: We take two steps west.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\nN: We are at"
+  },
+  {
+    "input": "Take 2 steps south. Take 2 steps south. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "N: Take 14 steps south",
+    "correct": true,
+    "gen_text": " Take 2 steps south.\nB: Take 2 steps south.\nC: Take 3 steps south.\nD: Take 4 steps south.\nE: Take 5 steps south.\nF: Take 6 steps south.\nG: Take 7 steps south.\nH: Take 8 steps south.\nI: Take 9 steps south.\nJ: Take 10 steps south.\nK: Take 11 steps south.\nL: Take 12 steps south.\nM: Take 13 steps south.\nN: Take 14 steps south."
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps south. Take 1 steps south. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "F: We are now at (-10,0), which is 1",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps north, which means we end up at (4,0).\nC: We take 4 steps south, which means we end up at (-4,0).\nD: We take 1 step south, which means we end up at (-5,0).\nE: We take 5 steps south, which means we end up at (-10,0).\nF: We are now at (-10,0), which is 1"
+  },
+  {
+    "input": "Take 1 steps north. Take 1 steps south. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 1 step south.\nC: Take 5 steps south.\nD: Take 1 step north.\nE: Take 1 step south.\nF: Take 5 steps south.\nG: Take 1 step north.\nH: Take 1 step south.\nI: Take 5 steps south.\nJ: Take 1 step north.\nK: Take 1 step south.\nL: Take 5 steps south.\nM: Take 1 step north.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 5 steps east. Take 4 steps west. Take 4 steps east. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 5 steps east.\nB: Take 4 steps west.\nC: Take 4 steps east.\nD: Take 1 step east.\nE: Take 5 steps east.\nF: Take 4 steps west.\nG: Take 4 steps east.\nH: Take 1 step east.\nI: Take 5 steps east.\nJ: Take 4 steps west.\nK: Take 4 steps east.\nL: Take 1 step east.\nM: Take 5 steps east.\nN: Take 4 steps west.\nO: Take "
+  },
+  {
+    "input": "Take 5 steps east. Take 2 steps north. Take 2 steps south. Take 1 steps east. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "H: The total distance I've traveled is 5 + 2 + 2 + 1 +",
+    "correct": false,
+    "gen_text": " I'll start by taking 5 steps east.\nB: Then I'll take 2 steps north.\nC: After that, I'll take 2 steps south.\nD: Finally, I'll take 1 step east.\nE: And then I'll take 1 step west.\nF: What direction is my final position from the starting point?\nG: To find out, we need to add up the distances I've traveled.\nH: The total distance I've traveled is 5 + 2 + 2 + 1 + "
+  },
+  {
+    "input": "Take 4 steps west. Take 1 steps east. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "J: Step 10: Take 1 step east",
+    "correct": true,
+    "gen_text": " Step 1: Take 4 steps west.\nB: Step 2: Take 1 step east.\nC: Step 3: Take 5 steps east.\nD: Step 4: Take 1 step east.\nE: Step 5: Take 5 steps east.\nF: Step 6: Take 1 step east.\nG: Step 7: Take 5 steps east.\nH: Step 8: Take 1 step east.\nI: Step 9: Take 5 steps east.\nJ: Step 10: Take 1 step east."
+  },
+  {
+    "input": "Take 4 steps south. Take 4 steps north. Take 3 steps north. Take 1 steps south. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "L:",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps south.\nC: We take 4 steps north.\nD: We take 3 steps north.\nE: We take 1 step south.\nF: We take 4 steps south.\nG: We are at the final position.\nH: We are in the same position as we were at the beginning.\nI: We are in the opposite direction of the starting point.\nJ: We are in the same direction as the starting point.\nK: We are in the opposite direction of the starting point.\nL:"
+  },
+  {
+    "input": "Take 3 steps east. Take 4 steps east. Take 5 steps west. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "D: The final position is 11",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps east.\nC: We take 4 steps east.\nD: We take 5 steps west.\nE: We take 2 steps east.\nF: We are at the final position.\n\nWhat is the final position from the starting point?\n\nA: The final position is 5 steps east of the starting point.\nB: The final position is 7 steps east of the starting point.\nC: The final position is 9 steps east of the starting point.\nD: The final position is 11"
+  },
+  {
+    "input": "Take 2 steps south. Take 3 steps north. Take 5 steps east. Take 1 steps east. Take 1 steps south. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps south.\nB: Take 3 steps north.\nC: Take 5 steps east.\nD: Take 1 step east.\nE: Take 1 step south.\nF: Take 3 steps east.\nG: Take 1 step east.\nH: Take 1 step south.\nI: Take 3 steps east.\nJ: Take 1 step east.\nK: Take 1 step south.\nL: Take 3 steps east.\nM: Take 1 step east.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps west. Take 3 steps east. Take 4 steps south. Take 2 steps north. Take 5 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "C: 3W, 3E, 4S, 2N,",
+    "correct": false,
+    "gen_text": " Take 3 steps west.\nB: Take 3 steps east.\nC: Take 4 steps south.\nD: Take 2 steps north.\nE: Take 5 steps north.\nF: Your final position.\n\nWhat is the correct order of steps to reach your final position?\n\nA: 3W, 3E, 4S, 2N, 5N\nB: 3W, 3E, 4S, 2N, 5S\nC: 3W, 3E, 4S, 2N,"
+  },
+  {
+    "input": "Take 4 steps east. Take 4 steps west. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 4 steps east.\nB: Take 4 steps west.\nC: Take 5 steps west.\nD: Take 5 steps east.\nE: Take 5 steps west.\nF: Take 5 steps east.\nG: Take 5 steps west.\nH: Take 5 steps east.\nI: Take 5 steps west.\nJ: Take 5 steps east.\nK: Take 5 steps west.\nL: Take 5 steps east.\nM: Take 5 steps west.\nN: Take 5 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 4 steps west. Take 5 steps east. Take 3 steps north. Take 2 steps south. Take 3 steps east. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: Finally, we take 3 steps east. This moves",
+    "correct": false,
+    "gen_text": " First, we take 4 steps west. This moves us 4 steps away from the starting point in a westward direction.\nB: Next, we take 5 steps east. This moves us 5 steps away from the starting point in an eastward direction.\nC: Then, we take 3 steps north. This moves us 3 steps away from the starting point in a northward direction.\nD: After that, we take 2 steps south. This moves us 2 steps away from the starting point in a southward direction.\nE: Finally, we take 3 steps east. This moves"
+  },
+  {
+    "input": "Take 3 steps west. Take 4 steps west. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 3 steps west.\nB: Take 4 steps west.\nC: Take 4 steps west.\nD: Take 3 steps west.\nE: Take 4 steps west.\nF: Take 3 steps west.\nG: Take 4 steps west.\nH: Take 3 steps west.\nI: Take 4 steps west.\nJ: Take 3 steps west.\nK: Take 4 steps west.\nL: Take 3 steps west.\nM: Take 4 steps west.\nN: Take 3 steps west.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps east. Take 2 steps south. Take 1 steps north. Take 1 steps south. Take 2 steps west. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "F: Take 3 steps south",
+    "correct": true,
+    "gen_text": " Take 2 steps east.\nB: Take 2 steps south.\nC: Take 1 step north.\nD: Take 1 step south.\nE: Take 2 steps west.\nF: Take 3 steps south.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps east.\nB: Take 2 steps south.\nC: Take 1 step north.\nD: Take 1 step south.\nE: Take 2 steps west.\nF: Take 3 steps south"
+  },
+  {
+    "input": "Take 1 steps east. Take 5 steps east. Take 1 steps west. Take 2 steps east. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: We",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step east.\nC: We take five steps east.\nD: We take one step west.\nE: We take two steps east.\nF: We take three steps east.\nG: We take one step west.\nH: We take two steps east.\nI: We take three steps east.\nJ: We take one step west.\nK: We take two steps east.\nL: We take three steps east.\nM: We take one step west.\nN: We take two steps east.\nO: We"
+  },
+  {
+    "input": "Take 4 steps north. Take 2 steps north. Take 1 steps south. Take 5 steps south. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps north.\nC: We take 2 steps north.\nD: We take 1 step south.\nE: We take 5 steps south.\nF: We take 4 steps north.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 1 steps south. Take 4 steps west. Take 4 steps north. Take 3 steps south. Take 1 steps west. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: Take 2 steps west",
+    "correct": true,
+    "gen_text": " Take 1 step south.\nB: Take 4 steps west.\nC: Take 4 steps north.\nD: Take 3 steps south.\nE: Take 1 step west.\nF: Take 2 steps west.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 1 step south.\nB: Take 4 steps west.\nC: Take 4 steps north.\nD: Take 3 steps south.\nE: Take 1 step west.\nF: Take 2 steps west"
+  },
+  {
+    "input": "Take 5 steps north. Take 1 steps east. Take 5 steps south. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: To find the final position, we need to add up the distances of all the steps. The total",
+    "correct": false,
+    "gen_text": " First, take 5 steps north. This will bring you to a point 5 steps north of the starting point.\nB: Next, take 1 step east. This will bring you to a point 1 step east of the starting point.\nC: Then, take 5 steps south. This will bring you to a point 5 steps south of the starting point.\nD: Finally, take 3 steps east. This will bring you to a point 3 steps east of the starting point.\nE: To find the final position, we need to add up the distances of all the steps. The total"
+  },
+  {
+    "input": "Take 2 steps south. Take 2 steps west. Take 2 steps north. Take 2 steps west. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "F: To find the direction of your final position from the starting",
+    "correct": false,
+    "gen_text": " First, take 2 steps south. This brings you to the point (0, 2).\nB: Next, take 2 steps west. This brings you to the point (2, 2).\nC: Then, take 2 steps north. This brings you to the point (2, 0).\nD: Finally, take 2 steps west. This brings you to the point (4, 2).\nE: So, your final position is (4, 2).\nF: To find the direction of your final position from the starting"
+  },
+  {
+    "input": "Take 1 steps west. Take 5 steps north. Take 2 steps north. Take 3 steps north. Take 1 steps east. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "The final position is 3 steps north and 1 step east of the starting point",
+    "correct": true,
+    "gen_text": " Take 1 step west.\nB: Take 5 steps north.\nC: Take 2 steps north.\nD: Take 3 steps north.\nE: Take 1 step east.\nF: Take 3 steps south.\nG: What direction is your final position from the starting point?\n\nAnswer: The final position is 3 steps north and 1 step east of the starting point.\n\nExplanation:\n\n1. Take 1 step west.\n2. Take 5 steps north.\n3. Take 2 steps north.\n4. Take 3 steps"
+  },
+  {
+    "input": "Take 4 steps north. Take 2 steps south. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "M: I take 4 steps north",
+    "correct": false,
+    "gen_text": " I take 4 steps north.\nB: I take 2 steps south.\nC: I take 4 steps south.\nD: I take 2 steps north.\nE: I take 4 steps north.\nF: I take 2 steps south.\nG: I take 4 steps south.\nH: I take 2 steps north.\nI: I take 4 steps north.\nJ: I take 2 steps south.\nK: I take 4 steps south.\nL: I take 2 steps north.\nM: I take 4 steps north.\n"
+  },
+  {
+    "input": "Take 2 steps north. Take 4 steps east. Take 1 steps north. Take 4 steps south. Take 4 steps west. Take 5 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: Take 5 steps north",
+    "correct": true,
+    "gen_text": " Take 2 steps north.\nB: Take 4 steps east.\nC: Take 1 step north.\nD: Take 4 steps south.\nE: Take 4 steps west.\nF: Take 5 steps north.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps north.\nB: Take 4 steps east.\nC: Take 1 step north.\nD: Take 4 steps south.\nE: Take 4 steps west.\nF: Take 5 steps north"
+  },
+  {
+    "input": "Take 1 steps west. Take 4 steps north. Take 5 steps south. Take 1 steps east. Take 5 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: Take 2 steps north",
+    "correct": true,
+    "gen_text": " Take 1 step west.\nB: Take 4 steps north.\nC: Take 5 steps south.\nD: Take 1 step east.\nE: Take 5 steps north.\nF: Take 2 steps north.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 1 step west.\nB: Take 4 steps north.\nC: Take 5 steps south.\nD: Take 1 step east.\nE: Take 5 steps north.\nF: Take 2 steps north"
+  },
+  {
+    "input": "Take 3 steps north. Take 4 steps south. Take 4 steps north. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: We are now 3 steps north and 3 steps",
+    "correct": true,
+    "gen_text": " We start at the starting point.\nB: We take 3 steps north, so we are now 3 steps north of the starting point.\nC: We take 4 steps south, so we are now 3 steps north and 4 steps south of the starting point.\nD: We take 4 steps north, so we are now 3 steps north and 4 steps south of the starting point.\nE: We take 1 step south, so we are now 3 steps north and 3 steps south of the starting point.\nF: We are now 3 steps north and 3 steps"
+  },
+  {
+    "input": "Take 3 steps east. Take 2 steps east. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: I take 2 steps east, so I am now 5",
+    "correct": true,
+    "gen_text": " I take 3 steps east, so I am now 3 steps east of the starting point.\nB: I take 2 steps east, so I am now 5 steps east of the starting point.\nC: I take 1 step west, so I am now 4 steps west of the starting point.\nD: I take 2 steps east, so I am now 6 steps east of the starting point.\nE: I take 1 step west, so I am now 3 steps west of the starting point.\nF: I take 2 steps east, so I am now 5"
+  },
+  {
+    "input": "Take 4 steps west. Take 3 steps north. Take 5 steps south. Take 2 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "G: We are now back at the starting point",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps west, which brings us to the west side of the starting point.\nC: We take 3 steps north, which brings us to the north side of the starting point.\nD: We take 5 steps south, which brings us to the south side of the starting point.\nE: We take 2 steps east, which brings us back to the east side of the starting point.\nF: We take 2 steps east again, which brings us back to the starting point.\nG: We are now back at the starting point."
+  },
+  {
+    "input": "Take 1 steps north. Take 1 steps south. Take 4 steps south. Take 4 steps west. Take 4 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "G: We are now",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take one step north, so we are now at (1,0).\nC: We take one step south, so we are now at (0,-1).\nD: We take four steps south, so we are now at (-4,-1).\nE: We take four steps west, so we are now at (-4,0).\nF: We take four steps east, so we are now at (-4,4).\nG: We are now"
+  },
+  {
+    "input": "Take 4 steps east. Take 4 steps west. Take 5 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "4. We take",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps east.\nC: We take 4 steps west.\nD: We take 5 steps east.\nE: We take 2 steps east.\nF: We are at the final position.\n\nWhat is the final position from the starting point?\n\nA: The final position is 2 steps east of the starting point.\n\nExplanation:\n\n1. We start at the starting point.\n2. We take 4 steps east.\n3. We take 4 steps west.\n4. We take"
+  },
+  {
+    "input": "Take 5 steps east. Take 5 steps east. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 5 steps east.\nB: Take 5 steps east.\nC: Take 2 steps west.\nD: Take 2 steps west.\nE: Take 2 steps west.\nF: Take 2 steps west.\nG: Take 2 steps west.\nH: Take 2 steps west.\nI: Take 2 steps west.\nJ: Take 2 steps west.\nK: Take 2 steps west.\nL: Take 2 steps west.\nM: Take 2 steps west.\nN: Take 2 steps west.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps west. Take 5 steps north. Take 4 steps east. Take 2 steps east. Take 4 steps west. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: Take 4 steps south",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 5 steps north.\nC: Take 4 steps east.\nD: Take 2 steps east.\nE: Take 4 steps west.\nF: Take 4 steps south.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps west.\nB: Take 5 steps north.\nC: Take 4 steps east.\nD: Take 2 steps east.\nE: Take 4 steps west.\nF: Take 4 steps south"
+  },
+  {
+    "input": "Take 2 steps east. Take 1 steps south. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 1 step south.\nC: Take 1 step north.\nD: Take 2 steps east.\nE: Take 1 step south.\nF: Take 1 step north.\nG: Take 2 steps east.\nH: Take 1 step south.\nI: Take 1 step north.\nJ: Take 2 steps east.\nK: Take 1 step south.\nL: Take 1 step north.\nM: Take 2 steps east.\nN: Take 1 step south.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps north. Take 5 steps south. Take 2 steps north. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "E: So, our final position is 3 steps north,",
+    "correct": false,
+    "gen_text": " First, we take 3 steps north. This moves us 3 steps away from the starting point.\nB: Next, we take 5 steps south. This moves us 5 steps away from the starting point, but in the opposite direction.\nC: Then, we take 2 steps north. This moves us 2 steps away from the starting point, but in the same direction as before.\nD: Finally, we take 1 step west. This moves us 1 step away from the starting point, but in the opposite direction.\nE: So, our final position is 3 steps north, "
+  },
+  {
+    "input": "Take 4 steps south. Take 4 steps south. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "J: Step 10: Take 4 steps south",
+    "correct": true,
+    "gen_text": " Step 1: Take 4 steps south.\nB: Step 2: Take 4 steps south.\nC: Step 3: Take 5 steps south.\nD: Step 4: Take 4 steps south.\nE: Step 5: Take 5 steps south.\nF: Step 6: Take 4 steps south.\nG: Step 7: Take 5 steps south.\nH: Step 8: Take 4 steps south.\nI: Step 9: Take 5 steps south.\nJ: Step 10: Take 4 steps south."
+  },
+  {
+    "input": "Take 4 steps east. Take 5 steps west. Take 4 steps east. Take 2 steps west. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps east.\nC: We take 5 steps west.\nD: We take 4 steps east.\nE: We take 2 steps west.\nF: We take 3 steps east.\nG: We are at the final position.\nH: We are 3 steps east from the starting point.\nI: We are 2 steps west from the starting point.\nJ: We are 1 step east from the starting point.\nK: We are 1 step west from the starting point.\nL: We are"
+  },
+  {
+    "input": "Take 3 steps north. Take 3 steps south. Take 2 steps east. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "I hope this helps! Let me know",
+    "correct": false,
+    "gen_text": " First, we take 3 steps north. This brings us to the point 3 north of the starting point.\nB: Next, we take 3 steps south. This brings us back to the starting point.\nC: Then, we take 2 steps east. This brings us to the point 2 east of the starting point.\nD: Finally, we take 3 steps east. This brings us back to the starting point.\nSo, our final position is the same as the starting point.\nTherefore, the direction from the starting point is not specified.\n\nI hope this helps! Let me know"
+  },
+  {
+    "input": "Take 2 steps west. Take 3 steps east. Take 2 steps west. Take 1 steps west. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps west.\nC: We take 3 steps east.\nD: We take 2 steps west.\nE: We take 1 step west.\nF: We take 3 steps west.\nG: We are at the final position.\nH: We are 3 steps west of the starting point.\nI: We are 2 steps west of the starting point.\nJ: We are 1 step west of the starting point.\nK: We are 3 steps west of the starting point.\nL: We are"
+  },
+  {
+    "input": "Take 3 steps east. Take 5 steps west. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "M: I take 3 steps east",
+    "correct": false,
+    "gen_text": " I take 3 steps east.\nB: I take 5 steps west.\nC: I take 4 steps west.\nD: I take 3 steps east.\nE: I take 5 steps west.\nF: I take 4 steps west.\nG: I take 3 steps east.\nH: I take 5 steps west.\nI: I take 4 steps west.\nJ: I take 3 steps east.\nK: I take 5 steps west.\nL: I take 4 steps west.\nM: I take 3 steps east.\n"
+  },
+  {
+    "input": "Take 3 steps east. Take 5 steps west. Take 4 steps south. Take 5 steps east. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "D: 3, 5, 4,",
+    "correct": false,
+    "gen_text": " Take 3 steps east.\nB: Take 5 steps west.\nC: Take 4 steps south.\nD: Take 5 steps east.\nE: Take 4 steps north.\nF: Your final position.\n\nWhat is the correct order of steps to reach your final position?\n\nA: 3, 5, 4, 5, 4\nB: 3, 5, 4, 5, 4\nC: 3, 5, 4, 5, 4\nD: 3, 5, 4,"
+  },
+  {
+    "input": "Take 2 steps south. Take 1 steps east. Take 2 steps north. Take 2 steps east. Take 1 steps east. Take 1 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: We take 1 step east, which means we end up at (",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take 2 steps south, which means we end up at (0,-2).\nC: We take 1 step east, which means we end up at (-1,-2).\nD: We take 2 steps north, which means we end up at (-1,-1).\nE: We take 1 step east, which means we end up at (-1,0).\nF: We take 1 step east, which means we end up at ("
+  },
+  {
+    "input": "Take 1 steps south. Take 4 steps north. Take 4 steps north. Take 1 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "N: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step south.\nC: We take four steps north.\nD: We take four steps north.\nE: We take one step north.\nF: We are at the final position.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\nN: We are"
+  },
+  {
+    "input": "Take 1 steps north. Take 2 steps west. Take 2 steps east. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E) None of the above",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 2 steps west.\nC: Take 2 steps east.\nD: Take 2 steps north.\nE: Final position.\n\nWhat is the final position from the starting point?\n\nA) North\nB) West\nC) East\nD) South\nE) None of the above\n\nAnswer: E) None of the above\n\nExplanation:\n\nThe steps taken are:\n\n1. North\n2. West\n3. East\n4. North\n\nThe final position is not determined by these steps, as"
+  },
+  {
+    "input": "Take 2 steps west. Take 2 steps south. Take 1 steps west. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 2 steps south.\nC: Take 1 step west.\nD: Take 2 steps north.\nE: Take 1 step east.\nF: Take 2 steps south.\nG: Take 1 step west.\nH: Take 2 steps north.\nI: Take 1 step east.\nJ: Take 2 steps south.\nK: Take 1 step west.\nL: Take 2 steps north.\nM: Take 1 step east.\nN: Take 2 steps south.\nO: Take "
+  },
+  {
+    "input": "Take 1 steps north. Take 1 steps west. Take 5 steps east. Take 3 steps east. Take 5 steps west. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: Take 2 steps west",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 1 step west.\nC: Take 5 steps east.\nD: Take 3 steps east.\nE: Take 5 steps west.\nF: Take 2 steps west.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 1 step north.\nB: Take 1 step west.\nC: Take 5 steps east.\nD: Take 3 steps east.\nE: Take 5 steps west.\nF: Take 2 steps west"
+  },
+  {
+    "input": "Take 4 steps east. Take 1 steps east. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 4 steps east.\nB: Take 1 step east.\nC: Take 3 steps west.\nD: Take 4 steps west.\nE: Take 1 step west.\nF: Take 3 steps east.\nG: Take 4 steps east.\nH: Take 1 step east.\nI: Take 3 steps west.\nJ: Take 4 steps west.\nK: Take 1 step west.\nL: Take 3 steps east.\nM: Take 4 steps east.\nN: Take 1 step east.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps south. Take 3 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take -",
+    "correct": false,
+    "gen_text": " Take 3 steps south.\nB: Take 3 steps north.\nC: Take 2 steps north.\nD: Take 2 steps south.\nE: Take 1 step north.\nF: Take 1 step south.\nG: Take 0 steps.\nH: Take -1 step.\nI: Take -2 steps.\nJ: Take -3 steps.\nK: Take -4 steps.\nL: Take -5 steps.\nM: Take -6 steps.\nN: Take -7 steps.\nO: Take -"
+  },
+  {
+    "input": "Take 4 steps south. Take 5 steps north. Take 3 steps south. Take 5 steps north. Take 2 steps north. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "L: We are 4 steps south",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps south.\nC: We take 5 steps north.\nD: We take 3 steps south.\nE: We take 5 steps north.\nF: We take 2 steps north.\nG: We take 1 step south.\nH: We are at the final position.\nI: We are 1 step south of the starting point.\nJ: We are 2 steps north of the starting point.\nK: We are 3 steps south of the starting point.\nL: We are 4 steps south"
+  },
+  {
+    "input": "Take 2 steps south. Take 4 steps north. Take 2 steps south. Take 2 steps east. Take 2 steps north. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: Take 2 steps south",
+    "correct": false,
+    "gen_text": " Take 2 steps south.\nB: Take 4 steps north.\nC: Take 2 steps south.\nD: Take 2 steps east.\nE: Take 2 steps north.\nF: Take 2 steps south.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps south.\nB: Take 4 steps north.\nC: Take 2 steps south.\nD: Take 2 steps east.\nE: Take 2 steps north.\nF: Take 2 steps south"
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps south. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E: We are now at the position (0,-5)",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps north, which means we move 4 units to the right. Our new position is (4,0).\nC: We take 4 steps south, which means we move 4 units to the left. Our new position is (0,-4).\nD: We take 1 step south, which means we move 1 unit to the left. Our new position is (0,-5).\nE: We are now at the position (0,-5).\n"
+  },
+  {
+    "input": "Take 3 steps south. Take 3 steps east. Take 3 steps north. Take 3 steps west. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E: I take 2 steps east, so I am",
+    "correct": true,
+    "gen_text": " I take 3 steps south, so I am now 3 steps away from the starting point in a southeasterly direction.\nB: I take 3 steps east, so I am now 3 steps away from the starting point in an easterly direction.\nC: I take 3 steps north, so I am now 3 steps away from the starting point in a northeasterly direction.\nD: I take 3 steps west, so I am now 3 steps away from the starting point in a westerly direction.\nE: I take 2 steps east, so I am"
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps south. Take 5 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "A: B, C, D,",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps north.\nC: We take 4 steps south.\nD: We take 5 steps north.\nE: We are at the final position.\n\nWhat is the correct order of steps?\n\nA: B, C, D, E\nB: C, D, B, E\nC: D, B, C, E\nD: E, B, C, D\nE: E, D, C, B\n\nWhat is the correct order of steps?\n\nA: B, C, D,"
+  },
+  {
+    "input": "Take 1 steps south. Take 5 steps north. Take 5 steps south. Take 1 steps north. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 1 step south.\nC: We take 5 steps north.\nD: We take 5 steps south.\nE: We take 1 step north.\nF: We take 4 steps west.\nG: We are at our final position.\nH: We are 4 steps west of our starting point.\nI: We are 1 step north of our starting point.\nJ: We are 5 steps south of our starting point.\nK: We are 5 steps north of our starting point.\nL: We are"
+  },
+  {
+    "input": "Take 3 steps east. Take 4 steps east. Take 5 steps east. Take 2 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "E) 0 steps east",
+    "correct": true,
+    "gen_text": " Take 3 steps east.\nB: Take 4 steps east.\nC: Take 5 steps east.\nD: Take 2 steps east.\nE: Final position.\n\nWhat is the final position from the starting point?\n\nA) 3 steps east\nB) 4 steps east\nC) 5 steps east\nD) 2 steps east\nE) 0 steps east\n\nAnswer: E) 0 steps east\n\nExplanation:\n\nWe can see that the final position is 0 steps east from the starting point.\n\nTherefore, the correct"
+  },
+  {
+    "input": "Take 2 steps east. Take 2 steps east. Take 4 steps east. Take 5 steps east. Take 1 steps west. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps east.\nC: We take 2 steps east.\nD: We take 4 steps east.\nE: We take 5 steps east.\nF: We take 1 step west.\nG: We take 3 steps east.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 4 steps east. Take 1 steps west. Take 3 steps east. Take 2 steps east. Take 2 steps north. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: Take 2 steps south",
+    "correct": false,
+    "gen_text": " Take 4 steps east.\nB: Take 1 step west.\nC: Take 3 steps east.\nD: Take 2 steps east.\nE: Take 2 steps north.\nF: Take 2 steps south.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 4 steps east.\nB: Take 1 step west.\nC: Take 3 steps east.\nD: Take 2 steps east.\nE: Take 2 steps north.\nF: Take 2 steps south"
+  },
+  {
+    "input": "Take 5 steps west. Take 1 steps north. Take 4 steps west. Take 1 steps south. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "K: We can use the information given",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps west.\nC: We take 1 step north.\nD: We take 4 steps west.\nE: We take 1 step south.\nF: We take 1 step west.\nG: We are at the final position.\nH: We need to find the direction of the final position from the starting point.\nI: We can use the information given in the problem to find the direction.\nJ: We can use the information given in the problem to find the direction.\nK: We can use the information given"
+  },
+  {
+    "input": "Take 1 steps north. Take 4 steps north. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step north.\nB: Take 4 steps north.\nC: Take 3 steps south.\nD: Take 1 step north.\nE: Take 4 steps north.\nF: Take 3 steps south.\nG: Take 1 step north.\nH: Take 4 steps north.\nI: Take 3 steps south.\nJ: Take 1 step north.\nK: Take 4 steps north.\nL: Take 3 steps south.\nM: Take 1 step north.\nN: Take 4 steps north.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps west. Take 4 steps north. Take 1 steps east. Take 4 steps south. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "We",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 4 steps north.\nC: Take 1 step east.\nD: Take 4 steps south.\nE: Take 3 steps west.\nF: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 2 steps west.\nB: Take 4 steps north.\nC: Take 1 step east.\nD: Take 4 steps south.\nE: Take 3 steps west.\nF: What direction is your final position from the starting point?\n\nWe"
+  },
+  {
+    "input": "Take 4 steps north. Take 3 steps north. Take 2 steps east. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: So, your final position is 2 steps east and 2 steps west of the starting point",
+    "correct": false,
+    "gen_text": " First, take 4 steps north. This will bring you to a point 4 steps north of the starting point.\nB: Next, take 3 steps north. This will bring you to a point 3 steps north of the starting point.\nC: Then, take 2 steps east. This will bring you to a point 2 steps east of the starting point.\nD: Finally, take 2 steps west. This will bring you to a point 2 steps west of the starting point.\nE: So, your final position is 2 steps east and 2 steps west of the starting point."
+  },
+  {
+    "input": "Take 2 steps west. Take 5 steps east. Take 3 steps east. Take 3 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 5 steps east.\nC: Take 3 steps east.\nD: Take 3 steps west.\nE: Take 2 steps west.\nF: Take 5 steps east.\nG: Take 3 steps east.\nH: Take 3 steps west.\nI: Take 2 steps west.\nJ: Take 5 steps east.\nK: Take 3 steps east.\nL: Take 3 steps west.\nM: Take 2 steps west.\nN: Take 5 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps south. Take 4 steps north. Take 3 steps north. Take 2 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "E: Your final position is the same as your starting position",
+    "correct": false,
+    "gen_text": " Take 2 steps south.\nB: Take 4 steps north.\nC: Take 3 steps north.\nD: Take 2 steps north.\nE: Your final position is the same as your starting position.\n\nWhat is the correct answer?\n\nA: Take 2 steps south.\nB: Take 4 steps north.\nC: Take 3 steps north.\nD: Take 2 steps north.\nE: Your final position is the same as your starting position.\n\nThe correct answer is E: Your final position is the same as your starting position.\n\nEx"
+  },
+  {
+    "input": "Take 2 steps east. Take 1 steps south. Take 1 steps west. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 1 step south.\nC: Take 1 step west.\nD: Take 1 step west.\nE: Take 1 step south.\nF: Take 1 step east.\nG: Take 1 step west.\nH: Take 1 step east.\nI: Take 1 step south.\nJ: Take 1 step west.\nK: Take 1 step east.\nL: Take 1 step south.\nM: Take 1 step west.\nN: Take 1 step east.\nO: Take "
+  },
+  {
+    "input": "Take 4 steps north. Take 4 steps south. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "M: I take 4 steps north",
+    "correct": true,
+    "gen_text": " I take 4 steps north.\nB: I take 4 steps south.\nC: I take 4 steps north.\nD: I take 4 steps south.\nE: I take 4 steps north.\nF: I take 4 steps south.\nG: I take 4 steps north.\nH: I take 4 steps south.\nI: I take 4 steps north.\nJ: I take 4 steps south.\nK: I take 4 steps north.\nL: I take 4 steps south.\nM: I take 4 steps north.\n"
+  },
+  {
+    "input": "Take 5 steps south. Take 2 steps east. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 5 steps south.\nB: Take 2 steps east.\nC: Take 2 steps west.\nD: Take 5 steps south.\nE: Take 2 steps east.\nF: Take 2 steps west.\nG: Take 5 steps south.\nH: Take 2 steps east.\nI: Take 2 steps west.\nJ: Take 5 steps south.\nK: Take 2 steps east.\nL: Take 2 steps west.\nM: Take 5 steps south.\nN: Take 2 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 2 steps north. Take 3 steps south. Take 2 steps north. Take 4 steps south. Take 1 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "L: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 2 steps north.\nC: We take 3 steps south.\nD: We take 2 steps north.\nE: We take 4 steps south.\nF: We take 1 step south.\nG: We are at the final position.\nH: We are 1 step south of the starting point.\nI: We are 2 steps north of the starting point.\nJ: We are 3 steps south of the starting point.\nK: We are 2 steps north of the starting point.\nL: We are"
+  },
+  {
+    "input": "Take 4 steps west. Take 1 steps west. Take 5 steps east. Take 5 steps south. Take 5 steps north. Take 5 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "L: We are 5 steps east",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps west.\nC: We take 1 step west.\nD: We take 5 steps east.\nE: We take 5 steps south.\nF: We take 5 steps north.\nG: We take 5 steps south.\nH: We are at the final position.\nI: What direction is our final position from the starting point?\nJ: We are 5 steps south from the starting point.\nK: We are 5 steps north from the starting point.\nL: We are 5 steps east"
+  },
+  {
+    "input": "Take 1 steps west. Take 2 steps east. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 1 step west.\nB: Take 2 steps east.\nC: Take 4 steps west.\nD: Take 1 step east.\nE: Take 2 steps west.\nF: Take 4 steps east.\nG: Take 1 step west.\nH: Take 2 steps east.\nI: Take 4 steps west.\nJ: Take 1 step east.\nK: Take 2 steps west.\nL: Take 4 steps east.\nM: Take 1 step west.\nN: Take 2 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 1 steps south. Take 5 steps east. Take 4 steps west. Take 1 steps west. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "L: We are five steps east of the starting point",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step south.\nC: We take five steps east.\nD: We take four steps west.\nE: We take one step west.\nF: We take three steps south.\nG: We are now at the final position.\nH: What direction is our final position from the starting point?\nI: We are now at the final position.\nJ: We are three steps south of the starting point.\nK: We are one step west of the starting point.\nL: We are five steps east of the starting point.\n"
+  },
+  {
+    "input": "Take 4 steps south. Take 3 steps south. Take 5 steps west. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E: We take 5 steps east, which means we move 5 units to the left",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps south, which means we move 4 units down. Our new position is (0,-4).\nC: We take 3 steps south, which means we move 3 units down. Our new position is (0,-7).\nD: We take 5 steps west, which means we move 5 units to the right. Our new position is (5,-7).\nE: We take 5 steps east, which means we move 5 units to the left."
+  },
+  {
+    "input": "Take 2 steps west. Take 5 steps west. Take 4 steps east. Take 4 steps west. What direction is your final position from the starting point?",
+    "target": "west",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps west.\nB: Take 5 steps west.\nC: Take 4 steps east.\nD: Take 4 steps west.\nE: Take 2 steps east.\nF: Take 5 steps east.\nG: Take 4 steps west.\nH: Take 4 steps east.\nI: Take 2 steps west.\nJ: Take 5 steps west.\nK: Take 4 steps east.\nL: Take 4 steps west.\nM: Take 2 steps east.\nN: Take 5 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 3 steps west. Take 5 steps south. Take 2 steps west. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E: We take 5 steps east, which means we move 5 units up. Our",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps west, which means we move 3 units to the right. Our new position is (3,0).\nC: We take 5 steps south, which means we move 5 units down. Our new position is (3,-5).\nD: We take 2 steps west, which means we move 2 units to the right. Our new position is (5,-5).\nE: We take 5 steps east, which means we move 5 units up. Our"
+  },
+  {
+    "input": "Take 5 steps north. Take 4 steps north. Take 1 steps south. Take 5 steps north. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps north.\nC: We take 4 steps north.\nD: We take 1 step south.\nE: We take 5 steps north.\nF: We take 4 steps north.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 2 steps east. Take 5 steps east. Take 4 steps north. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps east.\nB: Take 5 steps east.\nC: Take 4 steps north.\nD: Take 4 steps south.\nE: Take 2 steps east.\nF: Take 5 steps east.\nG: Take 4 steps north.\nH: Take 4 steps south.\nI: Take 2 steps east.\nJ: Take 5 steps east.\nK: Take 4 steps north.\nL: Take 4 steps south.\nM: Take 2 steps east.\nN: Take 5 steps east.\nO: Take "
+  },
+  {
+    "input": "Take 1 steps east. Take 4 steps east. Take 5 steps west. Take 1 steps east. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "N: We are at",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step east.\nC: We take four steps east.\nD: We take five steps west.\nE: We take one step east.\nF: We take five steps east.\nG: We are at the final position.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\nN: We are at"
+  },
+  {
+    "input": "Take 4 steps east. Take 4 steps west. Take 3 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "2. Take",
+    "correct": false,
+    "gen_text": " Take 4 steps east.\nB: Take 4 steps west.\nC: Take 3 steps north.\nD: Your final position is east of the starting point.\nE: Your final position is west of the starting point.\nF: Your final position is north of the starting point.\nG: Your final position is south of the starting point.\nH: Your final position is not determined.\n\nWhat is the correct answer?\n\nA: Your final position is east of the starting point.\n\nExplanation:\n\n1. Take 4 steps east.\n2. Take"
+  },
+  {
+    "input": "Take 5 steps east. Take 1 steps east. Take 1 steps east. Take 1 steps east. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "Therefore, your final position is 3 steps away from the starting point",
+    "correct": false,
+    "gen_text": " You take 5 steps east, so you are now 5 steps away from the starting point.\nB: You take 1 step east, so you are now 6 steps away from the starting point.\nC: You take 1 step east, so you are now 7 steps away from the starting point.\nD: You take 1 step east, so you are now 8 steps away from the starting point.\nE: You take 5 steps west, so you are now 3 steps away from the starting point.\nTherefore, your final position is 3 steps away from the starting point."
+  },
+  {
+    "input": "Take 4 steps east. Take 4 steps east. Take 1 steps west. Take 5 steps south. Take 5 steps north. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "M: We are at the final position",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 4 steps east.\nC: We take 4 steps east.\nD: We take 1 step west.\nE: We take 5 steps south.\nF: We take 5 steps north.\nG: We take 3 steps east.\nH: We are at the final position.\nI: We are at the final position.\nJ: We are at the final position.\nK: We are at the final position.\nL: We are at the final position.\nM: We are at the final position.\n"
+  },
+  {
+    "input": "Take 5 steps north. Take 1 steps east. Take 5 steps south. Take 4 steps north. Take 4 steps south. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "K: We can use the information given",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps north.\nC: We take 1 step east.\nD: We take 5 steps south.\nE: We take 4 steps north.\nF: We take 4 steps south.\nG: We are at the final position.\nH: We need to find the direction of the final position from the starting point.\nI: We can use the information given in the problem to find the direction.\nJ: We can use the information given in the problem to find the direction.\nK: We can use the information given"
+  },
+  {
+    "input": "Take 2 steps south. Take 4 steps south. Take 3 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "O: Take",
+    "correct": false,
+    "gen_text": " Take 2 steps south.\nB: Take 4 steps south.\nC: Take 3 steps south.\nD: Take 1 step south.\nE: Take 2 steps north.\nF: Take 4 steps north.\nG: Take 3 steps north.\nH: Take 1 step north.\nI: Take 2 steps east.\nJ: Take 4 steps east.\nK: Take 3 steps east.\nL: Take 1 step east.\nM: Take 2 steps west.\nN: Take 4 steps west.\nO: Take "
+  },
+  {
+    "input": "Take 4 steps north. Take 1 steps north. Take 1 steps north. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "north",
+    "predicted": "F: We take 1 step north, which means we end up at (11,0)",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take 4 steps north, which means we end up at (4,0).\nC: We take 1 step north, which means we end up at (5,0).\nD: We take 1 step north, which means we end up at (6,0).\nE: We take 4 steps north, which means we end up at (10,0).\nF: We take 1 step north, which means we end up at (11,0)"
+  },
+  {
+    "input": "Take 3 steps east. Take 4 steps east. Take 2 steps west. Take 4 steps east. Take 4 steps south. Take 4 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: Take 4 steps north",
+    "correct": false,
+    "gen_text": " Take 3 steps east.\nB: Take 4 steps east.\nC: Take 2 steps west.\nD: Take 4 steps east.\nE: Take 4 steps south.\nF: Take 4 steps north.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 3 steps east.\nB: Take 4 steps east.\nC: Take 2 steps west.\nD: Take 4 steps east.\nE: Take 4 steps south.\nF: Take 4 steps north"
+  },
+  {
+    "input": "Take 1 steps north. Take 4 steps north. Take 5 steps south. Take 2 steps south. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "N: We are",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take one step north.\nC: We take four steps north.\nD: We take five steps south.\nE: We take two steps south.\nF: We are at the final position.\nG: We are at the starting point.\nH: We are at the final position.\nI: We are at the starting point.\nJ: We are at the final position.\nK: We are at the starting point.\nL: We are at the final position.\nM: We are at the starting point.\nN: We are"
+  },
+  {
+    "input": "Take 3 steps west. Take 1 steps north. Take 2 steps south. Take 1 steps south. Take 3 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E: We take 1 step south, which means we move 1 unit down. Our new position is",
+    "correct": true,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps west, which means we move 3 units to the right. Our new position is (3,0).\nC: We take 1 step north, which means we move 1 unit up. Our new position is (3,1).\nD: We take 2 steps south, which means we move 2 units down. Our new position is (3,-1).\nE: We take 1 step south, which means we move 1 unit down. Our new position is"
+  },
+  {
+    "input": "Take 3 steps east. Take 1 steps west. Take 4 steps south. Take 2 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E) None of the above",
+    "correct": false,
+    "gen_text": " Take 3 steps east.\nB: Take 1 step west.\nC: Take 4 steps south.\nD: Take 2 steps west.\nE: Final position.\n\nWhat is the final position from the starting point?\n\nA) East\nB) West\nC) South\nD) North\nE) None of the above\n\nAnswer: E) None of the above\n\nExplanation:\n\nThe steps taken are:\n\nA: Take 3 steps east.\nB: Take 1 step west.\nC: Take 4 steps south.\nD"
+  },
+  {
+    "input": "Take 3 steps west. Take 3 steps south. Take 4 steps east. Take 1 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E: We take 1 step west, which means we move 1 unit to the right",
+    "correct": false,
+    "gen_text": " We start at the origin (0,0).\nB: We take 3 steps west, which means we move 3 units to the right. Our new position is (3,0).\nC: We take 3 steps south, which means we move 3 units down. Our new position is (3,-3).\nD: We take 4 steps east, which means we move 4 units to the right. Our new position is (7,-3).\nE: We take 1 step west, which means we move 1 unit to the right"
+  },
+  {
+    "input": "Take 4 steps south. Take 5 steps east. Take 5 steps north. Take 2 steps south. Take 5 steps west. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "E: Now, we take 5 steps west. This brings us to a point 5 steps west of",
+    "correct": false,
+    "gen_text": " We start by taking 4 steps south. This brings us to a point 4 steps south of the starting point.\nB: Next, we take 5 steps east. This brings us to a point 5 steps east of the starting point.\nC: Then, we take 5 steps north. This brings us to a point 5 steps north of the starting point.\nD: Finally, we take 2 steps south. This brings us to a point 2 steps south of the starting point.\nE: Now, we take 5 steps west. This brings us to a point 5 steps west of"
+  },
+  {
+    "input": "Take 4 steps south. Take 4 steps north. Take 3 steps south. Take 2 steps east. Take 3 steps east. Take 3 steps north. What direction is your final position from the starting point?",
+    "target": "east",
+    "predicted": "F: Take 3 steps north",
+    "correct": false,
+    "gen_text": " Take 4 steps south.\nB: Take 4 steps north.\nC: Take 3 steps south.\nD: Take 2 steps east.\nE: Take 3 steps east.\nF: Take 3 steps north.\nG: What direction is your final position from the starting point?\n\nLet's analyze the steps:\n\nA: Take 4 steps south.\nB: Take 4 steps north.\nC: Take 3 steps south.\nD: Take 2 steps east.\nE: Take 3 steps east.\nF: Take 3 steps north"
+  },
+  {
+    "input": "Take 5 steps west. Take 1 steps south. Take 2 steps north. Take 5 steps south. Take 5 steps east. What direction is your final position from the starting point?",
+    "target": "south",
+    "predicted": "K: We",
+    "correct": false,
+    "gen_text": " We start at the starting point.\nB: We take 5 steps west.\nC: We take 1 step south.\nD: We take 2 steps north.\nE: We take 5 steps south.\nF: We take 5 steps east.\nG: We are at the final position.\nH: We are 5 steps east and 2 steps north of the starting point.\nI: We are 5 steps east and 1 step south of the starting point.\nJ: We are 5 steps east and 2 steps north of the starting point.\nK: We"
+  }
+]

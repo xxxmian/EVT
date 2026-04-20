@@ -1,0 +1,29 @@
+{
+  "model": "qwen32b",
+  "config": {
+    "spatial_tasks": [
+      "reasoning_about_colored_objects"
+    ],
+    "control_tasks": [
+      "web_of_lies"
+    ],
+    "n_samples": 150,
+    "description": "Qwen3-VL-32B, mid block, \u03b1=1.0, DiffMean axis"
+  },
+  "point_dd": 1.0533333333333332,
+  "ci_95": [
+    0.92,
+    1.1800000000000002
+  ],
+  "n_boot": 10000,
+  "per_task": {
+    "reasoning_about_colored_objects": {
+      "baseline": 0.8933333333333333,
+      "intervention": 0.03333333333333333
+    },
+    "web_of_lies": {
+      "baseline": 0.26,
+      "intervention": 0.4533333333333333
+    }
+  }
+}

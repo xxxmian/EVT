@@ -1,0 +1,86 @@
+{
+  "model": "Qwen3-VL-30B-A3B",
+  "n_samples": 250,
+  "intervention_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "block": "early",
+  "alpha": 1.0,
+  "axis_method": "Per-layer DiffMean",
+  "tasks": {
+    "navigate": {
+      "spatial_score": 5,
+      "short_name": "navigate",
+      "baseline_accuracy": 0.7044534412955465,
+      "baseline_n": 247,
+      "early_accuracy": 0.5748987854251012,
+      "early_n": 247,
+      "delta": -0.12955465587044535
+    },
+    "relative_position": {
+      "spatial_score": 4,
+      "short_name": "relative_pos",
+      "baseline_accuracy": 0.8,
+      "baseline_n": 250,
+      "early_accuracy": 0.676,
+      "early_n": 250,
+      "delta": -0.124
+    },
+    "reasoning_about_colored_objects": {
+      "spatial_score": 3,
+      "short_name": "colored_obj",
+      "baseline_accuracy": 0.8016194331983806,
+      "baseline_n": 247,
+      "early_accuracy": 0.1700404858299595,
+      "early_n": 247,
+      "delta": -0.631578947368421
+    },
+    "temporal_simple": {
+      "spatial_score": 2,
+      "short_name": "temporal",
+      "baseline_accuracy": 0.94,
+      "baseline_n": 250,
+      "early_accuracy": 0.5,
+      "early_n": 250,
+      "delta": -0.43999999999999995
+    },
+    "date_understanding": {
+      "spatial_score": 1.5,
+      "short_name": "date",
+      "baseline_accuracy": 0.6842105263157895,
+      "baseline_n": 247,
+      "early_accuracy": 0.19838056680161945,
+      "early_n": 247,
+      "delta": -0.4858299595141701
+    },
+    "causal_judgement": {
+      "spatial_score": 1,
+      "short_name": "causal",
+      "baseline_accuracy": 0.6739130434782609,
+      "baseline_n": 184,
+      "early_accuracy": 0.483695652173913,
+      "early_n": 184,
+      "delta": -0.19021739130434784
+    },
+    "boolean_expressions": {
+      "spatial_score": 0,
+      "short_name": "boolean",
+      "baseline_accuracy": 0.9311740890688259,
+      "baseline_n": 247,
+      "early_accuracy": 0.4817813765182186,
+      "early_n": 247,
+      "delta": -0.4493927125506073
+    }
+  }
+}

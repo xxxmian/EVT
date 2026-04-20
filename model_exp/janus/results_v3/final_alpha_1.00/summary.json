@@ -1,0 +1,47 @@
+{
+  "condition": "final",
+  "alpha": 1.0,
+  "target_layers": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "model": "Janus-Pro-7B",
+  "axes_source": "gen_path",
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.496,
+      "n_examples": 250,
+      "n_correct": 124
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.82,
+      "n_examples": 250,
+      "n_correct": 205
+    },
+    "web_of_lies": {
+      "group": "control",
+      "accuracy": 0.556,
+      "n_examples": 250,
+      "n_correct": 139
+    },
+    "variant_A": {
+      "group": "spatial",
+      "accuracy": 0.264,
+      "n_examples": 250,
+      "n_correct": 66
+    },
+    "variant_C": {
+      "group": "spatial",
+      "accuracy": 0.816,
+      "n_examples": 250,
+      "n_correct": 204
+    }
+  }
+}

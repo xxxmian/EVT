@@ -1,0 +1,516 @@
+{
+  "model": "8B",
+  "hf_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "n_samples": 150,
+  "num_layers": 36,
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.66,
+      "n": 150
+    },
+    "boolean_expressions": {
+      "accuracy": 0.92,
+      "n": 150
+    },
+    "logical_deduction_three_objects": {
+      "accuracy": 0.9133333333333333,
+      "n": 150
+    },
+    "movie_recommendation": {
+      "accuracy": 0.7933333333333333,
+      "n": 150
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.8133333333333334,
+      "n": 150
+    },
+    "date_understanding": {
+      "accuracy": 0.7466666666666667,
+      "n": 150
+    },
+    "temporal_sequences": {
+      "accuracy": 0.6933333333333334,
+      "n": 150
+    },
+    "hyperbaton": {
+      "accuracy": 0.6933333333333334,
+      "n": 150
+    },
+    "snarks": {
+      "accuracy": 0.6733333333333333,
+      "n": 150
+    },
+    "sports_understanding": {
+      "accuracy": 0.68,
+      "n": 150
+    },
+    "ruin_names": {
+      "accuracy": 0.68,
+      "n": 150
+    },
+    "logical_deduction_five_objects": {
+      "accuracy": 0.5866666666666667,
+      "n": 150
+    },
+    "salient_translation_error_detection": {
+      "accuracy": 0.64,
+      "n": 150
+    },
+    "causal_judgement": {
+      "accuracy": 0.6,
+      "n": 150
+    },
+    "logical_deduction_seven_objects": {
+      "accuracy": 0.6066666666666667,
+      "n": 150
+    },
+    "penguins_in_a_table": {
+      "accuracy": 0.5874125874125874,
+      "n": 143
+    },
+    "disambiguation_qa": {
+      "accuracy": 0.49333333333333335,
+      "n": 150
+    },
+    "geometric_shapes": {
+      "accuracy": 0.46,
+      "n": 150
+    },
+    "web_of_lies": {
+      "accuracy": 0.44,
+      "n": 150
+    }
+  },
+  "interventions": [
+    {
+      "block": "early",
+      "alpha": 1.0,
+      "layers": [
+        0,
+        8
+      ],
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.6533333333333333,
+          "delta": -0.00666666666666671
+        },
+        "boolean_expressions": {
+          "accuracy": 0.8333333333333334,
+          "delta": -0.08666666666666667
+        },
+        "logical_deduction_three_objects": {
+          "accuracy": 0.8466666666666667,
+          "delta": -0.06666666666666665
+        },
+        "movie_recommendation": {
+          "accuracy": 0.6133333333333333,
+          "delta": -0.18000000000000005
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.5266666666666666,
+          "delta": -0.28666666666666674
+        },
+        "date_understanding": {
+          "accuracy": 0.5266666666666666,
+          "delta": -0.22000000000000008
+        },
+        "temporal_sequences": {
+          "accuracy": 0.25333333333333335,
+          "delta": -0.44
+        },
+        "hyperbaton": {
+          "accuracy": 0.62,
+          "delta": -0.07333333333333336
+        },
+        "snarks": {
+          "accuracy": 0.6133333333333333,
+          "delta": -0.06000000000000005
+        },
+        "sports_understanding": {
+          "accuracy": 0.5533333333333333,
+          "delta": -0.1266666666666667
+        },
+        "ruin_names": {
+          "accuracy": 0.5466666666666666,
+          "delta": -0.13333333333333341
+        },
+        "logical_deduction_five_objects": {
+          "accuracy": 0.5533333333333333,
+          "delta": -0.033333333333333326
+        },
+        "salient_translation_error_detection": {
+          "accuracy": 0.43333333333333335,
+          "delta": -0.20666666666666667
+        },
+        "causal_judgement": {
+          "accuracy": 0.5533333333333333,
+          "delta": -0.046666666666666634
+        },
+        "logical_deduction_seven_objects": {
+          "accuracy": 0.49333333333333335,
+          "delta": -0.11333333333333334
+        },
+        "penguins_in_a_table": {
+          "accuracy": 0.42657342657342656,
+          "delta": -0.16083916083916083
+        },
+        "disambiguation_qa": {
+          "accuracy": 0.32,
+          "delta": -0.17333333333333334
+        },
+        "geometric_shapes": {
+          "accuracy": 0.30666666666666664,
+          "delta": -0.15333333333333338
+        },
+        "web_of_lies": {
+          "accuracy": 0.4533333333333333,
+          "delta": 0.013333333333333308
+        }
+      }
+    },
+    {
+      "block": "mid",
+      "alpha": 1.0,
+      "layers": [
+        9,
+        17
+      ],
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.4266666666666667,
+          "delta": -0.23333333333333334
+        },
+        "boolean_expressions": {
+          "accuracy": 0.56,
+          "delta": -0.36
+        },
+        "logical_deduction_three_objects": {
+          "accuracy": 0.3466666666666667,
+          "delta": -0.5666666666666667
+        },
+        "movie_recommendation": {
+          "accuracy": 0.30666666666666664,
+          "delta": -0.4866666666666667
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.07333333333333333,
+          "delta": -0.74
+        },
+        "date_understanding": {
+          "accuracy": 0.44,
+          "delta": -0.3066666666666667
+        },
+        "temporal_sequences": {
+          "accuracy": 0.29333333333333333,
+          "delta": -0.4
+        },
+        "hyperbaton": {
+          "accuracy": 0.48,
+          "delta": -0.21333333333333337
+        },
+        "snarks": {
+          "accuracy": 0.4533333333333333,
+          "delta": -0.22000000000000003
+        },
+        "sports_understanding": {
+          "accuracy": 0.43333333333333335,
+          "delta": -0.2466666666666667
+        },
+        "ruin_names": {
+          "accuracy": 0.26,
+          "delta": -0.42000000000000004
+        },
+        "logical_deduction_five_objects": {
+          "accuracy": 0.19333333333333333,
+          "delta": -0.3933333333333333
+        },
+        "salient_translation_error_detection": {
+          "accuracy": 0.2,
+          "delta": -0.44
+        },
+        "causal_judgement": {
+          "accuracy": 0.4666666666666667,
+          "delta": -0.1333333333333333
+        },
+        "logical_deduction_seven_objects": {
+          "accuracy": 0.14,
+          "delta": -0.4666666666666667
+        },
+        "penguins_in_a_table": {
+          "accuracy": 0.22377622377622378,
+          "delta": -0.36363636363636365
+        },
+        "disambiguation_qa": {
+          "accuracy": 0.32,
+          "delta": -0.17333333333333334
+        },
+        "geometric_shapes": {
+          "accuracy": 0.31333333333333335,
+          "delta": -0.14666666666666667
+        },
+        "web_of_lies": {
+          "accuracy": 0.4533333333333333,
+          "delta": 0.013333333333333308
+        }
+      }
+    },
+    {
+      "block": "late",
+      "alpha": 1.0,
+      "layers": [
+        18,
+        26
+      ],
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.6866666666666666,
+          "delta": 0.026666666666666616
+        },
+        "boolean_expressions": {
+          "accuracy": 0.88,
+          "delta": -0.040000000000000036
+        },
+        "logical_deduction_three_objects": {
+          "accuracy": 0.8866666666666667,
+          "delta": -0.026666666666666616
+        },
+        "movie_recommendation": {
+          "accuracy": 0.72,
+          "delta": -0.07333333333333336
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.7266666666666667,
+          "delta": -0.08666666666666667
+        },
+        "date_understanding": {
+          "accuracy": 0.7,
+          "delta": -0.046666666666666745
+        },
+        "temporal_sequences": {
+          "accuracy": 0.7066666666666667,
+          "delta": 0.013333333333333308
+        },
+        "hyperbaton": {
+          "accuracy": 0.52,
+          "delta": -0.17333333333333334
+        },
+        "snarks": {
+          "accuracy": 0.5666666666666667,
+          "delta": -0.10666666666666669
+        },
+        "sports_understanding": {
+          "accuracy": 0.5866666666666667,
+          "delta": -0.09333333333333338
+        },
+        "ruin_names": {
+          "accuracy": 0.5866666666666667,
+          "delta": -0.09333333333333338
+        },
+        "logical_deduction_five_objects": {
+          "accuracy": 0.6133333333333333,
+          "delta": 0.026666666666666616
+        },
+        "salient_translation_error_detection": {
+          "accuracy": 0.5466666666666666,
+          "delta": -0.09333333333333338
+        },
+        "causal_judgement": {
+          "accuracy": 0.5266666666666666,
+          "delta": -0.07333333333333336
+        },
+        "logical_deduction_seven_objects": {
+          "accuracy": 0.56,
+          "delta": -0.046666666666666634
+        },
+        "penguins_in_a_table": {
+          "accuracy": 0.5664335664335665,
+          "delta": -0.020979020979020935
+        },
+        "disambiguation_qa": {
+          "accuracy": 0.3933333333333333,
+          "delta": -0.10000000000000003
+        },
+        "geometric_shapes": {
+          "accuracy": 0.5133333333333333,
+          "delta": 0.05333333333333329
+        },
+        "web_of_lies": {
+          "accuracy": 0.4533333333333333,
+          "delta": 0.013333333333333308
+        }
+      }
+    },
+    {
+      "block": "final",
+      "alpha": 1.0,
+      "layers": [
+        27,
+        35
+      ],
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.38666666666666666,
+          "delta": -0.2733333333333334
+        },
+        "boolean_expressions": {
+          "accuracy": 0.36666666666666664,
+          "delta": -0.5533333333333335
+        },
+        "logical_deduction_three_objects": {
+          "accuracy": 0.92,
+          "delta": 0.00666666666666671
+        },
+        "movie_recommendation": {
+          "accuracy": 0.6466666666666666,
+          "delta": -0.14666666666666672
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.74,
+          "delta": -0.07333333333333336
+        },
+        "date_understanding": {
+          "accuracy": 0.68,
+          "delta": -0.06666666666666665
+        },
+        "temporal_sequences": {
+          "accuracy": 0.54,
+          "delta": -0.15333333333333332
+        },
+        "hyperbaton": {
+          "accuracy": 0.6133333333333333,
+          "delta": -0.08000000000000007
+        },
+        "snarks": {
+          "accuracy": 0.6333333333333333,
+          "delta": -0.040000000000000036
+        },
+        "sports_understanding": {
+          "accuracy": 0.3933333333333333,
+          "delta": -0.28666666666666674
+        },
+        "ruin_names": {
+          "accuracy": 0.6466666666666666,
+          "delta": -0.03333333333333344
+        },
+        "logical_deduction_five_objects": {
+          "accuracy": 0.5466666666666666,
+          "delta": -0.040000000000000036
+        },
+        "salient_translation_error_detection": {
+          "accuracy": 0.6,
+          "delta": -0.040000000000000036
+        },
+        "causal_judgement": {
+          "accuracy": 0.28,
+          "delta": -0.31999999999999995
+        },
+        "logical_deduction_seven_objects": {
+          "accuracy": 0.54,
+          "delta": -0.06666666666666665
+        },
+        "penguins_in_a_table": {
+          "accuracy": 0.5314685314685315,
+          "delta": -0.05594405594405594
+        },
+        "disambiguation_qa": {
+          "accuracy": 0.49333333333333335,
+          "delta": 0.0
+        },
+        "geometric_shapes": {
+          "accuracy": 0.3466666666666667,
+          "delta": -0.11333333333333334
+        },
+        "web_of_lies": {
+          "accuracy": 0.09333333333333334,
+          "delta": -0.3466666666666667
+        }
+      }
+    },
+    {
+      "block": "all",
+      "alpha": 1.0,
+      "layers": [
+        0,
+        35
+      ],
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.6266666666666667,
+          "delta": -0.033333333333333326
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta": -0.92
+        },
+        "logical_deduction_three_objects": {
+          "accuracy": 0.14,
+          "delta": -0.7733333333333333
+        },
+        "movie_recommendation": {
+          "accuracy": 0.5666666666666667,
+          "delta": -0.22666666666666668
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.02,
+          "delta": -0.7933333333333333
+        },
+        "date_understanding": {
+          "accuracy": 0.29333333333333333,
+          "delta": -0.45333333333333337
+        },
+        "temporal_sequences": {
+          "accuracy": 0.2,
+          "delta": -0.49333333333333335
+        },
+        "hyperbaton": {
+          "accuracy": 0.0,
+          "delta": -0.6933333333333334
+        },
+        "snarks": {
+          "accuracy": 0.03333333333333333,
+          "delta": -0.64
+        },
+        "sports_understanding": {
+          "accuracy": 0.48,
+          "delta": -0.20000000000000007
+        },
+        "ruin_names": {
+          "accuracy": 0.41333333333333333,
+          "delta": -0.2666666666666667
+        },
+        "logical_deduction_five_objects": {
+          "accuracy": 0.0,
+          "delta": -0.5866666666666667
+        },
+        "salient_translation_error_detection": {
+          "accuracy": 0.0,
+          "delta": -0.64
+        },
+        "causal_judgement": {
+          "accuracy": 0.5133333333333333,
+          "delta": -0.08666666666666667
+        },
+        "logical_deduction_seven_objects": {
+          "accuracy": 0.46,
+          "delta": -0.14666666666666667
+        },
+        "penguins_in_a_table": {
+          "accuracy": 0.18181818181818182,
+          "delta": -0.40559440559440557
+        },
+        "disambiguation_qa": {
+          "accuracy": 0.32,
+          "delta": -0.17333333333333334
+        },
+        "geometric_shapes": {
+          "accuracy": 0.24666666666666667,
+          "delta": -0.21333333333333335
+        },
+        "web_of_lies": {
+          "accuracy": 0.4533333333333333,
+          "delta": 0.013333333333333308
+        }
+      }
+    }
+  ]
+}

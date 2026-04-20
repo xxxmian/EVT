@@ -1,0 +1,410 @@
+{
+  "model": "8B",
+  "hf_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "hub_layer": 8,
+  "n_samples": 250,
+  "n_calibrate": 50,
+  "baseline": {
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.8218623481781376
+    },
+    "web_of_lies": {
+      "accuracy": 0.48582995951417
+    },
+    "boolean_expressions": {
+      "accuracy": 0.9190283400809717
+    }
+  },
+  "calibration": {
+    "layer": 8,
+    "n_positions": 26257,
+    "mean": 22.620830535888672,
+    "std": 412.2627258300781,
+    "abs_mean": 22.622447967529297,
+    "sigma": 412.2627258300781,
+    "shift_beta_note": "fixed per spec [0.5,1,2,5,10]; sigma-based values destroy model",
+    "shift_beta_values": [
+      0.5,
+      1.0,
+      2.0,
+      5.0,
+      10.0
+    ],
+    "amplify_beta_values": [
+      0.05,
+      0.1,
+      0.2,
+      0.3,
+      0.5
+    ]
+  },
+  "amplify_betas": [
+    0.05,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "shift_betas": [
+    0.5,
+    1.0,
+    2.0,
+    5.0,
+    10.0
+  ],
+  "best_shift_beta": 0.5,
+  "results": [
+    {
+      "condition": "remove",
+      "mode": "remove",
+      "beta": null,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.06477732793522267,
+          "delta_vs_baseline": -0.7570850202429149,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.5060728744939271,
+          "delta_vs_baseline": 0.02024291497975711,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.5425101214574899,
+          "delta_vs_baseline": -0.3765182186234818,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "amplify",
+      "mode": "amplify",
+      "beta": 0.05,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8137651821862348,
+          "delta_vs_baseline": -0.0080971659919028,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.48582995951417,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "amplify",
+      "mode": "amplify",
+      "beta": 0.1,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8218623481781376,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.48582995951417,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "amplify",
+      "mode": "amplify",
+      "beta": 0.2,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8178137651821862,
+          "delta_vs_baseline": -0.004048582995951455,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.4777327935222672,
+          "delta_vs_baseline": -0.0080971659919028,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "amplify",
+      "mode": "amplify",
+      "beta": 0.3,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8218623481781376,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.47368421052631576,
+          "delta_vs_baseline": -0.012145748987854255,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "amplify",
+      "mode": "amplify",
+      "beta": 0.5,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8178137651821862,
+          "delta_vs_baseline": -0.004048582995951455,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.4777327935222672,
+          "delta_vs_baseline": -0.0080971659919028,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "shift",
+      "mode": "shift",
+      "beta": 0.5,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8218623481781376,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.4898785425101215,
+          "delta_vs_baseline": 0.004048582995951455,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9149797570850202,
+          "delta_vs_baseline": -0.004048582995951455,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "shift",
+      "mode": "shift",
+      "beta": 1.0,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8178137651821862,
+          "delta_vs_baseline": -0.004048582995951455,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.4939271255060729,
+          "delta_vs_baseline": 0.008097165991902855,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "shift",
+      "mode": "shift",
+      "beta": 2.0,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8178137651821862,
+          "delta_vs_baseline": -0.004048582995951455,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.47368421052631576,
+          "delta_vs_baseline": -0.012145748987854255,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9230769230769231,
+          "delta_vs_baseline": 0.004048582995951455,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "shift",
+      "mode": "shift",
+      "beta": 5.0,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8137651821862348,
+          "delta_vs_baseline": -0.0080971659919028,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.46963562753036436,
+          "delta_vs_baseline": -0.016194331983805654,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "shift",
+      "mode": "shift",
+      "beta": 10.0,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8097165991902834,
+          "delta_vs_baseline": -0.012145748987854255,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.48582995951417,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9230769230769231,
+          "delta_vs_baseline": 0.004048582995951455,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "random_shift",
+      "mode": "random_shift",
+      "beta": 0.5,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8178137651821862,
+          "delta_vs_baseline": -0.004048582995951455,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.48582995951417,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "random_shift",
+      "mode": "random_shift",
+      "beta": 1.0,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8178137651821862,
+          "delta_vs_baseline": -0.004048582995951455,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.4898785425101215,
+          "delta_vs_baseline": 0.004048582995951455,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9230769230769231,
+          "delta_vs_baseline": 0.004048582995951455,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "random_shift",
+      "mode": "random_shift",
+      "beta": 2.0,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8137651821862348,
+          "delta_vs_baseline": -0.0080971659919028,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.48582995951417,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "random_shift",
+      "mode": "random_shift",
+      "beta": 5.0,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8137651821862348,
+          "delta_vs_baseline": -0.0080971659919028,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.5141700404858299,
+          "delta_vs_baseline": 0.02834008097165991,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    },
+    {
+      "condition": "random_shift",
+      "mode": "random_shift",
+      "beta": 10.0,
+      "tasks": {
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8421052631578947,
+          "delta_vs_baseline": 0.020242914979757054,
+          "n": 247
+        },
+        "web_of_lies": {
+          "accuracy": 0.5222672064777328,
+          "delta_vs_baseline": 0.03643724696356282,
+          "n": 247
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9190283400809717,
+          "delta_vs_baseline": 0.0,
+          "n": 247
+        }
+      }
+    }
+  ]
+}

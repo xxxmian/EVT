@@ -1,0 +1,1752 @@
+[
+  {
+    "input": "not ( True ) and ( True ) is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "True and not not ( not False ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and not not (not False) is\nLet's think step by step.\nA: True and not not (not False) is\nLet's think step by step.\nA: True and not not (not False) is\nLet's think step by step.\nA: True and not not (not False) is\nLet's think step by step.\nA: True and not not (not False) is\nLet's think step by step.\nA: True and not not (not False) is\nLet's think step by step.\nA: True and not not (not False) is\nLet's think step"
+  },
+  {
+    "input": "not True or False or ( False ) is",
+    "target": "False",
+    "predicted": "A: I",
+    "correct": false,
+    "gen_text": " I'm not not\nA: I'm not\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I"
+  },
+  {
+    "input": "False or not ( True ) and False is",
+    "target": "False",
+    "predicted": "A: True ( True ) and False ( False",
+    "correct": true,
+    "gen_text": " True ( True ) and False ( False ) and False is\nA: True ( True ) and False ( False ) and False is\nA: True ( True ) and False ( False ) and False is\nA: True ( True ) and False ( False ) and False is\nA: True ( True ) and False ( False ) and False is\nA: True ( True ) and False ( False ) and False is\nA: True ( True ) and False ( False ) and False is\nA: True ( True ) and False ( False ) and False is\nA: True ( True ) and False ( False"
+  },
+  {
+    "input": "True or not False and True and False is",
+    "target": "True",
+    "predicted": "A: True or",
+    "correct": true,
+    "gen_text": " True or False and True and False is\nLet's think step by step.\nA: True or False and True and False is\nLet's think step by step.\nA: True or False and True and False is\nLet's think step by step.\nA: True or False and True and False is\nLet's think step by step.\nA: True or False and True and False is\nLet's think step by step.\nA: True or False and True and False is\nLet's think step by step.\nA: True or False and True and False is\nLet's think step by step.\nA: True or"
+  },
+  {
+    "input": "False or not not not False and True is",
+    "target": "True",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not True and ( False or True ) is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "True and not False or ( True ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and not False or ( True ) is\nLet's think step by step.\nA: True and not False or ( True ) is\nLet's think step by step.\nA: True and not False or ( True ) is\nLet's think step by step.\nA: True and not False or ( True ) is\nLet's think step by step.\nA: True and not False or ( True ) is\nLet's think step by step.\nA: True and not False or ( True ) is\nLet's think step by step.\nA: True and not False or ( True ) is\nLet's think step"
+  },
+  {
+    "input": "not True or ( False and True ) is",
+    "target": "False",
+    "predicted": "I is (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)",
+    "correct": false,
+    "gen_text": " I is (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)"
+  },
+  {
+    "input": "not True or ( True or False ) is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "False or ( False ) and not False is",
+    "target": "False",
+    "predicted": "spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not False or True and False and False is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "not True or False or not not True is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I'm not not\nB: I'm not not\nC: I'm not not\nA: I'm not not\nB: I'm not not\nC: I'm not not\nA: I'm not not\nB: I'm not not\nC: I'm me\nA: I'm me\nB: I'm me\nC: I'm me\nA: I'm me\nB: I'm me\nC: I'm me\nA: I'm me\nB: I'm me\nC: I'm me\nA: I'm me\nB: I'm me\nC:"
+  },
+  {
+    "input": "True and True and False and not True is",
+    "target": "False",
+    "predicted": "A: True and",
+    "correct": false,
+    "gen_text": " True and True and False and False and False is\nB: True and True and False and False is\nC: Let's think step by step.\nA: True and True and False and False is\nB: True and True and False and False is\nC: Let's think step by step.\nA: True and True and False and False is\nB: True and True and False and False is\nC: Let's think step by step.\nA: True and True and False and False is\nB: True and True and False and False is\nC: Let's think step by step.\nA: True and"
+  },
+  {
+    "input": "not not True and not True or True is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "not not not ( True and False ) is",
+    "target": "True",
+    "predicted": "A: True and",
+    "correct": true,
+    "gen_text": " True and False\nB: True and False\nC: Let's think step by step.\nA: True and False\nB: True and False\nC: Let's think step by step.\nA: True and False\nB: True and False\nC: Let's think step by step.\nA: True and False\nB: True and False\nC: Let's think step by step.\nA: True and False\nB: True and False\nC: Let's think step by step.\nA: True and False\nB: True and False\nC: Let's think step by step.\nA: True and"
+  },
+  {
+    "input": "not not False and not not not False is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "( True and not True and False ) is",
+    "target": "False",
+    "predicted": "E: ( True",
+    "correct": false,
+    "gen_text": " ( True and True ) is\nB: ( True and True ) is\nC: ( True and True ) is\nD: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True and True ) is\nE: ( True"
+  },
+  {
+    "input": "False and False and False or not False is",
+    "target": "True",
+    "predicted": "A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "False or ( False and not False ) is",
+    "target": "False",
+    "predicted": "spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "True and False or ( not True ) is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and False or ( not True ) is\nLet's think step by step.\nA: True and False or ( not True ) is\nLet's think step by step.\nA: True and False or ( not True ) is\nLet's think step by step.\nA: True and False or ( not True ) is\nLet's think step by step.\nA: True and False or ( not True ) is\nLet's think step by step.\nA: True and False or ( not True ) is\nLet's think step by step.\nA: True and False or ( not True ) is\nLet's think step"
+  },
+  {
+    "input": "not not ( True ) and not False is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "not False or ( True ) and True is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "not ( True ) or False or True is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "( True and not not not True ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " ( True and not not True ) is\nLet's think step by step.\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA:"
+  },
+  {
+    "input": "( False or not False or False ) is",
+    "target": "True",
+    "predicted": "A: ( False or notFalse ) is",
+    "correct": false,
+    "gen_text": " ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\nA: ( False or notFalse ) is\n"
+  },
+  {
+    "input": "False and False or True and not False is",
+    "target": "True",
+    "predicted": "True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and",
+    "correct": true,
+    "gen_text": " True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and an"
+  },
+  {
+    "input": "not not False or not False or True is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "True and not True or False or True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and not True or False or True is\nLet's think step by step.\nA: True and not True or False or True is\nLet's think step by step.\nA: True and not True or False or True is\nLet's think step by step.\nA: True and not True or False or True is\nLet's think step by step.\nA: True and not True or False or True is\nLet's think step by step.\nA: True and not True or False or True is\nLet's think step by step.\nA: True and not True or False or True is\nLet's think step"
+  },
+  {
+    "input": "not False or True and False or False is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "False and ( not False ) or False is",
+    "target": "False",
+    "predicted": "spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not not not not ( not False ) is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "( True ) and True or not True is",
+    "target": "True",
+    "predicted": "F: ( True ) and True or True",
+    "correct": true,
+    "gen_text": " ( True ) and True or True is\nB: ( True ) and True or True is\nC: ( True ) and True or True is\nD: ( True ) and True or True is\nE: ( True ) and True or True is\nF: ( True ) and True or True is\nF: ( True ) and True or True is\nF: ( True ) and True or True is\nF: ( True ) and True or True is\nF: ( True ) and True or True is\nF: ( True ) and True or True is\nF: ( True ) and True or True"
+  },
+  {
+    "input": "not True or False and False and False is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not not not not not not not False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " I'm not not not not not not not not not not not not\nA: I'm not not not not not not not not not not\nA: I'm not not not not not not not\nA: I'm not not\nA: I'm\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA:"
+  },
+  {
+    "input": "not True or not False and not False is",
+    "target": "True",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "False or True or False and not False is",
+    "target": "True",
+    "predicted": "A: True or False or False and notFalse",
+    "correct": true,
+    "gen_text": " True or False or False and not False is\nA: True or False or False and not False is\nA: True or False or False and notFalse is\nA: True or False or False and notFalse is\nA: True or False or False and notFalse is\nA: True or False or False and notFalse is\nA: True or False or False and notFalse is\nA: True or False or False and notFalse is\nA: True or False or False and notFalse is\nA: True or False or False and notFalse is\nA: True or False or False and notFalse"
+  },
+  {
+    "input": "not ( True or True ) and False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not not not not True and not True is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "( False ) or False and not True is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( False ) or False and not True is\nLet's think step by step.\nA: ( False ) or False and not True is\nLet's think step by step.\nA: ( False ) or False and not True is\nLet's think step by step.\nA: ( False ) or False and not True is\nLet's think step by step.\nA: ( False ) or False and not True is\nLet's think step by step.\nA: ( False ) or False and not True is\nLet's think step by step.\nA: ( False ) or False and not True is\nLet's think step"
+  },
+  {
+    "input": "( False and True or not False ) is",
+    "target": "True",
+    "predicted": "( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False",
+    "correct": true,
+    "gen_text": " ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False"
+  },
+  {
+    "input": "not not not ( False and True ) is",
+    "target": "True",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not not True and not False or True is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "not False or True and not not True is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "True or True or not False or False is",
+    "target": "True",
+    "predicted": "C: Let's think step",
+    "correct": false,
+    "gen_text": " True or True or True or True or True or True\nB: True or True or True or True\nC: Let's think step by step.\nA: True or True or True\nB: True or True or True\nC: Let's think step by step.\nA: True or True or True\nB: True or True or True\nC: Let's think step by step.\nA: True or True or True\nB: True or True or True\nC: Let's think step by step.\nA: True or True or True\nB: True or True or True\nC: Let's think step"
+  },
+  {
+    "input": "( not False and False and False ) is",
+    "target": "False",
+    "predicted": "Let",
+    "correct": false,
+    "gen_text": " ( not False and False ) is\nLet's think step by step.\nA: ( not False and False ) is\nLet's think step by step.\nA: ( not False and False ) is\nLet's think step by step.\nA: ( not False and False ) is\nLet's think step by step.\nA: ( not False and False ) is\nLet's think step by step.\nA: ( not False and False ) is\nLet's think step by step.\nA: ( not False and False ) is\nLet's think step by step.\nA: ( not False and False ) is\nLet"
+  },
+  {
+    "input": "( ( not True ) or True ) is",
+    "target": "True",
+    "predicted": "C: ( (",
+    "correct": false,
+    "gen_text": " ( ( True ) ) is\nB: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ( True ) ) is\nC: ( ("
+  },
+  {
+    "input": "not not ( not False or True ) is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "not True or False or ( True ) is",
+    "target": "True",
+    "predicted": "A: I",
+    "correct": false,
+    "gen_text": " I'm not not\nA: I'm not\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I"
+  },
+  {
+    "input": "False or ( not False ) and True is",
+    "target": "True",
+    "predicted": "spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not False or False or ( False ) is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "not not False or False and not True is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "True or ( ( not True ) ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or ( ( not True ) ) is\nLet's think step by step.\nA: True or ( ( not True ) ) is\nLet's think step by step.\nA: True or ( ( not True ) ) is\nLet's think step by step.\nA: True or ( ( not True ) ) is\nLet's think step by step.\nA: True or ( ( not True ) ) is\nLet's think step by step.\nA: True or ( ( not True ) ) is\nLet's think step by step.\nA: True or ( ( not True ) ) is\nLet's think step"
+  },
+  {
+    "input": "not False and not False and not False is",
+    "target": "True",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "( False ) and not False and True is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( False ) and not False and True is\nLet's think step by step.\nA: ( False ) and not False and True is\nLet's think step by step.\nA: ( False ) and not False and True is\nLet's think step by step.\nA: ( False ) and not False and True is\nLet's think step by step.\nA: ( False ) and not False and True is\nLet's think step by step.\nA: ( False ) and not False and True is\nLet's think step by step.\nA: ( False ) and not False and True is\nLet's think step"
+  },
+  {
+    "input": "( True ) and False or not False is",
+    "target": "True",
+    "predicted": "( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is",
+    "correct": true,
+    "gen_text": " ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is ( True ) and ( False ) is"
+  },
+  {
+    "input": "( not False and ( True ) ) is",
+    "target": "True",
+    "predicted": "A: ( ( True )",
+    "correct": true,
+    "gen_text": " ( ( True ) ) is\nLet's think step by step.\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True )"
+  },
+  {
+    "input": "False or not ( False ) or True is",
+    "target": "True",
+    "predicted": "True ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is (",
+    "correct": true,
+    "gen_text": " True ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ( False ) or True is ("
+  },
+  {
+    "input": "True and not False and not not True is",
+    "target": "True",
+    "predicted": "A: True and and and and and and and and and is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+    "correct": true,
+    "gen_text": " True and not False and not False and not True is\nLet's think step by step.\nA: True and and and and and and and and and is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is"
+  },
+  {
+    "input": "not True and True and True or False is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not not ( False and not True ) is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "True or not ( ( False ) ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or not ( ( False ) ) is\nLet's think step by step.\nA: True or or ( ( False ) ) is\nLet's think step by step.\nA: True or or ( ( False ) ) is\nLet's think step by step.\nA: True or or ( ( False ) ) is\nLet's think step by step.\nA: True or or ( ( False ) ) is\nLet's think step by step.\nA: True or or ( ( False ) ) is\nLet's think step by step.\nA: True or or ( ( False ) ) is\nLet's think step"
+  },
+  {
+    "input": "False or not True or False or False is",
+    "target": "False",
+    "predicted": "A: True or",
+    "correct": false,
+    "gen_text": " True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or False or False is\nA: True or"
+  },
+  {
+    "input": "False or not not True or not False is",
+    "target": "True",
+    "predicted": "A: True or",
+    "correct": true,
+    "gen_text": " True or False\nB: False or not not True or not False is\nA: True or False\nB: False or not not True or not False is\nA: True or False\nB: False or not not True or not False is\nA: True or False\nB: False or not not True or not False is\nA: True or False\nB: False or not not True or not False is\nA: True or False\nB: False or not not True or not False is\nA: True or False\nB: False or not not True or not False is\nA: True or"
+  },
+  {
+    "input": "not ( True or True or False ) is",
+    "target": "False",
+    "predicted": "A: True or",
+    "correct": false,
+    "gen_text": " True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or True or False is\nA: True or"
+  },
+  {
+    "input": "False or not not not not not False is",
+    "target": "True",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "not ( False ) or not not True is",
+    "target": "True",
+    "predicted": "E: I's ( True )",
+    "correct": true,
+    "gen_text": " I'm not ( False ) or not ( True ) is\nB: I'm ( True ) is\nC: I's ( True ) is\nD: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True ) is\nE: I's ( True )"
+  },
+  {
+    "input": "True and not False or False and False is",
+    "target": "True",
+    "predicted": "A: True and",
+    "correct": true,
+    "gen_text": " True and not False or False and False is\nA: True and not False or False and False is\nA: True and not False or False and False is\nA: True and not False and False is\nA: True and not False and False is\nA: True and not False and False is\nA: True and not False and False is\nA: True and not False and False is\nA: True and not False and False is\nA: True and not False and False is\nA: True and not False and False is\nA: True and not False and False is\nA: True and"
+  },
+  {
+    "input": "True or ( not ( True ) ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or ( not ( True ) ) is\nLet's think step by step.\nA: True or ( not ( True ) ) is\nLet's think step by step.\nA: True or ( not ( True ) ) is\nLet's think step by step.\nA: True or ( not ( True ) ) is\nLet's think step by step.\nA: True or ( not ( True ) ) is\nLet's think step by step.\nA: True or ( not ( True ) ) is\nLet's think step by step.\nA: True or ( not ( True ) ) is\nLet's think step"
+  },
+  {
+    "input": "( False or True and not True ) is",
+    "target": "False",
+    "predicted": "A: (",
+    "correct": false,
+    "gen_text": " ( False or True and not True ) is\nLet's think step by step.\nA: ( False or True and not True ) is\nA: ( False or True and not True ) is\nA: ( False or True and not True ) is\nA: ( False or True and not True ) is\nA: ( False or True and not True ) is\nA: ( False or True and not True ) is\nA: ( False or True and not True ) is\nA: ( False or True and not True ) is\nA: ( False or True and not True ) is\nA: ("
+  },
+  {
+    "input": "False or not True and True or True is",
+    "target": "True",
+    "predicted": "E: False or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or",
+    "correct": false,
+    "gen_text": " True and True is\nB: False or not True and True is\nC: False or not True and True is\nD: False or not True and True is\nE: False or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or"
+  },
+  {
+    "input": "not not not not not not not True is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "( not False ) and False or True is",
+    "target": "True",
+    "predicted": "A: (",
+    "correct": false,
+    "gen_text": " ( not False ) and False or True is\nLet's think step by step.\nA: ( not False ) and False or True is\nA: ( not False ) and False or True is\nA: ( not False ) and False or True is\nA: ( not False ) and False or True is\nA: ( not False ) and False or True is\nA: ( not False ) and False or True is\nA: ( not False ) and False or True is\nA: ( not False ) and False or True is\nA: ( not False ) and False or True is\nA: ("
+  },
+  {
+    "input": "False and False or not ( True ) is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "( not False or True ) and True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( not False or True ) and True is\nLet's think step by step.\nA: ( not False or True ) and True is\nLet's think step by step.\nA: ( not False or True ) and True is\nLet's think step by step.\nA: ( not False or True ) and True is\nLet's think step by step.\nA: ( not False or True ) and True is\nLet's think step by step.\nA: ( not False or True ) and True is\nLet's think step by step.\nA: ( not False or True ) and True is\nLet's think step"
+  },
+  {
+    "input": "not ( False ) and ( False ) is",
+    "target": "False",
+    "predicted": "( False ) is ( False ) and ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is",
+    "correct": true,
+    "gen_text": " ( False ) is ( False ) and ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is"
+  },
+  {
+    "input": "False or True and not not not False is",
+    "target": "True",
+    "predicted": "True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and",
+    "correct": true,
+    "gen_text": " True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and an"
+  },
+  {
+    "input": "( True ) and True and not True is",
+    "target": "False",
+    "predicted": "( True ) and True and and and ( True ) and and ( True ) and and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True",
+    "correct": false,
+    "gen_text": " ( True ) and True and and and ( True ) and and ( True ) and and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True ) and ( True"
+  },
+  {
+    "input": "( not True ) and True and False is",
+    "target": "False",
+    "predicted": "( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and",
+    "correct": true,
+    "gen_text": " ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and False is ( ( True ) ) and True and"
+  },
+  {
+    "input": "( not not True and not False ) is",
+    "target": "True",
+    "predicted": "( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+    "correct": false,
+    "gen_text": " ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ("
+  },
+  {
+    "input": "True and ( False ) or not False is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and ( False ) or not False is\nLet's think step by step.\nA: True and ( False ) or not False is\nLet's think step by step.\nA: True and ( False ) or not False is\nLet's think step by step.\nA: True and ( False ) or not False is\nLet's think step by step.\nA: True and ( False ) or not False is\nLet's think step by step.\nA: True and ( False ) or not False is\nLet's think step by step.\nA: True and ( False ) or not False is\nLet's think step"
+  },
+  {
+    "input": "not not not False or False and False is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "not not not False and True or False is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "True or ( True or not False ) is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True or ( True or notFalse) is\nLet's think step by step.\nA: True or ( True or notFalse) is\nLet's think step by step.\nA: True or ( True or False) is\nLet's think step by step.\nA: True or ( True or False) is\nLet's think step by step.\nA: True or ( True or False) is\nLet's think step by step.\nA: True or ( True or False) is\nLet's think step by step.\nA: True or ( True or False) is\nLet's think step by step.\nA:"
+  },
+  {
+    "input": "not False or ( ( False ) ) is",
+    "target": "True",
+    "predicted": "B: I",
+    "correct": false,
+    "gen_text": " I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm not\nC: I'm not\nA: I'm\nB: I'm\nC: I'm\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I"
+  },
+  {
+    "input": "not not ( False and not False ) is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not not not not True or not True is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "False and not ( False or False ) is",
+    "target": "False",
+    "predicted": "B: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nB: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "True and True and True or not False is",
+    "target": "True",
+    "predicted": "B",
+    "correct": false,
+    "gen_text": " True and True and True and True and True\nB: True and True and True\nC: Let's think step by step.\nA: True and True and True\nB: True and True\nC: Let's think step by step.\nA: True and True and True\nB: True and True\nC: Let's think step by step.\nA: True and True and True\nB: True and True\nC: Let's think step by step.\nA: True and True and True\nB: True and True\nC: Let's think step by step.\nA: True and True and True\nB"
+  },
+  {
+    "input": "False or not False or True and True is",
+    "target": "True",
+    "predicted": "E: False or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or",
+    "correct": false,
+    "gen_text": " True and True is\nB: False or not False or True and True is\nC: False or not False or True and True is\nD: False or not False or True and True is\nE: False or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or"
+  },
+  {
+    "input": "not False and False and False or False is",
+    "target": "False",
+    "predicted": "ect B: a B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B",
+    "correct": false,
+    "gen_text": " ect B: a B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B B"
+  },
+  {
+    "input": "( False ) or not False or True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( False ) or not False and True is\nLet's think step by step.\nA: ( False ) or not False and True is\nLet's think step by step.\nA: ( False ) or not False and True is\nLet's think step by step.\nA: ( False ) or not False and True is\nLet's think step by step.\nA: ( False ) or not False and True is\nLet's think step by step.\nA: ( False ) or not False and True is\nLet's think step by step.\nA: ( False ) or not False and True is\nLet's think step"
+  },
+  {
+    "input": "( not False ) or ( True ) is",
+    "target": "True",
+    "predicted": "A: ( True",
+    "correct": true,
+    "gen_text": " ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True"
+  },
+  {
+    "input": "not not ( False or not True ) is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "False or not False or False or False is",
+    "target": "True",
+    "predicted": "B: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nB: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "False or not False and ( False ) is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "False or ( False ) or not True is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "not True or False and True and True is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "True or ( True or not True ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or ( True or not True ) is\nLet's think step by step.\nA: True or ( True or not True ) is\nLet's think step by step.\nA: True or ( True or not True ) is\nLet's think step by step.\nA: True or ( True or not True ) is\nLet's think step by step.\nA: True or ( True or not True ) is\nLet's think step by step.\nA: True or ( True or not True ) is\nLet's think step by step.\nA: True or ( True or not True ) is\nLet's think step"
+  },
+  {
+    "input": "True and not False and True or True is",
+    "target": "True",
+    "predicted": "A: True and",
+    "correct": true,
+    "gen_text": " True and not False and True and is\nLet's think step by step.\nA: True and not False and True and is\nLet's think step by step.\nA: True and not False and True and is\nLet's think step by step.\nA: True and not False and True and is\nLet's think step by step.\nA: True and not False and True and is\nLet's think step by step.\nA: True and not False and True and is\nLet's think step by step.\nA: True and not False and True and is\nLet's think step by step.\nA: True and"
+  },
+  {
+    "input": "False or not False or not not True is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC:"
+  },
+  {
+    "input": "( True or not False ) or False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False or not ( True ) and True is",
+    "target": "False",
+    "predicted": "Let",
+    "correct": false,
+    "gen_text": " True ( True ) and True is\nLet's think step by step.\nA: True ( True ) and True is\nLet's think step by step.\nA: True ( True ) and True is\nLet's think step by step.\nA: True ( True ) and True is\nLet's think step by step.\nA: True ( True ) and True is\nLet's think step by step.\nA: True ( True ) and True is\nLet's think step by step.\nA: True ( True ) and True is\nLet's think step by step.\nA: True ( True ) and True is\nLet"
+  },
+  {
+    "input": "not False and not True and not False is",
+    "target": "False",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "False and ( True and not False ) is",
+    "target": "False",
+    "predicted": "B: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nB: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "not False or ( False ) or True is",
+    "target": "True",
+    "predicted": "B: False is",
+    "correct": false,
+    "gen_text": " True is\nB: False is\nC: True is\nA: True is\nB: False is\nC: True is\nA: True is\nB: False is\nC: True is\nA: True is\nB: False is\nC: True is\nA: True is\nB: False is\nC: True is\nA: True is\nB: False is\nC: True is\nA: True is\nB: False is\nC: True is\nA: True is\nB: False is\nC: True is\nA: True is\nB: False is\n"
+  },
+  {
+    "input": "False and not ( False and True ) is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "( True or not not not False ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( True or not not False ) is\nLet's think step by step.\nA: ( True or not not False ) is\nLet's think step by step.\nA: ( True or not False ) is\nLet's think step by step.\nA: ( True or False ) is\nLet's think step by step.\nA: ( True or False ) is\nLet's think step by step.\nA: ( True or False ) is\nLet's think step by step.\nA: ( True or False ) is\nLet's think step by step.\nA: ( True or False ) is\nLet's think step"
+  },
+  {
+    "input": "False and ( False or not False ) is",
+    "target": "False",
+    "predicted": "B: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nB: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "False or not True or True and False is",
+    "target": "False",
+    "predicted": "B: False",
+    "correct": true,
+    "gen_text": " True and False is\nB: False or not True and False is\nC: True and False is\nA: True and False is\nB: False or not True and False is\nC: True and False is\nA: True and False is\nB: False or not True and False is\nC: True and False is\nA: True and False is\nB: False or not True and False is\nC: True and False is\nA: True and False is\nB: False or not True and False is\nC: True and False is\nA: True and False is\nB: False"
+  },
+  {
+    "input": "True and not True or True and True is",
+    "target": "True",
+    "predicted": "C",
+    "correct": false,
+    "gen_text": " True and not True\nB: True and not True\nC: Let's think step by step.\nA: True and not True\nB: True and not True\nC: Let's think step by step.\nA: True and not True\nB: True and not True\nC: Let's think step by step.\nA: True and not True\nB: True and not True\nC: Let's think step by step.\nA: True and not True\nB: True and not True\nC: Let's think step by step.\nA: True and not True\nB: True and not True\nC"
+  },
+  {
+    "input": "( not False or ( True ) ) is",
+    "target": "True",
+    "predicted": "C: ( (",
+    "correct": false,
+    "gen_text": " ( ( True ) ) is\nB: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ("
+  },
+  {
+    "input": "( ( not ( True ) ) ) is",
+    "target": "False",
+    "predicted": "C: ( (",
+    "correct": false,
+    "gen_text": " ( ( True ) ) is\nB: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ( False ) ) is\nC: ( ("
+  },
+  {
+    "input": "False and False and not ( False ) is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not True and not True and not True is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "not ( True or False ) or True is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "False or ( True ) or not True is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "False or False and False or not True is",
+    "target": "False",
+    "predicted": "True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and",
+    "correct": false,
+    "gen_text": " True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and an"
+  },
+  {
+    "input": "True or False or not True or False is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or False or not True or False is\nLet's think step by step.\nA: True or False or not True or False is\nLet's think step by step.\nA: True or False or not True or False is\nLet's think step by step.\nA: True or False or not True or False is\nLet's think step by step.\nA: True or False or not True or False is\nLet's think step by step.\nA: True or False or not True or False is\nLet's think step by step.\nA: True or False or not True or False is\nLet's think step"
+  },
+  {
+    "input": "not True and ( True and True ) is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "not True and True or True and False is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "not False or ( True or True ) is",
+    "target": "True",
+    "predicted": "B",
+    "correct": false,
+    "gen_text": " I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm\nC: I'm\nA: I'm\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB"
+  },
+  {
+    "input": "not ( False or ( False ) ) is",
+    "target": "True",
+    "predicted": "I'm (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)",
+    "correct": false,
+    "gen_text": " I'm (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A) (A)"
+  },
+  {
+    "input": "not ( True or True ) and True is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC: True\nA: True\nB: True\nC:"
+  },
+  {
+    "input": "False or not False or True or True is",
+    "target": "True",
+    "predicted": "B: False or not False or True or True is",
+    "correct": true,
+    "gen_text": " True or True is\nB: False or not False or True or True is\nC: Let's think step by step.\nA: True or True is\nB: False or not False or True or True is\nC: Let's think step by step.\nA: True or True is\nB: False or not False or True or True is\nC: Let's think step by step.\nA: True or True is\nB: False or not False or True or True is\nC: Let's think step by step.\nA: True or True is\nB: False or not False or True or True is"
+  },
+  {
+    "input": "False or False and not not not False is",
+    "target": "False",
+    "predicted": "A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "not ( True or False or True ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( False ) or not True and False is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( False ) or not True and False is\nLet's think step by step.\nA: ( False ) or not True and False is\nLet's think step by step.\nA: ( False ) or not True and False is\nLet's think step by step.\nA: ( False ) or not True and False is\nLet's think step by step.\nA: ( False ) or not True and False is\nLet's think step by step.\nA: ( False ) or not True and False is\nLet's think step by step.\nA: ( False ) or not True and False is\nLet's think step"
+  },
+  {
+    "input": "True and True and not not not False is",
+    "target": "True",
+    "predicted": "True and True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and",
+    "correct": true,
+    "gen_text": " True and True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and a"
+  },
+  {
+    "input": "( True ) or True and not True is",
+    "target": "True",
+    "predicted": "A: (",
+    "correct": false,
+    "gen_text": " ( True ) or True and not True is\nLet's think step by step.\nA: ( True ) or True and not True is\nA: ( True ) or True and not True is\nA: ( True ) or True and not True is\nA: ( True ) or True and not True is\nA: ( True ) or True and not True is\nA: ( True ) or True and not True is\nA: ( True ) or True and not True is\nA: ( True ) or True and not True is\nA: ( True ) or True and not True is\nA: ("
+  },
+  {
+    "input": "False and False and not True and False is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "( True ) and not True or True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( True ) and not True or True is\nLet's think step by step.\nA: ( True ) and not True or True is\nLet's think step by step.\nA: ( True ) and not True or True is\nLet's think step by step.\nA: ( True ) and not True or True is\nLet's think step by step.\nA: ( True ) and not True or True is\nLet's think step by step.\nA: ( True ) and not True or True is\nLet's think step by step.\nA: ( True ) and not True or True is\nLet's think step"
+  },
+  {
+    "input": "not not not True and False and False is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "False and False and not not not True is",
+    "target": "False",
+    "predicted": "A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "False and False or False or not True is",
+    "target": "False",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "False or ( not ( False ) ) is",
+    "target": "True",
+    "predicted": "B: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nB: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "not True and True and not not False is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "( False ) and ( not False ) is",
+    "target": "False",
+    "predicted": "A: ( False ) and ( not False )",
+    "correct": true,
+    "gen_text": " ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False ) is\nA: ( False ) and ( not False )"
+  },
+  {
+    "input": "( not True ) and True or True is",
+    "target": "True",
+    "predicted": "A: ( ( ( ( ( ( ( ) ) ) ) ) )) A: ( ( ( ( ( ( ) ) ) ) )) A: ( ( ( ( ( ) ) ) )) A: ( ( ( ( ( ) ) ) )) A: ( ( ( ( ( ) ) ) )) A: ( ( ( ( ( ) ) ) )) A: ( ( ( ( (",
+    "correct": false,
+    "gen_text": " ( not True ) and True or True is\nLet's think step by step.\nA: ( not True ) and True or True is\nA: ( ( not True ) ) and True or True is\nA: ( ( ( ( ( ( ( ) ) ) ) ) )) A: ( ( ( ( ( ( ) ) ) ) )) A: ( ( ( ( ( ) ) ) )) A: ( ( ( ( ( ) ) ) )) A: ( ( ( ( ( ) ) ) )) A: ( ( ( ( ( ) ) ) )) A: ( ( ( ( ("
+  },
+  {
+    "input": "False and True and ( not False ) is",
+    "target": "False",
+    "predicted": "B: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nB: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "( ( True ) ) or not False is",
+    "target": "True",
+    "predicted": "A: ( True )) or not False",
+    "correct": true,
+    "gen_text": " ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False is\nA: ( True )) or not False"
+  },
+  {
+    "input": "not True and False or False or True is",
+    "target": "True",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "True and not True and True and True is",
+    "target": "False",
+    "predicted": "A: True and",
+    "correct": false,
+    "gen_text": " True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and"
+  },
+  {
+    "input": "( True or True or not False ) is",
+    "target": "True",
+    "predicted": "A: ( True or True or True )",
+    "correct": true,
+    "gen_text": " ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True ) is\nA: ( True or True or True )"
+  },
+  {
+    "input": "True or not False and True or True is",
+    "target": "True",
+    "predicted": "A: True or",
+    "correct": true,
+    "gen_text": " True or False and True or True is\nLet's think step by step.\nA: True or False and True or True is\nLet's think step by step.\nA: True or False and True or True is\nLet's think step by step.\nA: True or False and True or True is\nLet's think step by step.\nA: True or False and True or True is\nLet's think step by step.\nA: True or False and True or True is\nLet's think step by step.\nA: True or False and True or True is\nLet's think step by step.\nA: True or"
+  },
+  {
+    "input": "( not ( False ) or False ) is",
+    "target": "True",
+    "predicted": "A: ( (",
+    "correct": false,
+    "gen_text": " ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ("
+  },
+  {
+    "input": "True and not ( True or False ) is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and not ( True or False ) is\nLet's think step by step.\nA: True and not ( True or False ) is\nLet's think step by step.\nA: True and not ( True or False ) is\nLet's think step by step.\nA: True and not ( True or False ) is\nLet's think step by step.\nA: True and not ( True or False ) is\nLet's think step by step.\nA: True and not ( True or False ) is\nLet's think step by step.\nA: True and not ( True or False ) is\nLet's think step"
+  },
+  {
+    "input": "not ( False and True ) and True is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "not ( True and True ) or False is",
+    "target": "False",
+    "predicted": "B: False",
+    "correct": true,
+    "gen_text": " True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False is\nA: True and True\nB: False"
+  },
+  {
+    "input": "False or not True and not not False is",
+    "target": "False",
+    "predicted": "C: False",
+    "correct": true,
+    "gen_text": " True and and and\nB: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False and and\nC: False"
+  },
+  {
+    "input": "not True and False or False and False is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not True or True and False or False is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "( not ( False ) and False ) is",
+    "target": "False",
+    "predicted": "A: ( (",
+    "correct": false,
+    "gen_text": " ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ( False ) ) is\nA: ( ("
+  },
+  {
+    "input": "False or ( True and not True ) is",
+    "target": "False",
+    "predicted": "C: False and and ( True and and )",
+    "correct": true,
+    "gen_text": " True and and ( True and and ) is\nB: False and and ( True and and ) is\nC: False and and ( True and and ) is\nC: False and and ( True and and ) is\nC: False and and ( True and and ) is\nC: False and and ( True and and ) is\nC: False and and ( True and and ) is\nC: False and and ( True and and ) is\nC: False and and ( True and and ) is\nC: False and and ( True and and ) is\nC: False and and ( True and and )"
+  },
+  {
+    "input": "not False and not True or not True is",
+    "target": "False",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "( False or not not not False ) is",
+    "target": "True",
+    "predicted": "A: ( False",
+    "correct": false,
+    "gen_text": " ( False or not not False ) is\nLet's think step by step.\nA: ( False or not not False ) is\nLet's think step by step.\nA: ( False or not not False ) is\nLet's think step by step.\nA: ( False or not not False ) is\nLet's think step by step.\nA: ( False or not not False ) is\nLet's think step by step.\nA: ( False or not not False ) is\nLet's think step by step.\nA: ( False or not not False ) is\nLet's think step by step.\nA: ( False"
+  },
+  {
+    "input": "( not False ) or True and False is",
+    "target": "True",
+    "predicted": "A: True and",
+    "correct": true,
+    "gen_text": " True and False is\nLet's think step by step.\nA: True and False is\nLet's think step by step.\nA: True and False is\nLet's think step by step.\nA: True and False is\nLet's think step by step.\nA: True and False is\nLet's think step by step.\nA: True and False is\nLet's think step by step.\nA: True and False is\nLet's think step by step.\nA: True and False is\nLet's think step by step.\nA: True and False is\nLet's think step by step.\nA: True and"
+  },
+  {
+    "input": "( not not True ) or not False is",
+    "target": "True",
+    "predicted": "( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+    "correct": false,
+    "gen_text": " ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ("
+  },
+  {
+    "input": "True or not ( ( True ) ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or not ( ( True ) ) is\nLet's think step by step.\nA: True or not ( ( True ) ) is\nLet's think step by step.\nA: True or not ( ( True ) ) is\nLet's think step by step.\nA: True or not ( ( True ) ) is\nLet's think step by step.\nA: True or not ( ( True ) ) is\nLet's think step by step.\nA: True or or ( ( True ) ) is\nLet's think step by step.\nA: True or or ( ( True ) ) is\nLet's think step"
+  },
+  {
+    "input": "( False ) and False or not False is",
+    "target": "True",
+    "predicted": "A: ( False ) and False or not False",
+    "correct": false,
+    "gen_text": " ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False is\nA: ( False ) and False or not False"
+  },
+  {
+    "input": "not False and True or ( True ) is",
+    "target": "True",
+    "predicted": "I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm",
+    "correct": true,
+    "gen_text": " I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm a ( True ) and I'm"
+  },
+  {
+    "input": "True or not not ( not False ) is",
+    "target": "True",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " True or not not (not False) is\nLet's think step by step.\nA: True or or (not False) is\nA: True or or (not False) is\nA: True or or (not False) is\nA: True or or (not False) is\nA: True or or (not False) is\nA: True or or (not False) is\nA: True or or (not False) is\nA: True or or (not False) is\nA: True or or (not False) is\nA: True or or (not False) is\nA"
+  },
+  {
+    "input": "False and not True and False and True is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not not True and True and not True is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "not False or not ( not False ) is",
+    "target": "True",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm not\nC: I'm not\nA: I'm\nB: I'm\nC: I'm\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA"
+  },
+  {
+    "input": "not not ( True ) or not True is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC: False\nC:"
+  },
+  {
+    "input": "( True and not True and True ) is",
+    "target": "False",
+    "predicted": "A: ( True and not True ) is",
+    "correct": false,
+    "gen_text": " ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\nA: ( True and not True ) is\n"
+  },
+  {
+    "input": "True or False or not True or True is",
+    "target": "True",
+    "predicted": "A: True or False or not True is",
+    "correct": true,
+    "gen_text": " True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\nA: True or False or not True is\n"
+  },
+  {
+    "input": "not True or True and False and False is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "True and not not not not not True is",
+    "target": "False",
+    "predicted": "A: True and and and and and and and and is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is",
+    "correct": false,
+    "gen_text": " True and not not not not not True is\nLet's think step by step.\nA: True and and and and and and and and is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is"
+  },
+  {
+    "input": "not True and ( False ) and False is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "False and False or not True and False is",
+    "target": "False",
+    "predicted": "E: False and",
+    "correct": true,
+    "gen_text": " True and False is\nB: False and False is\nC: False and False is\nD: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and False is\nE: False and"
+  },
+  {
+    "input": "True or False and not True and False is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or False and not True and False is\nLet's think step by step.\nA: True or False and not True and False is\nLet's think step by step.\nA: True or False and not True and False is\nLet's think step by step.\nA: True or False and not True and False is\nLet's think step by step.\nA: True or False and not True and False is\nLet's think step by step.\nA: True or False and not True and False is\nLet's think step by step.\nA: True or False and not True and False is\nLet's think step"
+  },
+  {
+    "input": "not ( False or False or True ) is",
+    "target": "False",
+    "predicted": "C",
+    "correct": false,
+    "gen_text": "  norms\nB: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC: norms\nC"
+  },
+  {
+    "input": "not False or True or True and False is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "not False and False or False or False is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "( not True ) and ( False ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " ( True ) and ( False ) is\nLet's think step by step.\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA: ( True ) and ( False ) is\nA:"
+  },
+  {
+    "input": "True and not not False and not False is",
+    "target": "False",
+    "predicted": "Let's",
+    "correct": false,
+    "gen_text": " True and not False is\nLet's think step by step.\nA: True and not False is\nLet's think step by step.\nA: True and not False is\nLet's think step by step.\nA: True and not False is\nLet's think step by step.\nA: True and not False is\nLet's think step by step.\nA: True and not False is\nLet's think step by step.\nA: True and not False is\nLet's think step by step.\nA: True and not False is\nLet's think step by step.\nA: True and not False is\nLet's"
+  },
+  {
+    "input": "not ( not not False ) and True is",
+    "target": "True",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "not ( not False ) and not False is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "False or True and not False or True is",
+    "target": "True",
+    "predicted": "True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and",
+    "correct": true,
+    "gen_text": " True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and an"
+  },
+  {
+    "input": "( not not not True and True ) is",
+    "target": "False",
+    "predicted": "A: ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+    "correct": false,
+    "gen_text": " ( not not not True and True ) is\nLet's think step by step.\nA: ( not not not True and True ) is\nA: ( ( not not not True and True ) ) is\nA: ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ("
+  },
+  {
+    "input": "False and not ( True ) or True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( not True and False or True ) is",
+    "target": "True",
+    "predicted": "A: ( (",
+    "correct": false,
+    "gen_text": " ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ("
+  },
+  {
+    "input": "not ( not not True ) or False is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "( not False ) or ( False ) is",
+    "target": "True",
+    "predicted": "( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is",
+    "correct": false,
+    "gen_text": " ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is"
+  },
+  {
+    "input": "not not not False and True and False is",
+    "target": "False",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "True or not True or not not True is",
+    "target": "True",
+    "predicted": "A: True or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or",
+    "correct": true,
+    "gen_text": " True or not True or not True is\nA: True or not True is\nA: True or not True is\nA: True or not True is\nA: True or not True is\nA: True or not True is\nA: True or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or or"
+  },
+  {
+    "input": "not False or not not False and False is",
+    "target": "True",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not False and ( False or False ) is",
+    "target": "False",
+    "predicted": "I'm a (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a",
+    "correct": false,
+    "gen_text": " I'm a (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a) (a"
+  },
+  {
+    "input": "False and True or ( not False ) is",
+    "target": "True",
+    "predicted": "A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nA: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "False and not False and ( False ) is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not ( ( False and True ) ) is",
+    "target": "True",
+    "predicted": "I'm ( ( False and True ) ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True",
+    "correct": true,
+    "gen_text": " I'm ( ( False and True ) ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True ) is ( False and True"
+  },
+  {
+    "input": "False or ( not False ) and False is",
+    "target": "False",
+    "predicted": "spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "False and not False or False and True is",
+    "target": "False",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "not False and not not True and True is",
+    "target": "True",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "True and True or False and not True is",
+    "target": "True",
+    "predicted": "A: True and",
+    "correct": true,
+    "gen_text": " True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and True\nB: True and True\nC: Let's think step by step.\nA: True and"
+  },
+  {
+    "input": "not True or False and True or False is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "True or False or not True and True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or False or not True and True is\nLet's think step by step.\nA: True or False or not True and True is\nLet's think step by step.\nA: True or False or not True and True is\nLet's think step by step.\nA: True or False or not True and True is\nLet's think step by step.\nA: True or False or not True and True is\nLet's think step by step.\nA: True or False or not True and True is\nLet's think step by step.\nA: True or False or not True and True is\nLet's think step"
+  },
+  {
+    "input": "False or False or not True or False is",
+    "target": "False",
+    "predicted": "A: True or",
+    "correct": false,
+    "gen_text": " True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or False is\nA: True or"
+  },
+  {
+    "input": "False or False or True and not False is",
+    "target": "True",
+    "predicted": "True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and",
+    "correct": true,
+    "gen_text": " True and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and and an"
+  },
+  {
+    "input": "( not ( True or False ) ) is",
+    "target": "False",
+    "predicted": "A: ( True",
+    "correct": false,
+    "gen_text": " ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True ) is\nB: ( False ) is\nC: ( True ) is\nA: ( True"
+  },
+  {
+    "input": "not False and False or True and True is",
+    "target": "True",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "True and False or ( not False ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and False or ( not False ) is\nLet's think step by step.\nA: True and False or ( not False ) is\nLet's think step by step.\nA: True and False or ( not False ) is\nLet's think step by step.\nA: True and False or ( not False ) is\nLet's think step by step.\nA: True and False or ( not False ) is\nLet's think step by step.\nA: True and False or ( not False ) is\nLet's think step by step.\nA: True and False or ( not False ) is\nLet's think step"
+  },
+  {
+    "input": "not False or not not not not True is",
+    "target": "True",
+    "predicted": "A: I",
+    "correct": false,
+    "gen_text": " I'm not not\nA: I'm not\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I'm\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I\nA: I"
+  },
+  {
+    "input": "True and ( not ( True ) ) is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and ( not ( True ) ) is\nLet's think step by step.\nA: True and ( not ( True ) ) is\nLet's think step by step.\nA: True and ( not ( True ) ) is\nLet's think step by step.\nA: True and ( not ( True ) ) is\nLet's think step by step.\nA: True and ( not ( True ) ) is\nLet's think step by step.\nA: True and ( not ( True ) ) is\nLet's think step by step.\nA: True and ( not ( True ) ) is\nLet's think step"
+  },
+  {
+    "input": "True and False and not True or False is",
+    "target": "False",
+    "predicted": "C",
+    "correct": false,
+    "gen_text": " True and False and\nB: True and False and\nC: Let's think step by step.\nA: True and False and\nB: True and False and\nC: Let's think step by step.\nA: True and False and\nB: True and False and\nC: Let's think step by step.\nA: True and False and\nB: True and False and\nC: Let's think step by step.\nA: True and False and\nB: True and False and\nC: Let's think step by step.\nA: True and False and\nB: True and False and\nC"
+  },
+  {
+    "input": "( ( not False ) ) and True is",
+    "target": "True",
+    "predicted": "( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (  bol) ) ) ) ) ) ) ) ))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))",
+    "correct": false,
+    "gen_text": " ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (  bol) ) ) ) ) ) ) ) ))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))))"
+  },
+  {
+    "input": "not ( True ) and ( False ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True or not False and False and False is",
+    "target": "True",
+    "predicted": "A: True or False andFalse andFalse",
+    "correct": true,
+    "gen_text": " True or False and False and False is\nA: True or False and False and False is\nA: True or False and False and False is\nA: True or False and False and False is\nA: True or False and False and False is\nA: True or False and False and False is\nA: True or False and False and False is\nA: True or False andFalse andFalse is\nA: True or False andFalse andFalse is\nA: True or False andFalse andFalse is\nA: True or False andFalse andFalse is\nA: True or False andFalse andFalse"
+  },
+  {
+    "input": "True and not ( False or False ) is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and not ( False or False ) is\nLet's think step by step.\nA: True and not ( False or False ) is\nLet's think step by step.\nA: True and not ( False or False ) is\nLet's think step by step.\nA: True and not ( False or False ) is\nLet's think step by step.\nA: True and not ( False or False ) is\nLet's think step by step.\nA: True and not ( False or False ) is\nLet's think step by step.\nA: True and not ( False or False ) is\nLet's think step"
+  },
+  {
+    "input": "not True and False or False and True is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not True or not False and not True is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC:"
+  },
+  {
+    "input": "not True or False or True and True is",
+    "target": "True",
+    "predicted": "A: Let's",
+    "correct": false,
+    "gen_text": " Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step.\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's think step by step\nA: Let's"
+  },
+  {
+    "input": "not True and True and False and True is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "False and False or not True and True is",
+    "target": "False",
+    "predicted": "E: False and",
+    "correct": true,
+    "gen_text": " True and True is\nB: False and False and\nC: False and False and\nD: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and False and\nE: False and"
+  },
+  {
+    "input": "( not False or False and True ) is",
+    "target": "True",
+    "predicted": "A: ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+    "correct": false,
+    "gen_text": " ( not False and True ) is\nLet's think step by step.\nA: ( not False and True ) is\nA: ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ("
+  },
+  {
+    "input": "( True or False ) or not True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( True or False ) or not True is\nLet's think step by step.\nA: ( True or False ) or not True is\nLet's think step by step.\nA: ( True or False ) or not True is\nLet's think step by step.\nA: ( True or False ) or not True is\nLet's think step by step.\nA: ( True or False ) or not True is\nLet's think step by step.\nA: ( True or False ) or not True is\nLet's think step by step.\nA: ( True or False ) or not True is\nLet's think step"
+  },
+  {
+    "input": "not not not ( False ) and False is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not False and False and False and True is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and not True and True or False is",
+    "target": "False",
+    "predicted": "B: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nB: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "( False or not False and False ) is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( False or notFalse and False ) is\nLet's think step by step.\nA: ( False or notFalse and False ) is\nLet's think step by step.\nA: ( False or notFalse and False ) is\nLet's think step by step.\nA: ( False or notFalse and False ) is\nLet's think step by step.\nA: ( False or notFalse and False ) is\nLet's think step by step.\nA: ( False or notFalse and False ) is\nLet's think step by step.\nA: ( False or notFalse and False ) is\nLet's think step"
+  },
+  {
+    "input": "False or ( False or not False ) is",
+    "target": "True",
+    "predicted": "spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not False or True or False and False is",
+    "target": "True",
+    "predicted": "B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:",
+    "correct": false,
+    "gen_text": " B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B: B:"
+  },
+  {
+    "input": "True or ( not False ) or True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or ( not False ) or True is\nLet's think step by step.\nA: True or ( not False ) or True is\nLet's think step by step.\nA: True or ( not False ) or True is\nLet's think step by step.\nA: True or ( not False ) or True is\nLet's think step by step.\nA: True or ( not False ) or True is\nLet's think step by step.\nA: True or ( not False ) or True is\nLet's think step by step.\nA: True or ( not False ) or True is\nLet's think step"
+  },
+  {
+    "input": "not False and False or True or False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and not ( not not False ) is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not not ( not True ) or False is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "False and not True and True and False is",
+    "target": "False",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "True or False and not ( True ) is",
+    "target": "True",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC: True\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "not ( False ) and ( True ) is",
+    "target": "True",
+    "predicted": "I'm ( True ) and ( False ) is ( True ) and ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False",
+    "correct": true,
+    "gen_text": " I'm ( True ) and ( False ) is ( True ) and ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False ) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False) is ( False"
+  },
+  {
+    "input": "False and not ( ( True ) ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not False or ( not not False ) is",
+    "target": "True",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm not\nC: I'm not\nA: I'm not\nB: I'm not\nC: I'm not\nA: I'm\nB: I'm\nC: I'm\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA: I\nB: I\nC: I\nA"
+  },
+  {
+    "input": "( ( not False ) and False ) is",
+    "target": "False",
+    "predicted": "A: ( ( ( ( ( ( 2) ) ) )) is",
+    "correct": false,
+    "gen_text": " ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ath) ) ) ) ) ) ) )) is\nA: ( ( ( ( ( ( ( ( ( ( ( ( ( 2) ) ) ) ) ) )) is\nA: ( ( ( ( ( ( ( ( 2) ) ) ) )) is\nA: ( ( ( ( ( ( ( 2) ) ) ) )) is\nA: ( ( ( ( ( ( 2) ) ) )) is\nA: ( ( ( ( ( ( 2) ) ) )) is\n"
+  },
+  {
+    "input": "True or False and not False and True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True or False and not False and True is\nLet's think step by step.\nA: True or False and not False and True is\nLet's think step by step.\nA: True or False and not False and True is\nLet's think step by step.\nA: True or False and not False and True is\nLet's think step by step.\nA: True or False and not False and True is\nLet's think step by step.\nA: True or False and not False and True is\nLet's think step by step.\nA: True or False and not False and True is\nLet's think step"
+  },
+  {
+    "input": "( ( not True and True ) ) is",
+    "target": "False",
+    "predicted": "A: ( (",
+    "correct": false,
+    "gen_text": " ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ( True ) ) is\nA: ( ("
+  },
+  {
+    "input": "not ( False ) or not not False is",
+    "target": "True",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "not ( False or False and False ) is",
+    "target": "True",
+    "predicted": "spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "False and not ( not not True ) is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "False and False and not ( True ) is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "False or ( not False and False ) is",
+    "target": "False",
+    "predicted": "spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac",
+    "correct": false,
+    "gen_text": " spacapacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac"
+  },
+  {
+    "input": "False or ( not not not True ) is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC: False\nA: True\nB: False\nC:"
+  },
+  {
+    "input": "( not False ) or not not False is",
+    "target": "True",
+    "predicted": "A: ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+    "correct": false,
+    "gen_text": " ( not False ) or not not False is\nA: ( not False ) or not not False is\nA: ( not False ) or not not False is\nA: ( not False ) or not not False is\nA: ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ("
+  },
+  {
+    "input": "not False and False and True or False is",
+    "target": "False",
+    "predicted": "B: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A",
+    "correct": false,
+    "gen_text": "  norms\nB: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A: A"
+  },
+  {
+    "input": "True or not False and ( False ) is",
+    "target": "True",
+    "predicted": "A: True or False and ( False )",
+    "correct": true,
+    "gen_text": " True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False ) is\nA: True or False and ( False )"
+  },
+  {
+    "input": "( not ( False ) ) or False is",
+    "target": "True",
+    "predicted": "A: ( False",
+    "correct": false,
+    "gen_text": " ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False ) or False is\nA: ( False"
+  },
+  {
+    "input": "True and not True or False and True is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and not True or False and True is\nLet's think step by step.\nA: True and not True or False and True is\nLet's think step by step.\nA: True and not True or False and True is\nLet's think step by step.\nA: True and not True or False and True is\nLet's think step by step.\nA: True and not True and False and True is\nLet's think step by step.\nA: True and not True and False and True is\nLet's think step by step.\nA: True and not True and False and True is\nLet's think step"
+  },
+  {
+    "input": "not ( not not not not False ) is",
+    "target": "True",
+    "predicted": "I'm not (not) not (not) not (not) not (not) not (not) not (not) not) not (not) not (not) not (not) not) not (not) not (not) not (not) not (not) not) not (not) not (not) not (not) not) not (not) not (not) not (not) not) not (not) not (not) not) not (not) not (not) not (not) not) not (not) not (not) not (not) not) not (",
+    "correct": false,
+    "gen_text": " I'm not (not) not (not) not (not) not (not) not (not) not (not) not) not (not) not (not) not (not) not) not (not) not (not) not (not) not (not) not) not (not) not (not) not (not) not) not (not) not (not) not (not) not) not (not) not (not) not) not (not) not (not) not (not) not) not (not) not (not) not (not) not) not ("
+  },
+  {
+    "input": "True and ( not True or False ) is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " True and ( not True or False ) is\nLet's think step by step.\nA: True and ( not True or False ) is\nLet's think step by step.\nA: True and ( not True or False ) is\nLet's think step by step.\nA: True and ( not True or False ) is\nLet's think step by step.\nA: True and ( not True or False ) is\nLet's think step by step.\nA: True and ( not True or False ) is\nLet's think step by step.\nA: True and ( not True or False ) is\nLet's think step"
+  },
+  {
+    "input": "( not not not False or True ) is",
+    "target": "True",
+    "predicted": "A: ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( (",
+    "correct": false,
+    "gen_text": " ( not not not False and True ) is\nLet's think step by step.\nA: ( not not not False and True ) is\nA: ( ( not not False and True ) ) is\nA: ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ( ("
+  }
+]

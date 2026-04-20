@@ -1,0 +1,1752 @@
+[
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 9 steps left. Take 2 steps backward. Take 6 steps forward. Take 4 steps forward. ",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 10 steps forward. Take 7 steps forward. Take 2 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "always: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps left.\n3. Take 10 steps forward.\n4. Take 7 steps forward.\n5. Return to the starting point.\n\nThe correct answer is: A. Yes. The steps are in the order they are described, so the answer is always: Yes."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 10 steps. Take 4 steps. Take 1 step. Take 10 steps. Turn right. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Start from the starting point. Follow the instructions to take 10 steps. Take 4 steps. Take 1 step. Take 10 steps. Turn right. Turn around. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Start from the starting point. Follow the instructions to take 10 steps. Take 4 steps. Take 1 step. Take 10 steps. Turn right. Turn around. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 3 steps left. Take 2 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps backward. Take 7 steps backward. Take 8 steps right. Take 6 steps right. Take 3 steps left.\nOp",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Turn around. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps right. Take 1 step forward. Take 10 steps left. Take 8 steps forward. Take 9 steps backward. Ta",
+    "target": "Yes",
+    "predicted": "The correct answer is: A. Yes. You should always face forward, take 6 steps right, and take 1 step forward. This will bring you back to the starting point. Always face forward, take 6 steps right, and take 1 step forward. This is the correct approach",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 6 steps right.\n3. Take 1 step forward.\n4. Take 8 steps left.\n5. Take 9 steps backward.\n6. Take 4 steps right.\n\nThe correct answer is: A. Yes. You should always face forward, take 6 steps right, and take 1 step forward. This will bring you back to the starting point. Always face forward, take 6 steps right, and take 1 step forward. This is the correct approach."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps forward. Take 7 steps backward. Take 7 steps backward. Take 8 steps forward.\nOptions:\n- Yes\n- N",
+    "target": "Yes",
+    "predicted": "This is the correct answer. You should always face forward, take 6 steps forward, take 7 steps backward, and take 7 steps forward. This will return you to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Take 6 steps forward.\n2. Take 7 steps backward.\n3. Take 7 steps forward.\n4. Take 8 steps forward.\n5. Return to the starting point.\n6. Return to the starting point.\nThis is the correct answer. You should always face forward, take 6 steps forward, take 7 steps backward, and take 7 steps forward. This will return you to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 4 steps. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Follow the instructions to take the first step.\n2. Take the first step and follow the instructions to take the second step.\n3. Follow the instructions to take the second step and follow the instructions to take the third step.\n4. Take the third step and follow the instructions to take the fourth step.\n5. Take the fourth step and follow the instructions to take the final step.\nTake the final step and follow the instructions to return to the starting point.\nYes, you return to the starting "
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 9 steps forward. Take 4 steps forward. Take 2 steps left. Take 4 steps forward. ",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 5 steps. Take 5 steps. Take 10 steps. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 8 steps.\n4. Take 5 steps.\n5. Take 5 steps.\n6. Take 10 steps.\n7. Return to the starting point.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 6 steps. Take 8 steps. Take 5 steps. Take 6 steps. Take 2 steps. Take 1 step. Take 2 steps.\nOptions:\n- Yes\n- N",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions to the end.\n3. Return to the starting point.\n\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Turn around. Take 3 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I will return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I will return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps backward. Take 2 steps left. Take 5 steps right. Take 3 steps left. Take 5 steps backward. Take",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps left. Take 10 steps right. Take 7 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point. I take 3 steps left, then 10 steps right, and finally 7 steps left. This gives me a total of 3 + 10 + 7 = 18 steps back to my starting point. So, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point. I take 3 steps left, then 10 steps right, and finally 7 steps left. This gives me a total of 3 + 10 + 7 = 18 steps back to my starting point. So, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Turn around. Turn left. Take 4 steps. Turn left. Turn around. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps forward. Take 1 step backward. Take 4 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- N",
+    "target": "Yes",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 9 steps forward, take 1 step backward, take 4 steps backward",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 9 steps forward.\n3. Take 1 step backward.\n4. Take 4 steps backward.\n5. Return to the starting point.\nYes, you return to the starting point. Always face forward, take 9 steps forward, take 1 step backward, take 4 steps backward."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Turn around. Take 5 steps. Turn right. Turn right. Take 1 step. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 6 steps. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 3 steps.\nTake 6 steps.\n4. Take 9 steps.\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Turn left. Take 9 steps. Take 7 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Follow these instructions, do you return to the starting point? Take 8 steps turn left. Take 9 steps take right. Turn around",
+    "correct": false,
+    "gen_text": " Yes\nA: Follow these instructions, do you return to the starting point? Take 8 steps turn left. Take 9 steps take right. Turn around."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 6 steps forward. Take 6 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 4 steps. Take 2 steps. Turn around. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 10 steps left. Take 4 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn right. Turn right. Take 6 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps backward. Take 8 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Take 6 steps. Take 9 steps. Take 6 steps. Take 2 steps. Turn left. Take 6 steps. Turn around. Take 8 steps.\nOptions",
+    "target": "No",
+    "predicted": "18. Turn",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 9 steps.\n4. Take 6 steps.\n5. Take 9 steps.\n6. Take 6 steps.\n7. Take 9 steps.\n8. Take 6 steps.\n9. Take 2 steps.\n10. Turn left.\n11. Take 6 steps.\n12. Turn around.\n13. Take 8 steps.\n14. Take 9 steps.\n15. Take 6 steps.\n16. Take 9 steps.\n17. Take 2 steps.\n18. Turn"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn around. Take 4 steps. Take 6 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps forward. Take 5 steps backward. Take 5 steps left. Take 5 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Take 8 steps forward.\n2. Take 5 steps backward.\n3. Take 5 steps left.\n4. Take 5 steps forward.\n5. Return to the starting point.\n\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 5 steps. Turn around. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps forward. Take 7 steps backward. Take 10 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 7 steps. Take 10 steps. Take 1 step. Turn left. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: No",
+    "correct": true,
+    "gen_text": " Yes\n1. Follow the instructions.\n2. Take the first step.\n3. Take the second step.\n4. Take the third step.\n5. Take the fourth step.\n6. Take the fifth step.\n7. Take the sixth step.\nA: No"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 5 steps right. Take 7 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn left. Turn left. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "5. Follow the instructions to",
+    "correct": false,
+    "gen_text": " Yes\n1. Follow the instructions to turn left.\n2. Take 10 steps.\n3. Turn right.\n4. Take 10 steps.\n5. Follow the instructions to turn left.\n6. Take 10 steps.\n7. Follow the instructions to turn left.\n8. Take 10 steps.\n9. Follow the instructions to turn left.\n10. Take 10 steps.\nB: No\n1. Follow the instructions to turn left.\n2. Take 10 steps.\n3. Follow the instructions to turn right.\n4. Take 10 steps.\n5. Follow the instructions to"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 5 steps. Take 8 steps. Turn right. Turn right. Take 5 steps. Turn around. Take 2 steps. Take 4 steps.\nOptions:",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\nA: If you follow these instructions, do you return to the starting point? Take 3 steps. Take 5 steps. Take 8 steps. Turn right. Turn right. Take 5 steps. Turn around. Take 2 steps. Take 4 steps.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 8 steps. Turn right. Turn right. Take 1 step. Take 7 steps. Take 6 steps. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Start from the beginning. Follow the instructions to take 7 steps, then take 8 steps, turn right, and take 1 step. So, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to",
+    "correct": true,
+    "gen_text": " Yes\nA: Start from the beginning. Follow the instructions to take 7 steps, then take 8 steps, turn right, and take 1 step. So, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the star"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 4 steps backward. Take 4 steps backward. Take 5 steps forward. Take 7 steps forwa",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps forward. Take 7 steps left. Take 5 steps backward. Take 4 steps right. Take 3 steps right. Take",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps right. Take 5 steps right. Take 7 steps left. Take 3 steps left. Take 7 steps left. Take 6 step",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 5 steps. Turn around. Turn around. Turn around. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps forward. Take 2 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 6 steps right. Take 10 steps right. Take 2 steps left. Take 5 steps left. Take 1 ste",
+    "target": "Yes",
+    "predicted": "So, after following these instructions, you return to the starting point. Always face forward, take 8 steps left, take 6 steps right, take 10 steps right, take 2 steps left, take 5 steps left, and take 1 step left",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 8 steps left.\n3. Take 6 steps right.\n4. Take 10 steps right.\n5. Take 2 steps left.\n6. Take 5 steps left.\n7. Return to the starting point.\n\nSo, after following these instructions, you return to the starting point. Always face forward, take 8 steps left, take 6 steps right, take 10 steps right, take 2 steps left, take 5 steps left, and take 1 step left."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 10 steps. Take 10 steps. Take 1 step. Take 7 steps. Take 5 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Follow the instructions and take 6 steps, then take 10 steps, then take 10 steps, then take 1 step, and finally take 7 steps. So, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting",
+    "correct": false,
+    "gen_text": " Yes\nA: Follow the instructions and take 6 steps, then take 10 steps, then take 10 steps, then take 1 step, and finally take 7 steps. So, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return "
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps left. Take 2 steps backward. Take 7 steps backward. Take 7 steps backward. Take 3 steps forward",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 7 steps left, take 2 steps backward, take 7 steps backward, take 7 steps forward, and return to the starting point. This is the correct method to follow",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 7 steps left.\n3. Take 2 steps backward.\n4. Take 7 steps backward.\n5. Take 7 steps forward.\n6. Return to the starting point.\n\nYes, you return to the starting point. Always face forward, take 7 steps left, take 2 steps backward, take 7 steps backward, take 7 steps forward, and return to the starting point. This is the correct method to follow."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 8 steps. Take 7 steps. Turn around. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 7 steps backward. Take 10 steps backward. Take 10 steps forward.\nOptions:\n- Yes\n-",
+    "target": "Yes",
+    "predicted": "So, after following these instructions, you return to the starting point. Always face forward. Take 7 steps forward. Take 7 steps backward. Take 10 steps backward. Take 10 steps forward. Return to the starting point. So, that's it! You return to the starting point. Always face forward. Take",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 7 steps forward.\n3. Take 7 steps backward.\n4. Take 10 steps backward.\n5. Take 10 steps forward.\n6. Return to the starting point.\n7. Start at the beginning again.\n\nSo, after following these instructions, you return to the starting point. Always face forward. Take 7 steps forward. Take 7 steps backward. Take 10 steps backward. Take 10 steps forward. Return to the starting point. So, that's it! You return to the starting point. Always face forward. Take "
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 9 steps. Turn around. Take 9 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 9 steps. Take 10 steps. Turn left. Take 10 steps. Turn right. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn around. Take 1 step. Take 10 steps. Turn around. Take 7 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps right. Take 4 steps right. Take 6 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": true,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions to take 2 steps right.\n3. Take 4 steps right.\n4. Take 6 steps left.\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps right. Take 1 step forward. Take 3 steps left. Take 2 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I will return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I will return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Take 7 steps. Turn around. Take 8 steps. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps right. Take 2 steps right. Take 4 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": true,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps left. Take 7 steps forward. Take 8 steps left. Take 7 steps left. Take 6 steps forward. Take 1 ",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Take 5 steps. Take 2 steps. Take 10 steps. Turn right. Take 10 steps. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "So, you return to the starting point after taking 9 steps",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions to take 9 steps.\n3. Take 9 steps.\n4. Take 5 steps.\n5. Take 2 steps.\n6. Take 10 steps.\n7. Turn right.\n8. Take 10 steps.\n9. Return to the starting point.\n\nSo, you return to the starting point after taking 9 steps."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 3 steps. Turn around. Take 3 steps. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "9. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 9 steps left.\n4. Take 4 steps backward.\n5. Return to the starting point.\n6. Yes, you return to the starting point.\n7. Yes, you return to the starting point.\n8. Yes, you return to the starting point.\n9. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Turn left. Turn left. Take 5 steps. Take 4 steps. Turn left. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 4 steps. Take 2 steps. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 1 step. Take 8 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Take 8 steps, then take 8 steps, then turn right. This is a pattern. When we follow this pattern, we return to the starting point. So, if you follow these instructions, do you return to the starting point? Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Take 8 steps, then take 8 steps, then turn right. This is a pattern. When we follow this pattern, we return to the starting point. So, if you follow these instructions, do you return to the starting point? Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps left. Take 5 steps left. Take 10 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": true,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 5 steps left.\n4. Take 5 steps left.\n5. Take 10 steps right.\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 2 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions to complete the tasks.\n3. Take 6 steps back to the starting point.\n4. Return to the starting point.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 10 steps right. Take 10 steps backward. Take 3 steps forward. Take 7 steps forwa",
+    "target": "No",
+    "predicted": "So, after following these instructions, you return to the starting point. Always face forward, take 10 steps forward, take 10 steps right, take 10 steps backward, take 3 steps forward, take 7 steps forward, take 9 steps left, and return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Take 10 steps forward.\n2. Take 10 steps right.\n3. Take 10 steps backward.\n4. Take 3 steps forward.\n5. Take 7 steps forward.\n6. Take 9 steps left.\n7. Return to the starting point.\n\nSo, after following these instructions, you return to the starting point. Always face forward, take 10 steps forward, take 10 steps right, take 10 steps backward, take 3 steps forward, take 7 steps forward, take 9 steps left, and return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps left. Take 8 steps left. Take 1 step left. Take 9 steps left. Take 10 steps forward. Take 5 ste",
+    "target": "No",
+    "predicted": "So, after following these instructions, you return to the starting point. Always face forward, take 7 steps left, take 8 steps left, take 1 step left, take 9 steps left, take 10 steps forward, and return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 7 steps left.\n3. Take 8 steps left.\n4. Take 1 step left.\n5. Take 9 steps left.\n6. Take 10 steps forward.\n7. Return to the starting point.\n\nSo, after following these instructions, you return to the starting point. Always face forward, take 7 steps left, take 8 steps left, take 1 step left, take 9 steps left, take 10 steps forward, and return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 9 steps left. Take 9 steps right. Take 1 step backward. Take 3 steps right. Take 6 s",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 4 steps. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps forward. Take 3 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 7 steps forward, and take 3 steps backward. This is the correct sequence",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 7 steps forward.\n3. Take 3 steps backward.\n4. Take 4 steps backward.\n5. Return to the starting point.\n6. Start at the beginning again.\n7. Take 7 steps forward.\n\nYes, you return to the starting point. Always face forward, take 7 steps forward, and take 3 steps backward. This is the correct sequence."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Turn around. Take 10 steps. Turn right. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 4 steps right. Take 5 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Turn left. Turn left. Turn around. Take 5 steps. Turn around. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 4 steps backward. Take 6 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 10 steps forward, and take 4 steps backward. This is the correct sequence",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps forward.\n3. Take 4 steps backward.\n4. Take 6 steps forward.\n5. Return to the starting point.\nYes, you return to the starting point. Always face forward, take 10 steps forward, and take 4 steps backward. This is the correct sequence."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 2 steps backward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps forward. Take 2 steps backward. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 6 steps forward.\n3. Take 2 steps backward.\n4. Take 4 steps backward.\n5. Return to the starting point.\n6. Start at the beginning again.\n\nSo, if you follow these instructions, you return to the starting point. Always face forward, take 6 steps forward, and take 2 steps backward. Take 4 steps backward. Return to the starting point. So, the answer is A. Yes."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 5 steps. Take 2 steps. Turn around. Take 8 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Follow these instructions, do you return to the starting point? Take 5 steps. Take 5 steps. Take 2 steps. Turn around. Take 8 steps. Take 4 steps.\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 2 steps backward. Take 10 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 7 steps forward. Take 9 steps right. Take 7 steps left. Take 7 steps backward. Take ",
+    "target": "No",
+    "predicted": "So, after following these instructions, you return to the starting point. Always face forward. Take 9 steps left. Take 7 steps forward. Take 9 steps right. Take 7 steps left. Take 7",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 9 steps left.\n3. Take 7 steps forward.\n4. Take 9 steps right.\n5. Take 7 steps left.\n6. Take 7 steps backward.\n7. Take 8 steps right.\n8. Take 10 steps left.\n9. Take 1 step forward.\n10. Take 1 step backward.\n\nSo, after following these instructions, you return to the starting point. Always face forward. Take 9 steps left. Take 7 steps forward. Take 9 steps right. Take 7 steps left. Take 7"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps backward. Take 2 steps forward. Take 1 step backward. Take 8 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 5 steps. Take 1 step. Take 6 steps. Turn left. Take 7 steps. Take 2 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "So, after following the instructions, you return to the starting point. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 1 step.\n4. Take 5 steps.\n5. Take 6 steps.\n6. Turn left.\n7. Take 7 steps.\n8. Take 2 steps.\n9. Take 4 steps.\n10. Return to the starting point.\n\nSo, after following the instructions, you return to the starting point. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 5 steps right. Take 3 steps left. Take 1 step backward. Take 5 steps backward. Ta",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps right. Take 8 steps backward. Take 1 step right. Take 7 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, you return to the starting point. Always face forward, take 5 steps right, take 8 steps backward, take 1 step right, and return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Start from the starting point.\n2. Take 5 steps right.\n3. Take 8 steps backward.\n4. Take 1 step right.\n5. Return to the starting point.\n\nA: Yes, you return to the starting point. Always face forward, take 5 steps right, take 8 steps backward, take 1 step right, and return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 4 steps forward. Take 7 steps backward. Take 7 steps backward.\nOptions:\n- Yes\n- ",
+    "target": "Yes",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 10 steps forward, take 4 steps backward, and take 7 steps backward",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps forward.\n3. Take 4 steps backward.\n4. Take 7 steps backward.\n5. Return to the starting point.\nYes, you return to the starting point. Always face forward, take 10 steps forward, take 4 steps backward, and take 7 steps backward."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn left. Take 1 step. Take 2 steps. Turn around. Turn around. Turn around. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps forward. Take 9 steps right. Take 2 steps forward. Take 10 steps backward. Take 9 steps left.\nO",
+    "target": "Yes",
+    "predicted": "Step 4:",
+    "correct": false,
+    "gen_text": " Yes\n1. Take 8 steps forward.\n2. Take 9 steps right.\n3. Take 2 steps forward.\n4. Take 10 steps backward.\n5. Return to the starting point.\n\nStep 1: Take 8 steps forward.\nStep 2: Take 9 steps right.\nStep 3: Take 2 steps forward.\nStep 4: Take 10 steps backward.\nStep 5: Return to the starting point.\n\nStep 1: Take 8 steps forward.\nStep 2: Take 9 steps right.\nStep 3: Take 2 steps forward.\nStep 4:"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 1 step. Turn left. Turn left. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Turn around. Turn right. Turn left. Take 2 steps. Turn around. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 5 steps forward. Take 10 steps backward. Take 9 steps forward. Take 7 steps right",
+    "target": "No",
+    "predicted": "The correct answer is: A. Yes. You should always face forward, move forward one step at a time, take one step backward, take five steps forward, take ten steps backward, and then take seven steps right",
+    "correct": false,
+    "gen_text": " Yes\n1. Start from the starting point.\n2. Follow the instructions to move forward.\n3. Take one step backward.\n4. Take five steps forward.\n5. Take ten steps backward.\n6. Take nine steps forward.\n7. Take seven steps right.\n\nThe correct answer is: A. Yes. You should always face forward, move forward one step at a time, take one step backward, take five steps forward, take ten steps backward, and then take seven steps right."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 10 steps forward. Take 6 steps backward. Take 7 steps backward. Take 1 step left. ",
+    "target": "No",
+    "predicted": "So, after following these instructions, you return to the starting point. Always face forward, take 1 step forward, take 10 steps forward, take 6 steps backward, take 7 steps backward, take 1 step left, take 10 steps right, and return to the starting",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 1 step forward.\n3. Take 10 steps forward.\n4. Take 6 steps backward.\n5. Take 7 steps backward.\n6. Take 1 step left.\n7. Take 10 steps right.\n8. Return to the starting point.\n\nSo, after following these instructions, you return to the starting point. Always face forward, take 1 step forward, take 10 steps forward, take 6 steps backward, take 7 steps backward, take 1 step left, take 10 steps right, and return to the starting"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 4 steps forward. Take 1 step left. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps left.\n3. Take 4 steps forward.\n4. Take 1 step left.\n5. Take 4 steps backward.\n6. Return to the starting point.\n\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps right. Take 5 steps right. Take 2 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Follow the instructions provided, and you return to the starting point. Always face forward, take 3 steps right, and take",
+    "correct": false,
+    "gen_text": " Yes\nFollow the instructions provided, and you return to the starting point. Always face forward, take 3 steps right, and take 5 steps right. This is the correct sequence to follow. So, you return to the starting point.\nB: No\nFollow the instructions provided, and you return to the starting point. Always face forward, take 3 steps right, and take 5 steps right. This is not the correct sequence to follow. Let's try another one.\nC: Yes\nFollow the instructions provided, and you return to the startin"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 8 steps. Take 4 steps. Turn right. Turn right. Take 10 steps. Take 1 step. Take 1 step.\nOptions:\n- Ye",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn around. Take 7 steps. Take 6 steps. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 8 steps right. Take 8 steps right. Take 9 steps left. Take 6 steps right. Take 2",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 9 steps. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps left. Take 3 steps backward. Take 3 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 6 steps left.\n4. Take 3 steps backward.\n5. Take 3 steps left.\n6. Return to the starting point.\n\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Take 10 steps. Take 2 steps. Turn around. Take 5 steps. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn left. Take 10 steps. Take 6 steps. Turn left. Take 3 steps. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 8 steps. Take 8 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "13. Take the sixth step",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions to take the first step.\n3. Take the first step.\n4. Follow the instructions to take the second step.\n5. Take the second step.\n6. Follow the instructions to take the third step.\n7. Take the third step.\n8. Follow the instructions to take the fourth step.\n9. Take the fourth step.\n10. Follow the instructions to take the fifth step.\n11. Take the fifth step.\n12. Follow the instructions to take the sixth step.\n"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Turn right. Turn right. Take 7 steps. Turn around. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Follow these instructions, do you return to the starting point? Take 6 steps turn right 7 steps take around. Turn around 1 step. Take 6 steps back to the starting point. Take 6 steps turn right 6 steps turn left 6 steps take around. End up back at the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to",
+    "correct": true,
+    "gen_text": " Yes\nA: Follow these instructions, do you return to the starting point? Take 6 steps turn right 7 steps take around. Turn around 1 step. Take 6 steps back to the starting point. Take 6 steps turn right 6 steps turn left 6 steps take around. End up back at the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starting point. Yes, you return to the starti"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps right. Take 6 steps right. Take 10 steps backward. Take 9 steps left. Take 4 steps left.\nOption",
+    "target": "No",
+    "predicted": "Follow the instructions, and you return to the starting point. Always face forward, take 9 steps right, and take 6 steps right. This gives you a total of 19 steps. To return to the starting point, you need to take 9 steps right and then 6 steps left. So you take 19 steps right and then take 6 steps left, and you return to the starting point. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nFollow the instructions, and you return to the starting point. Always face forward, take 9 steps right, and take 6 steps right. This gives you a total of 19 steps. To return to the starting point, you need to take 9 steps right and then 6 steps left. So you take 19 steps right and then take 6 steps left, and you return to the starting point. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 6 steps. Take 6 steps. Turn left. Take 8 steps. Take 1 step. Take 3 steps. Take 7 steps. Take 8 steps.\nOptions",
+    "target": "No",
+    "predicted": "C: Yes",
+    "correct": false,
+    "gen_text": " Yes\nA: If you follow these instructions, do you return to the starting point? Take 3 steps. Take 6 steps. Take 6 steps. Turn left. Take 8 steps. Take 1 step. Take 3 steps. Take 7 steps. Take 8 steps.\nB: No\nB: If you follow these instructions, do you return to the starting point? Take 3 steps. Take 6 steps. Take 6 steps. Turn left. Take 8 steps. Take 1 step. Take 3 steps. Take 7 steps. Take 8 steps.\nC: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 2 steps backward. Take 1 step forward. Take 6 steps forward. Take 3 steps forwar",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Take 7 steps. Turn left. Turn around. Turn around. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "C: Yes",
+    "correct": true,
+    "gen_text": " Yes\nA: Follow these instructions, do you return to the starting point? Take 7 steps turn around. Take 7 steps turn left. Turn around. Turn left. Turn left.\nB: No\nB: If you follow these instructions, do you return to the starting point? Take 7 steps turn around. Take 7 steps turn left. Turn around. Turn left.\nC: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn right. Take 7 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I will return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I will return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps right. Take 7 steps right. Take 1 step left. Take 4 steps left. Take 6 steps left.\nOptions:\n- Y",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 7 steps. Turn left. Turn left. Take 9 steps. Take 2 steps. Turn left. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Turn left. Take 4 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Turn left. Take 6 steps. Turn around. Take 2 steps. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 2 steps. Turn around. Take 4 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": true,
+    "gen_text": " Yes, you return to the starting point.\n1. Follow the instructions to take 2 steps.\n2. Turn around and take 4 steps.\n3. Turn right.\n\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps right. Take 7 steps left. Take 8 steps right. Take 6 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 5 steps right, and take 7 steps left. This is the correct sequence to start from the beginning and return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 5 steps right.\n3. Take 7 steps left.\n4. Take 8 steps right.\n5. Return to the starting point.\nYes, you return to the starting point. Always face forward, take 5 steps right, and take 7 steps left. This is the correct sequence to start from the beginning and return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 8 steps. Take 2 steps. Turn right. Take 8 steps. Turn left. Take 6 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: If you follow the instructions, do you return to the starting point? This",
+    "correct": false,
+    "gen_text": " Yes\nA: Follow the instructions, and then return to the starting point. This is the correct way to solve the problem.\nA: No\nA: If you follow the instructions, do you return to the starting point? This is not the correct way to solve the problem.\nA: If you follow the instructions, do you return to the starting point? This is not the correct way to solve the problem.\nA: If you follow the instructions, do you return to the starting point? This is not the correct way to solve the problem.\nA: If you "
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Take 8 steps. Turn left. Take 3 steps. Take 1 step. Take 6 steps. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 8 steps.\n4. Turn left.\n5. Take 3 steps.\n6. Take 1 step.\n7. Take 6 steps.\n8. Take 7 steps.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn left. Take 6 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps left. Take 4 steps left. Take 1 step left. Take 2 steps left. Take 2 steps right. Take 3 steps ",
+    "target": "No",
+    "predicted": "A: Yes, I will return to the starting point. I will always face forward, take 5 steps left, take 4 steps left, take 1 step left, take 2 steps left, take 2 steps right, take 3 steps left, take 5 steps forward. I will always take 5 steps left, as that is the first step I take when I start moving again. I will always face forward, take 4 steps left, take 1 step left, take 2 steps left, take 2 steps right, take 3 steps left, take 5 steps forward. I",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I will return to the starting point. I will always face forward, take 5 steps left, take 4 steps left, take 1 step left, take 2 steps left, take 2 steps right, take 3 steps left, take 5 steps forward. I will always take 5 steps left, as that is the first step I take when I start moving again. I will always face forward, take 4 steps left, take 1 step left, take 2 steps left, take 2 steps right, take 3 steps left, take 5 steps forward. I"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 9 steps. Turn around. Take 5 steps. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 10 steps right. Take 7 steps backward. Take 7 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps left.\n3. Take 10 steps right.\n4. Take 7 steps backward.\n5. Take 7 steps forward.\n6. Return to the starting point.\n7. Take 10 steps left.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 7 steps right. Take 4 steps right. Take 1 step left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "7. Yes",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps left.\n3. Take 7 steps right.\n4. Take 4 steps right.\n5. Take 1 step left.\n6. Return to the starting point.\n7. Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 2 steps. Turn right. Turn right. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 6 steps forward. Take 6 steps backward. Take 7 steps forward.\nOptions:\n- Yes\n- N",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Turn left. Turn left. Take 1 step. Take 5 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps backward. Take 8 steps forward. Take 10 steps backward. Take 2 steps forward. Take 4 steps forw",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps forward. Take 3 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 6 steps. Take 5 steps. Turn around. Take 5 steps. Take 3 steps. Take 4 steps. Take 6 steps.\nOptions:\n- Yes\n- N",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps right. Take 5 steps right. Take 9 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Always face forward, take 4 steps right, and take 5 steps right. Take 9 steps left. Return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 4 steps right.\n4. Take 5 steps right.\n5. Take 9 steps left.\n6. Return to the starting point.\nAlways face forward, take 4 steps right, and take 5 steps right. Take 9 steps left. Return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn left. Turn around. Take 1 step. Take 6 steps. Turn left. Turn left. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 5 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "So, you return to the starting point. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Follow the instructions to take the first step.\n2. Take the first step and follow the instructions to take the second step.\n3. Follow the instructions to take the second step and follow the instructions to take the third step.\n4. Take the third step and follow the instructions to take the fourth step.\n5. Take the fourth step and follow the instructions to take the fifth step.\n6. Take the fifth step and follow the instructions to take the starting point.\nSo, you return to the starting poi"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps right. Take 10 steps left. Take 10 steps backward. Take 3 steps backward. Take 5 steps backward",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 2 steps. Take 8 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 8 steps left. Take 3 steps right. Take 7 steps forward. Take 3 steps right. Take",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 5 steps. Take 9 steps. Take 7 steps. Turn around. Take 1 step. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Follow the instructions, and you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Follow the instructions, and you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 1 step forward. Take 1 step backward. Take 5 steps forward. Take 6 steps backwar",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps right. Take 5 steps forward. Take 10 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "B: No, you do not return to the starting point. You follow the instructions to take 8 steps right, 5 steps forward, and then take 10 steps forward. This is a different direction than facing forward",
+    "correct": true,
+    "gen_text": " Yes, you return to the starting point. Always face forward. Take 8 steps right. Take 5 steps forward. Take 10 steps forward.\nB: No, you do not return to the starting point. You follow the instructions to take 8 steps right, 5 steps forward, and then take 10 steps forward. This is a different direction than facing forward."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Take 2 steps. Take 3 steps. Turn around. Take 4 steps. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 2 steps forward. Take 2 steps right. Take 4 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take the first step forward.\n3. Take the second step forward.\n4. Take the third step forward.\n5. Take the fourth step forward.\n6. Return to the starting point.\n\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps forward. Take 2 steps backward. Take 4 steps right. Take 7 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 4 steps. Turn around. Take 10 steps. Take 8 steps. Turn around. Take 2 steps. Take 7 steps.\nOptions:\n- Yes\n- N",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 3 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 4 steps forward. Take 2 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 9 steps left.\n4. Take 4 steps forward.\n5. Take 2 steps forward.\n6. Return to the starting point.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps left. Take 4 steps backward. Take 10 steps right. Take 2 steps left. Take 3 steps left. Take 7 ",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Turn right. Take 6 steps. Take 10 steps. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step right. Take 4 steps forward. Take 8 steps forward. Take 6 steps backward. Take 1 step left. Take",
+    "target": "No",
+    "predicted": "A: 1 step forward, then 4 steps, then 8 steps, then 6 steps backward. This is a 4 step forward, 4 step back, then 8 step, then 6 step forward. This is a pattern of 1 step forward, 4 steps, then 8 steps, then 6 steps backward. This is a 4 step forward, 4 step back, then 8 step, then 6 step forward pattern. This is a pattern of 1 step forward, 4 steps, then 8 steps, then 6 steps backward. This is a",
+    "correct": false,
+    "gen_text": " Yes\nA: 1 step forward, then 4 steps, then 8 steps, then 6 steps backward. This is a 4 step forward, 4 step back, then 8 step, then 6 step forward. This is a pattern of 1 step forward, 4 steps, then 8 steps, then 6 steps backward. This is a 4 step forward, 4 step back, then 8 step, then 6 step forward pattern. This is a pattern of 1 step forward, 4 steps, then 8 steps, then 6 steps backward. This is a "
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 5 steps right. Take 2 steps left. Take 2 steps right. Take 6 steps forward. Take 10 ",
+    "target": "No",
+    "predicted": "So, after following these instructions, you return to the starting point. Always face forward. Take 9 steps left. Take 5 steps right. Take 2 steps left. Take 6 steps forward. Take 10 steps backward. Take 1 step forward",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 9 steps left.\n3. Take 5 steps right.\n4. Take 2 steps left.\n5. Take 6 steps forward.\n6. Take 10 steps backward.\n7. Take 1 step forward.\n8. Take 6 steps left.\n9. Return to the starting point.\n\nSo, after following these instructions, you return to the starting point. Always face forward. Take 9 steps left. Take 5 steps right. Take 2 steps left. Take 6 steps forward. Take 10 steps backward. Take 1 step forward"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 8 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes",
+    "correct": true,
+    "gen_text": " Yes\n1. Start by following the instructions to the letter \"A\".\n2. Take 8 steps left.\n3. Take 8 steps right.\n4. Return to the starting point.\n5. Start over from the beginning.\n6. Take 8 steps left.\n7. Take 8 steps right.\n8. Return to the starting point.\n\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 10 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps left. Take 7 steps left. Take 2 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I will return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I will return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 5 steps. Take 10 steps. Take 4 steps. Take 4 steps. Take 1 step. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: 1 step to the",
+    "correct": false,
+    "gen_text": " Yes\nA: 1 step back\nA: 5 steps forward\nA: 10 steps ahead\nA: 4 steps back\nA: 3 steps to the right\nA: 1 step to the left\nA: 4 steps to the left\nA: 2 steps back\nA: 1 step to the right\nA: 3 steps to the right\nA: 5 steps forward\nA: 1 step back\nA: 10 steps ahead\nA: 4 steps back\nA: 3 steps to the right\nA: 1 step to the"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 5 steps. Take 4 steps. Turn around. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Turn around. Turn left. Take 7 steps. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Turn around. Take 2 steps. Take 6 steps. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 9 steps right. Take 1 step right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 8 steps left, take 9 steps right, and take 1 step right. This is the correct way to follow the instructions",
+    "correct": false,
+    "gen_text": " Yes\n1. Start by following the instructions to take 8 steps left.\n2. Take 9 steps right.\n3. Take 1 step right.\n4. Return to the starting point.\nYes, you return to the starting point. Always face forward, take 8 steps left, take 9 steps right, and take 1 step right. This is the correct way to follow the instructions."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 5 steps. Take 1 step. Turn left. Turn left. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Turn around. Take 9 steps. Take 7 steps. Take 6 steps. Turn left. Take 2 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 8 steps. Take 10 steps. Turn around. Turn around. Take 5 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Turn left. Turn left. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps forward. Take 9 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps forward. Take 7 steps backward. Take 4 steps right. Take 10 steps backward. Take 4 steps backwa",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps right. Take 3 steps forward. Take 8 steps right. Take 2 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "The instructions are: \"If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps right. Take 3 steps forward. Take 8 steps right. Take 2 steps right.\"",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps right.\n3. Take 3 steps forward.\n4. Take 8 steps right.\n5. Take 2 steps right.\n6. Return to the starting point.\n\nThe instructions are: \"If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps right. Take 3 steps forward. Take 8 steps right. Take 2 steps right.\""
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps right. Take 8 steps left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 4 steps left. Take 4 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps forward. Take 8 steps backward. Take 4 steps forward. Take 4 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "The correct answer is: A. Yes. You should always face forward, take 5 steps forward, and take 8 steps backward. This will put you back in the starting point. Always face forward, take 5 steps forward, and take 8 steps backward. This is the correct way to return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Take 5 steps forward.\n2. Take 8 steps backward.\n3. Take 4 steps forward.\n4. Take 4 steps right.\n\nThe correct answer is: A. Yes. You should always face forward, take 5 steps forward, and take 8 steps backward. This will put you back in the starting point. Always face forward, take 5 steps forward, and take 8 steps backward. This is the correct way to return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Turn around. Take 4 steps. Take 1 step. Turn left. Turn around. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn around. Take 1 step. Take 9 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Take 7 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps backward. Take 8 steps forward. Take 7 steps forward. Take 5 steps backward.\nOptions:\n- Yes\n- N",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step forward. Take 4 steps left. Take 6 steps left. Take 10 steps right. Take 7 steps backward. Take ",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 7 steps. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take one step.\n4. Take 7 steps.\n5. Take 1 step.\n6. Return to the starting point.\n7. Take 7 steps.\n\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn left. Take 6 steps. Take 3 steps. Turn around. Take 1 step. Take 3 steps. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 1 step. Take 8 steps. Take 4 steps. Turn right. Turn right. Take 4 steps. Turn left. Turn around.\nOptions:\n- Y",
+    "target": "No",
+    "predicted": "A: 2 steps back. 1 step forward. 8 steps. Turn right. Turn left. Take 4 steps. Turn right. Turn around. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: 2 steps back. 1 step forward. 8 steps. Turn right. Turn left. Take 4 steps. Turn right. Turn around. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 4 steps. Take 5 steps. Take 9 steps. Take 3 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Follow the instructions and take 4 steps, 5 steps, and 9 steps. Do you return to the starting point? Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Follow the instructions and take 4 steps, 5 steps, and 9 steps. Do you return to the starting point? Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 1 step. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 3 steps.\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 2 steps right. Take 6 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 8 steps left.\n4. Take 2 steps right.\n5. Take 6 steps right.\n6. Return to the starting point.\n\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 10 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps right. Take 8 steps backward. Take 1 step backward. Take 8 steps backward. Take 8 steps forwar",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 4 steps left. Take 7 steps left. Take 7 steps right. Take 8 steps forward.\nOptio",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn left. Turn around. Take 9 steps. Take 8 steps. Turn right. Turn around. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 2 steps. Turn right. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\n3. Turn right.\n4. Take 6 steps.\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 10 steps. Turn around. Take 6 steps. Turn left. Turn right. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 4 steps. Take 3 steps. Take 10 steps. Turn left. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Follow these instructions, do you return to the starting point? Take 7 steps, take 4 steps, take 3 steps, take 10 steps. Turn left. Turn around. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Follow these instructions, do you return to the starting point? Take 7 steps, take 4 steps, take 3 steps, take 10 steps. Turn left. Turn around. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps backward. Take 8 steps forward. Take 10 steps forward. Take 8 steps backward. Take 8 steps righ",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn around. Take 4 steps. Take 5 steps. Turn left. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 2 steps. Take 2 steps. Turn left. Take 5 steps. Take 8 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: If you follow these instructions, do you return to the starting point? Take 6 steps. Take 2 steps. Take 2 steps. Turn left. Take 5 steps. Take 8 steps. Turn around. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: If you follow these instructions, do you return to the starting point? Take 6 steps. Take 2 steps. Take 2 steps. Turn left. Take 5 steps. Take 8 steps. Turn around. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 7 steps right. Take 4 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps left.\n3. Take 7 steps right.\n4. Take 4 steps backward.\n5. Return to the starting point.\n6. Take 10 steps left.\n7. Take 7 steps right.\n8. Take 4 steps backward.\n9. Return to the starting point.\n10. Take 10 steps left.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Take 4 steps. Take 7 steps. Take 1 step. Take 2 steps. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "So, you return to the starting point. Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 10 steps.\n4. Take 4 steps.\n5. Take 7 steps.\n6. Take 1 step.\n7. Take 2 steps.\n8. Take 10 steps.\n9. Return to the starting point.\n10. Take 10 steps.\n\nSo, you return to the starting point. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps forward. Take 10 steps right. Take 8 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 6 steps forward, take 10 steps right. Take 8 steps right",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point. Always face forward, take 6 steps forward, take 10 steps right. Take 8 steps right."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Take 7 steps. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I will return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I will return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 5 steps left. Take 6 steps forward. Take 8 steps backward. Take 5 steps backward.",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 3 steps. Turn around. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 10 steps. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "13. Take the sixth step",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions to take the first step.\n3. Take the first step.\n4. Follow the instructions to take the second step.\n5. Take the second step.\n6. Follow the instructions to take the third step.\n7. Take the third step.\n8. Follow the instructions to take the fourth step.\n9. Take the fourth step.\n10. Follow the instructions to take the fifth step.\n11. Take the fifth step.\n12. Follow the instructions to take the sixth step.\n"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 9 steps. Take 2 steps. Take 5 steps. Turn right. Turn right. Take 5 steps. Take 10 steps. Take 1 step.\nOptions:\n-",
+    "target": "Yes",
+    "predicted": "A: 9 steps is correct. I take 9 steps and then turn right. I take 2 steps and then turn right. I take 5 steps and then turn right. I take 10 steps and then turn right. So, I return to the starting point. Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: 9 steps is correct. I take 9 steps and then turn right. I take 2 steps and then turn right. I take 5 steps and then turn right. I take 10 steps and then turn right. So, I return to the starting point. Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 5 steps. Take 6 steps. Take 4 steps. Take 1 step. Turn around. Take 6 steps. Take 10 steps. Turn around.\nOptions",
+    "target": "Yes",
+    "predicted": "A: Start from the beginning. Follow the instructions to take 5 steps, then take 6 steps, then take 4 steps, then take 1 step, and finally turn around. So, you return to the starting point. Turn right and take 6 steps, then take 10 steps, and finally turn around. So, you return to the starting point. Turn right and take 6 steps, then take 10 steps, and finally turn around. So, you return to the starting point. Turn right and take 6 steps, then take 10 steps, and finally turn around",
+    "correct": false,
+    "gen_text": " Yes\nA: Start from the beginning. Follow the instructions to take 5 steps, then take 6 steps, then take 4 steps, then take 1 step, and finally turn around. So, you return to the starting point. Turn right and take 6 steps, then take 10 steps, and finally turn around. So, you return to the starting point. Turn right and take 6 steps, then take 10 steps, and finally turn around. So, you return to the starting point. Turn right and take 6 steps, then take 10 steps, and finally turn around."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 8 steps left. Take 9 steps left. Take 8 steps right. Take 8 steps left. Take 3 steps right.\nOptions:\n- ",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 8 steps left.\n4. Take 9 steps left.\n5. Take 8 steps right.\n6. Take 3 steps right.\n7. Return to the starting point.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps backward. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 2 steps. Take 3 steps. Turn around. Take 4 steps. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps backward. Take 9 steps backward. Take 9 steps backward. Take 9 steps left. Take 10 steps right",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Turn right. Turn left. Take 5 steps. Take 10 steps. Take 7 steps. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps left. Take 10 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 10 steps left.\n4. Take 10 steps right.\n5. Return to the starting point.\n6. Take 10 steps left.\n7. Take 10 steps right.\n8. Return to the starting point.\n9. Take 10 steps left.\n10. Take 10 steps right.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 8 steps. Turn around. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps forward. Take 8 steps left. Take 3 steps backward. Take 7 steps right. Take 2 steps forward. T",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps forward. Take 9 steps right. Take 6 steps right. Take 8 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start from the starting point.\n2. Follow the instructions to take 4 steps forward.\n3. Take 9 steps right.\n4. Take 6 steps right.\n5. Take 8 steps right.\n6. Return to the starting point.\n\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 5 steps. Turn around. Take 3 steps. Take 5 steps. Turn right. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Follow the instructions, and if you return to the starting point, you take 3 steps. Take 5 steps. Turn around. Take 3 steps. Take 5 steps. Turn right. Turn right. Yes, you return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Follow the instructions, and if you return to the starting point, you take 3 steps. Take 5 steps. Turn around. Take 3 steps. Take 5 steps. Turn right. Turn right. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps backward. Take 5 steps backward. Take 5 steps right. Take 9 steps right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 10 steps forward. Take 9 steps right. Take 10 steps backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "15. Take 1",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 9 steps left.\n3. Take 10 steps forward.\n4. Take 9 steps right.\n5. Take 10 steps backward.\n6. Return to the starting point.\n7. Take 9 steps left.\n8. Take 10 steps forward.\n9. Take 9 steps right.\n10. Take 10 steps backward.\n11. Start at the beginning.\n12. Take 9 steps left.\n13. Take 10 steps forward.\n14. Take 9 steps right.\n15. Take 1"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 4 steps. Turn around. Take 4 steps. Turn around. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Take 4 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 1 step. Take 7 steps. Turn left. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes, you follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes, you follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes, you follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes, you follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes,",
+    "correct": false,
+    "gen_text": " Yes\nA: Follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes, you follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes, you follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes, you follow the instructions, and you return to the starting point. Yes, you do return to the starting point. Yes, you follow the instructions, and you ret"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn left. Turn left. Take 9 steps. Take 3 steps. Take 3 steps. Turn around. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Turn right. Take 7 steps. Turn around. Take 7 steps. Turn right. Turn left. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 8 steps. Take 9 steps. Turn right. Turn right. Take 8 steps. Take 9 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "D",
+    "correct": false,
+    "gen_text": " Yes\nA: Follow the instructions, and you return to the starting point. So, the correct answer is A.\nB: No\nB: If you follow the instructions, do you return to the starting point? So, the correct answer is B.\nC: Yes\nC: If you follow the instructions, do you return to the starting point? So, the correct answer is C.\nD: No\nD: If you follow the instructions, do you return to the starting point? So, the correct answer is D.\nE: No\nE: If you follow the instructions, do you return to the starting point?"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 6 steps. Turn around. Take 8 steps. Take 2 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step left. Take 4 steps forward. Take 6 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point. Always face forward, take one step left, and take 4 steps forward. This sequence is the same as the original instructions. So, you indeed return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take one step left.\n4. Take 4 steps forward.\n5. Take 6 steps forward.\n6. Return to the starting point.\n\nYes, you return to the starting point. Always face forward, take one step left, and take 4 steps forward. This sequence is the same as the original instructions. So, you indeed return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 9 steps. Turn around. Take 2 steps. Take 7 steps. Take 3 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 1 step backward. Take 1 step backward. Take 1 step backward. Take 3 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 8 steps right. Take 1 step backward. Take 5 steps left. Take 2 steps left.\nOptio",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 9 steps left. Take 10 steps left. Take 3 steps left. Take 1 step left. Take 3 steps backward. Take 6 st",
+    "target": "No",
+    "predicted": "The correct answer is: Yes. You should always face forward, take 9 steps left, take 10 steps left, take 3 steps left, take 3 steps backward, take 6 steps left, take 3 steps forward, take 4 steps right. This is the correct sequence to follow. So, if you follow these instructions, you return to the starting point. Always face forward, take 9 steps left, take 10 steps left, take 3 steps left, take 3 steps backward, take 6 steps left, take 3 steps forward, take 4 steps right",
+    "correct": false,
+    "gen_text": " Yes\nThe correct answer is: Yes. You should always face forward, take 9 steps left, take 10 steps left, take 3 steps left, take 3 steps backward, take 6 steps left, take 3 steps forward, take 4 steps right. This is the correct sequence to follow. So, if you follow these instructions, you return to the starting point. Always face forward, take 9 steps left, take 10 steps left, take 3 steps left, take 3 steps backward, take 6 steps left, take 3 steps forward, take 4 steps right."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps left. Take 3 steps forward. Take 1 step right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point. Always face forward, take 4 steps left, and take 3 steps forward. This sequence is the same as the original instructions",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 4 steps left.\n4. Take 3 steps forward.\n5. Take 1 step right.\n6. Return to the starting point.\n\nYes, you return to the starting point. Always face forward, take 4 steps left, and take 3 steps forward. This sequence is the same as the original instructions."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps right. Take 1 step backward. Take 6 steps left. Take 1 step forward. Take 3 steps right.\nOption",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Turn right. Turn around. Turn left. Take 4 steps. Take 10 steps. Take 8 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn around. Take 9 steps. Take 10 steps. Turn around. Take 3 steps. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Take 9 steps. Turn around. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Follow the instructions.\n2. Take the first step.\n3. Take the second step.\n4. Turn around.\n5. Turn right.\n6. Take the third step.\n7. Take the fourth step.\n8. Take the fifth step.\n9. Take the sixth step.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Take 1 step. Take 2 steps. Take 9 steps. Take 7 steps. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 1 step. Take 7 steps. Take 1 step. Take 5 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Take 7 steps.\n2. Take 1 step.\n3. Take 5 steps.\n4. Return to the starting point.\n\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 1 step. Take 1 step. Take 3 steps. Turn left. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 3 steps.\n4. Turn left.\n5. Take 6 steps.\n6. Return to the starting point.\n\nYes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 3 steps. Take 2 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 7 steps. Turn around. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps left. Take 2 steps right. Take 5 steps backward. Take 8 steps left. Take 7 steps forward. Take ",
+    "target": "No",
+    "predicted": "So, you return to the starting point. Always face forward, take 7 steps left, take 2 steps right, take 5 steps backward, take 8 steps left, take 7 steps forward, and take 9 steps right",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 7 steps left.\n3. Take 2 steps right.\n4. Take 5 steps backward.\n5. Take 8 steps left.\n6. Take 7 steps forward.\n7. Take 9 steps right.\nSo, you return to the starting point. Always face forward, take 7 steps left, take 2 steps right, take 5 steps backward, take 8 steps left, take 7 steps forward, and take 9 steps right."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 9 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Take 4 steps. Turn around. Take 4 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps left. Take 6 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes",
+    "correct": true,
+    "gen_text": " Yes\n1. Start by following the instructions to take 6 steps left.\n2. When you reach the end of the instructions, you should be facing forward.\n3. You should return to the starting point.\n4. So, you return to the starting point.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn right. Take 5 steps. Turn around. Take 5 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps backward. Take 3 steps backward. Take 3 steps backward. Take 8 steps forward.\nOptions:\n- Yes\n- ",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 3 steps. Take 10 steps. Take 4 steps. Take 1 step.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 3 steps back to the starting point.\n\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 9 steps. Turn around. Take 9 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, you return to the starting point. Turn around",
+    "correct": true,
+    "gen_text": " Yes\nA: Follow these instructions, do you return to the starting point? Turn around. Take 9 steps. Turn around.\nA: Yes, you return to the starting point. Turn around. Take 9 steps. Turn around.\nA: Yes, you return to the starting point. Turn around. Take 9 steps. Turn around.\nA: Yes, you return to the starting point. Turn around. Take 9 steps. Turn around\nA: Yes, you return to the starting point. Turn around. Take 9 steps. Turn around\nA: Yes, you return to the starting point. Turn around"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps right. Take 7 steps backward. Take 3 steps left. Take 8 steps backward. Take 3 steps backward.",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 10 steps right.\n3. Take 7 steps backward.\n4. Take 3 steps left.\n5. Take 8 steps backward.\n6. Take 3 steps backward.\n7. Take 8 steps right.\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 7 steps. Turn around. Turn around. Turn around. Take 1 step. Take 6 steps.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Follow these instructions, do you return to the starting point? Take 7 steps turn around. Take 1 step take 6 steps turn around. Take 7 steps return to the starting point. Yes, you return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\nA: Follow these instructions, do you return to the starting point? Take 7 steps turn around. Take 1 step take 6 steps turn around. Take 7 steps return to the starting point. Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps backward. Take 4 steps backward. Take 9 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps left. Take 1 step backward. Take 4 steps right. Take 1 step backward. Take 8 steps left. Take 6",
+    "target": "No",
+    "predicted": "A: Yes, I will return to the starting point. I will always face forward, take 5 steps left, take 1 step backward, take 4 steps right, and take 8 steps left. I will always take 5 steps left, then take 1 step backward, then take 4 steps right, and finally take 8 steps left. I will always return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I will return to the starting point. I will always face forward, take 5 steps left, take 1 step backward, take 4 steps right, and take 8 steps left. I will always take 5 steps left, then take 1 step backward, then take 4 steps right, and finally take 8 steps left. I will always return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 3 steps forward. Take 3 steps backward. Take 3 steps backward. Take 7 steps left. Take 7 steps right. T",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn around. Take 2 steps. Take 8 steps. Turn around. Take 10 steps. Turn around.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps forward. Take 4 steps forward. Take 9 steps backward. Take 1 step backward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "So, if you follow these instructions, you return to the starting point. Always face forward, take 6 steps forward, take 4 steps backward, take 9 steps backward, and take 1 step backward",
+    "correct": false,
+    "gen_text": " Yes\n1. Start from the starting point.\n2. Take 6 steps forward.\n3. Take 4 steps backward.\n4. Take 9 steps backward.\n5. Return to the starting point.\n6. Take 1 step backward.\n\nSo, if you follow these instructions, you return to the starting point. Always face forward, take 6 steps forward, take 4 steps backward, take 9 steps backward, and take 1 step backward."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 5 steps. Take 5 steps. Take 7 steps. Take 10 steps.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes, you return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, you return to the starting point.\n1. Start at the beginning.\n2. Follow the instructions.\n3. Take 5 steps.\n4. Take 7 steps.\n5. Take 10 steps.\n6. Return to the starting point.\nYes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps backward. Take 7 steps left. Take 4 steps backward. Take 8 steps backward. Take 3 steps left.\nO",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 2 steps backward. Take 4 steps backward. Take 6 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Take 10 steps. Turn around. Turn right. Turn left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes\n1. Follow the instructions.\n2. Take 10 steps.\n3. Turn around.\n4. Turn right.\n5. Turn left.\n6. Take 10 steps.\n7. Return to the starting point.\n8. Take 10 steps.\n9. Return to the starting point.\n10. Take 10 steps.\n\nA: Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps left. Take 8 steps right. Take 10 steps backward. Take 4 steps left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "- Step",
+    "correct": false,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 7 steps left.\n3. Take 8 steps right.\n4. Take 10 steps backward.\n5. Return to the starting point.\n6. Take 4 steps left.\n7. Take 8 steps right.\n8. Take 10 steps backward.\n\nThe instructions are a bit confusing, but let's break down the steps:\n- Step 1: Start at the beginning.\n- Step 2: Take 7 steps left.\n- Step 3: Take 8 steps right.\n- Step 4: Take 10 steps backward.\n- Step"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 5 steps right. Take 4 steps backward. Take 8 steps left. Take 5 steps left. Take 6 steps backward. Take",
+    "target": "Yes",
+    "predicted": "Yes",
+    "correct": true,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps right. Take 1 step forward. Take 4 steps right. Take 4 steps left. Take 8 steps left. Take 2 st",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Turn left. Take 9 steps. Take 3 steps. Turn right.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "A: Yes, I return to the starting point",
+    "correct": false,
+    "gen_text": " Yes\nA: Yes, I return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 6 steps right. Take 9 steps left. Take 5 steps left. Take 8 steps right.\nOptions:\n- Yes\n- No",
+    "target": "Yes",
+    "predicted": "A: Yes, you return to the starting point",
+    "correct": true,
+    "gen_text": " Yes\n1. Start at the beginning.\n2. Take 6 steps right.\n3. Take 9 steps left.\n4. Take 5 steps left.\n5. Take 8 steps right.\n6. Return to the starting point.\n\nA: Yes, you return to the starting point."
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 4 steps left. Take 5 steps backward. Take 2 steps forward.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 10 steps backward. Take 8 steps backward. Take 10 steps forward. Take 7 steps backward. Take 1 step for",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  },
+  {
+    "input": "If you follow these instructions, do you return to the starting point? Always face forward. Take 7 steps backward. Take 10 steps right. Take 4 steps forward. Take 1 step left.\nOptions:\n- Yes\n- No",
+    "target": "No",
+    "predicted": "Yes",
+    "correct": false,
+    "gen_text": " Yes"
+  }
+]

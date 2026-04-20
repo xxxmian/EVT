@@ -1,0 +1,445 @@
+{
+  "model": "chameleon-7b",
+  "remove_layer": 5,
+  "n_samples": 250,
+  "n_calibrate": 50,
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.472
+    },
+    "boolean_expressions": {
+      "accuracy": 0.224
+    }
+  },
+  "calibration": {
+    "layer": 5,
+    "n_positions": 3322,
+    "mean": -0.594848096370697,
+    "std": 8.15933609008789,
+    "abs_mean": 1.5140680074691772,
+    "sigma": 8.15933609008789,
+    "beta_multipliers": [
+      0.5,
+      1.0,
+      2.0,
+      3.5,
+      5.0
+    ],
+    "beta_values": [
+      4.0797,
+      8.1593,
+      16.3187,
+      28.5577,
+      40.7967
+    ]
+  },
+  "beta_values": [
+    4.0797,
+    8.1593,
+    16.3187,
+    28.5577,
+    40.7967
+  ],
+  "nav_loss_from_remove": 0.13199999999999995,
+  "results": [
+    {
+      "condition": "remove_only",
+      "beta": null,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.34,
+          "delta_vs_baseline": -0.13199999999999995,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.244,
+          "delta_vs_baseline": 0.01999999999999999,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.13199999999999995,
+      "delta_bool": 0.01999999999999999,
+      "dd": -0.15199999999999994
+    },
+    {
+      "condition": "rescue_L6",
+      "beta": 4.0797,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.42,
+          "delta_vs_baseline": -0.05199999999999999,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.476,
+          "delta_vs_baseline": 0.252,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.05199999999999999,
+      "delta_bool": 0.252,
+      "dd": -0.304
+    },
+    {
+      "condition": "rescue_L7",
+      "beta": 4.0797,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.412,
+          "delta_vs_baseline": -0.06,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.512,
+          "delta_vs_baseline": 0.28800000000000003,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.06,
+      "delta_bool": 0.28800000000000003,
+      "dd": -0.34800000000000003
+    },
+    {
+      "condition": "rescue_L5_same",
+      "beta": 4.0797,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.42,
+          "delta_vs_baseline": -0.05199999999999999,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.472,
+          "delta_vs_baseline": 0.24799999999999997,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.05199999999999999,
+      "delta_bool": 0.24799999999999997,
+      "dd": -0.29999999999999993
+    },
+    {
+      "condition": "random_rescue_L6",
+      "beta": 4.0797,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.316,
+          "delta_vs_baseline": -0.15599999999999997,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.392,
+          "delta_vs_baseline": 0.168,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.15599999999999997,
+      "delta_bool": 0.168,
+      "dd": -0.32399999999999995
+    },
+    {
+      "condition": "rescue_L6",
+      "beta": 8.1593,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.1,
+          "delta_vs_baseline": -0.124,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.124,
+      "dd": -0.348
+    },
+    {
+      "condition": "rescue_L7",
+      "beta": 8.1593,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.264,
+          "delta_vs_baseline": -0.20799999999999996,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.224,
+          "delta_vs_baseline": 0.0,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.20799999999999996,
+      "delta_bool": 0.0,
+      "dd": -0.20799999999999996
+    },
+    {
+      "condition": "rescue_L5_same",
+      "beta": 8.1593,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.012,
+          "delta_vs_baseline": -0.212,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.212,
+      "dd": -0.26
+    },
+    {
+      "condition": "random_rescue_L6",
+      "beta": 8.1593,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.38,
+          "delta_vs_baseline": -0.09199999999999997,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.508,
+          "delta_vs_baseline": 0.28400000000000003,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.09199999999999997,
+      "delta_bool": 0.28400000000000003,
+      "dd": -0.376
+    },
+    {
+      "condition": "rescue_L6",
+      "beta": 16.3187,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "rescue_L7",
+      "beta": 16.3187,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "rescue_L5_same",
+      "beta": 16.3187,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "random_rescue_L6",
+      "beta": 16.3187,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.42,
+          "delta_vs_baseline": -0.05199999999999999,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.376,
+          "delta_vs_baseline": 0.152,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.05199999999999999,
+      "delta_bool": 0.152,
+      "dd": -0.204
+    },
+    {
+      "condition": "rescue_L6",
+      "beta": 28.5577,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "rescue_L7",
+      "beta": 28.5577,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "rescue_L5_same",
+      "beta": 28.5577,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "random_rescue_L6",
+      "beta": 28.5577,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "rescue_L6",
+      "beta": 40.7967,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "rescue_L7",
+      "beta": 40.7967,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "rescue_L5_same",
+      "beta": 40.7967,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    },
+    {
+      "condition": "random_rescue_L6",
+      "beta": 40.7967,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.472,
+          "n": 250
+        },
+        "boolean_expressions": {
+          "accuracy": 0.0,
+          "delta_vs_baseline": -0.224,
+          "n": 250
+        }
+      },
+      "delta_nav": -0.472,
+      "delta_bool": -0.224,
+      "dd": -0.24799999999999997
+    }
+  ]
+}

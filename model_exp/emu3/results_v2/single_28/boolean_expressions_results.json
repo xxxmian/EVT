@@ -1,0 +1,1752 @@
+[
+  {
+    "input": "not ( True ) and ( True ) is",
+    "target": "False",
+    "predicted": "C:",
+    "correct": false,
+    "gen_text": " True\nB: True\nC: True\nA: True\nB: False\nC: False\nA: True\nB: False\nC: True\nA: False\nB: True\nC: False\nA: False\nB: True\nC: False\nA: True\nB: False\nC: True\nA: False\nB: False\nC: True\nA: False\nB: True\nC: False\nA: False\nB: False\nC: True\nA: False\nB: True\nC: False\nA: False\nB: False\nC:"
+  },
+  {
+    "input": "True and not not ( not False ) is",
+    "target": "True",
+    "predicted": "A: True and not ( not False ) is",
+    "correct": true,
+    "gen_text": " True and not ( not False ) is True and not ( not False ) is True.\nA: True and not ( not False ) is True and not ( not False ) is True.\nA: True and not ( not False ) is True and not ( not False ) is True.\nA: True and not ( not False ) is True and not ( not False ) is True.\nA: True and not ( not False ) is True and not ( not False ) is True.\nA: True and not ( not False ) is True and not ( not False ) is True.\nA: True and not ( not False ) is"
+  },
+  {
+    "input": "not True or False or ( False ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False or not ( True ) and False is",
+    "target": "False",
+    "predicted": "True or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or",
+    "correct": true,
+    "gen_text": " True or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or not ( True ) and False is False or"
+  },
+  {
+    "input": "True or not False and True and False is",
+    "target": "True",
+    "predicted": "True or not False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False",
+    "correct": true,
+    "gen_text": " True or not False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and False is True or False and True and "
+  },
+  {
+    "input": "False or not not not False and True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: False\nB: True\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA: False\nB: False\nA:"
+  },
+  {
+    "input": "not True and ( False or True ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True and not False or ( True ) is",
+    "target": "True",
+    "predicted": "True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and",
+    "correct": true,
+    "gen_text": " True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and not False or ( True ) is True and"
+  },
+  {
+    "input": "not True or ( False and True ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not True or ( True or False ) is",
+    "target": "True",
+    "predicted": "C: True or",
+    "correct": true,
+    "gen_text": " True or False\nB: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or"
+  },
+  {
+    "input": "False or ( False ) and not False is",
+    "target": "False",
+    "predicted": "A: False or ( False",
+    "correct": true,
+    "gen_text": " False or ( False ) and not False is\nA: False or ( False ) and not False is not a valid statement.\nA: False or ( False ) and not False is not a valid statement.\nA: False or ( False ) and not False is not a valid statement.\nA: False or ( False ) and not False is not a valid statement.\nA: False or ( False ) and not False is not a valid statement.\nA: False or ( False ) and not False is not a valid statement.\nA: False or ( False ) and not False is not a valid statement.\nA: False or ( False"
+  },
+  {
+    "input": "not False or True and False and False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not True or False or not not True is",
+    "target": "True",
+    "predicted": "B",
+    "correct": false,
+    "gen_text": " True or False or not True is\nB: True or False or not True is\nC: True or False or not True is\nD: True or False or not True is\n\nNow, let's check the steps:\n1. A: True or False or not True is\nA: True or False or not True is\nB: True or False or not True is\nC: True or False or not True is\nD: True or False or not True is\n\nLet's check the steps:\n1. A: True or False or not True is\nA: True or False or not True is\nB"
+  },
+  {
+    "input": "True and True and False and not True is",
+    "target": "False",
+    "predicted": "H: True and True and False and not True is",
+    "correct": true,
+    "gen_text": " True and True and False and not True is False and not True is\nB: True and True and False and not True is False and not True is\nC: True and True and False and not True is False and not True is\nD: True and True and False and not True is False and not True is\nE: True and True and False and not True is False and not True is\nF: True and True and False and not True is False and not True is\nG: True and True and False and not True is False and not True is\nH: True and True and False and not True is"
+  },
+  {
+    "input": "not not True and not True or True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " not not True\nB: not not True and not True or True is\nC: not not True and not True or True is not\nD: not not True and not True or True is not\nE: not not True and not True or True is not\n\nLet's check each step:\n\nA: not not True\nB: not not True and not True or True is not\nC: not not True and not True or True is not\nD: not not True and not True or True is not\nE: not not True and not True or True is not\n\nLet's check the last step:\n\nA:"
+  },
+  {
+    "input": "not not not ( True and False ) is",
+    "target": "True",
+    "predicted": "A: True and False is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and",
+    "correct": true,
+    "gen_text": " True\nB: False\nA: True and False is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and False ) is not ( True and"
+  },
+  {
+    "input": "not not False and not not not False is",
+    "target": "False",
+    "predicted": "E:",
+    "correct": false,
+    "gen_text": " not not False\nB: not not False\nC: not not False\nD: not not False\nE: not not False\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE: not not False is\nE:"
+  },
+  {
+    "input": "( True and not True and False ) is",
+    "target": "False",
+    "predicted": "A: ( True and not True and False ) is a set of all",
+    "correct": true,
+    "gen_text": " ( True and not True and False ) is a set of all true and not true and false values.\nA: ( True and not True and False ) is a set of all true and not true and false values.\nA: ( True and not True and False ) is a set of all true and not true and false values.\nA: ( True and not True and False ) is a set of all true and not true and false values.\nA: ( True and not True and False ) is a set of all true and not true and false values.\nA: ( True and not True and False ) is a set of all"
+  },
+  {
+    "input": "False and False and False or not False is",
+    "target": "True",
+    "predicted": "False and False and False or not False is False and False and False or not False is False and False or not False is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or not",
+    "correct": false,
+    "gen_text": " False and False and False or not False is False and False and False or not False is False and False or not False is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and False or notFalse is False and F"
+  },
+  {
+    "input": "False or ( False and not False ) is",
+    "target": "False",
+    "predicted": "A: False or (",
+    "correct": true,
+    "gen_text": " False or ( False and notFalse ) is true.\nA: False or ( False and notFalse ) is not true.\nA: False or ( False and notFalse ) is not true.\nA: False or ( False and notFalse ) is not true.\nA: False or ( False and notFalse ) is not true.\nA: False or ( False and notFalse ) is not true.\nA: False or ( False and notFalse ) is not true.\nA: False or ( False and notFalse ) is not true.\nA: False or ( False and notFalse ) is not true.\nA: False or ("
+  },
+  {
+    "input": "True and False or ( not True ) is",
+    "target": "False",
+    "predicted": "A: True and False or ( not True ) is True and False or ( not True ) is",
+    "correct": true,
+    "gen_text": " True and False or ( not True ) is True and False or ( not True ) is False.\nA: True and False or ( not True ) is True and False or ( not True ) is False.\nA: True and False or ( not True ) is True and False or ( not True ) is False.\nA: True and False or ( not True ) is True and False or ( not True ) is False.\nA: True and False or ( not True ) is True and False or ( not True ) is False.\nA: True and False or ( not True ) is True and False or ( not True ) is"
+  },
+  {
+    "input": "not not ( True ) and not False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not False or ( True ) and True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not ( True ) or False or True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( True and not not not True ) is",
+    "target": "False",
+    "predicted": "A: (",
+    "correct": false,
+    "gen_text": " ( True and not not not True ) is a set of all true and not not true statements.\nA: ( True and not not True ) is a set of all true and not not true statements.\nA: ( True and not not True ) is a set of all true and not not true statements.\nA: ( True and not not True ) is a set of all true and not not true statements.\nA: ( True and not not True ) is a set of all true and not not true statements.\nA: ( True and not not True ) is a set of all true and not not true statements.\nA: ("
+  },
+  {
+    "input": "( False or not False or False ) is",
+    "target": "True",
+    "predicted": "( False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False",
+    "correct": false,
+    "gen_text": " ( False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False or notFalse) is (False"
+  },
+  {
+    "input": "False and False or True and not False is",
+    "target": "True",
+    "predicted": "True and not False is False and False or True and not False is False and False or True and not False is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and",
+    "correct": true,
+    "gen_text": " True and not False is False and False or True and not False is False and False or True and not False is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFalse is False and False or True and notFals"
+  },
+  {
+    "input": "not not False or not False or True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True and not True or False or True is",
+    "target": "True",
+    "predicted": "E: True and not True or False or True is True and not False or True is False or True is False",
+    "correct": true,
+    "gen_text": " True and not True or False or True is True and not True or False or True is True and not False or True is False or True is False\nB: True and not True or False or True is True and not False or True is True or False or True is False\nC: True and not True or False or True is True and not False or True is False or True is False\nD: True and not True or False or True is True and not False or True is False or True is False\nE: True and not True or False or True is True and not False or True is False or "
+  },
+  {
+    "input": "not False or True and False or False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and ( not False ) or False is",
+    "target": "False",
+    "predicted": "A: False and ( not False ) or False is False",
+    "correct": true,
+    "gen_text": " False and ( not False ) or False is False\nA: False and ( not False ) or False is False\nA: False and ( not False ) or False is False\nA: False and ( not False ) or False is False\nA: False and ( not False ) or False is False\nA: False and ( not False ) or False is False\nA: False and ( not False ) or False is False\nA: False and ( not False ) or False is False\nA: False and ( not False ) or False is False\nA: False and ( not False ) or False is False\n"
+  },
+  {
+    "input": "not not not not ( not False ) is",
+    "target": "True",
+    "predicted": "E:",
+    "correct": false,
+    "gen_text": " not not not (not False ) is\nB: not (not False ) is\nC: not (not False ) is\nD: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE: not (not False ) is\nE:"
+  },
+  {
+    "input": "( True ) and True or not True is",
+    "target": "True",
+    "predicted": "( True ) and ( False ) is ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and",
+    "correct": true,
+    "gen_text": " ( True ) and ( False ) is ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and"
+  },
+  {
+    "input": "not True or False and False and False is",
+    "target": "False",
+    "predicted": "A: True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is",
+    "correct": true,
+    "gen_text": " True\nB: False\nA: True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is"
+  },
+  {
+    "input": "not not not not not not not False is",
+    "target": "True",
+    "predicted": "K: not not not not not not",
+    "correct": false,
+    "gen_text": " not not not not not not not False\nB: not not not not not not not False\nC: not not not not not not not not False\nD: not not not not not not not not False\nE: not not not not not not not not False\nF: not not not not not not not not False\nG: not not not not not not not not not False\nH: not not not not not not not not not False\nI: not not not not not not not not not False\nJ: not not not not not not not not not False\nK: not not not not not not"
+  },
+  {
+    "input": "not True or not False and not False is",
+    "target": "True",
+    "predicted": "A: True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is",
+    "correct": true,
+    "gen_text": " True\nB: False\nA: True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is"
+  },
+  {
+    "input": "False or True or False and not False is",
+    "target": "True",
+    "predicted": "A: True or False and not False is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True",
+    "correct": true,
+    "gen_text": " True or False and not False is False or True or False and not False is\nA: True or False and not False is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is False or True or False and notFalse is Fals"
+  },
+  {
+    "input": "not ( True or True ) and False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not not not not True and not True is",
+    "target": "False",
+    "predicted": "N: not not not",
+    "correct": false,
+    "gen_text": " not not not not True\nB: not not not not not True\nC: not not not not not True\nD: not not not not not not True\nE: not not not not not not False\nF: not not not not not not True\nG: not not not not not not not\nH: not not not not not not not\nI: not not not not not not\nJ: not not not not not not not\nK: not not not not not not not\nL: not not not not not not not\nM: not not not not not not not\nN: not not not"
+  },
+  {
+    "input": "( False ) or False and not True is",
+    "target": "False",
+    "predicted": "A: (",
+    "correct": false,
+    "gen_text": " ( False ) or False and not True is\nLet's think step by step.\n\nA: ( False ) or False and not True is\nA: ( False ) or False and not True is\nA: ( False ) or False and not True is\nA: ( False ) or False and not True is\nA: ( False ) or False and not True is\nA: ( False ) or False and not True is\nA: ( False ) or False and not True is\nA: ( False ) or False and not True is\nA: ( False ) or False and not True is\nA: ("
+  },
+  {
+    "input": "( False and True or not False ) is",
+    "target": "True",
+    "predicted": "A: ( False and True or not False ) is a set of all",
+    "correct": true,
+    "gen_text": " ( False and True or not False ) is a set of all sets that are not the empty set.\nA: ( False and True or not False ) is a set of all sets that are not the empty set.\nA: ( False and True or not False ) is a set of all sets that are not the empty set.\nA: ( False and True or not False ) is a set of all sets that are not the empty set.\nA: ( False and True or not False ) is a set of all sets that are not the empty set.\nA: ( False and True or not False ) is a set of all"
+  },
+  {
+    "input": "not not not ( False and True ) is",
+    "target": "True",
+    "predicted": "D: not",
+    "correct": false,
+    "gen_text": " not not ( False and True ) is not a valid statement.\nB: not ( False and True ) is not a valid statement.\nC: not ( False and True ) is not a valid statement.\nD: not ( False and True ) is not a valid statement.\nE: not ( False and True ) is not a valid statement.\nD: not ( False and True ) is not a valid statement.\nE: not ( False and True ) is not a valid statement.\nD: not ( False and True ) is not a valid statement.\nE: not ( False and True ) is not a valid statement.\nD: not"
+  },
+  {
+    "input": "not not True and not False or True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not False or True and not not True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True or True or not False or False is",
+    "target": "True",
+    "predicted": "True or True or",
+    "correct": true,
+    "gen_text": " True or True or not False or False is\nTrue or True or not False or False is a subset of True or True or not False or False.\nLet's think step by step.\nA: True or True or not False or False is a subset of True or True or not False or False.\nTrue or True or not False or False is a subset of True or True or not False or False.\nTrue or True or not False or False is a subset of True or True or not False or False.\nTrue or True or not False or False is a subset of True or True or not False or False.\nTr"
+  },
+  {
+    "input": "( not False and False and False ) is",
+    "target": "False",
+    "predicted": "( not False and False ) is not equal to ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False )",
+    "correct": true,
+    "gen_text": " ( not False and False ) is not equal to ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False ) and ( not True and False )"
+  },
+  {
+    "input": "( ( not True ) or True ) is",
+    "target": "True",
+    "predicted": "E: ( ( not True",
+    "correct": true,
+    "gen_text": " ( ( not True ) or True ) is\nB: ( ( not True ) or True ) is\nC: ( ( not True ) or True ) is\nD: ( ( not True ) or True ) is\nE: ( ( not True ) or True ) is\n\nNow, let's think about the steps:\n\n1. step by step:\nA: ( ( not True ) or True ) is\nB: ( ( not True ) or True ) is\nC: ( ( not True ) or True ) is\nD: ( ( not True ) or True ) is\nE: ( ( not True"
+  },
+  {
+    "input": "not not ( not False or True ) is",
+    "target": "True",
+    "predicted": "A: not not (",
+    "correct": false,
+    "gen_text": " not not (not False or True ) is true.\nA: not not (not True or False ) is not true.\nA: not not (not True or False ) is not true.\nA: not not (not True or False ) is not true.\nA: not not (not True or False ) is not true.\nA: not not (not True or False ) is not true.\nA: not not (not True or False ) is not true.\nA: not not (not True or False ) is not true.\nA: not not (not True or False ) is not true.\nA: not not ("
+  },
+  {
+    "input": "not True or False or ( True ) is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False or ( not False ) and True is",
+    "target": "True",
+    "predicted": "False: False or ( not False ) and True",
+    "correct": true,
+    "gen_text": " False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True is\nFalse: False or ( not False ) and True"
+  },
+  {
+    "input": "not False or False or ( False ) is",
+    "target": "True",
+    "predicted": "A: not False or False or (False ) is not",
+    "correct": false,
+    "gen_text": " not False or False or (False ) is not\nA: not False or False or (False ) is not\nA: not False or False or (False ) is not\nA: not False or False or (False ) is not\nA: not False or False or (False ) is not\nA: not False or False or (False ) is not\nA: not False or False or (False ) is not\nA: not False or False or (False ) is not\nA: not False or False or (False ) is not\nA: not False or False or (False ) is not\n"
+  },
+  {
+    "input": "not not False or False and not True is",
+    "target": "False",
+    "predicted": "K: not not False and not True",
+    "correct": true,
+    "gen_text": " not not False or False and not True is not True\nB: not not False and not True is not False\nC: not not False and not True is not True\nD: not not False and not True is not True\nE: not not False and not True is not False\nF: not not False and not True is not False\nG: not not False and not True is not True\nH: not not False and not True is not False\nI: not not False and not True is not True\nJ: not not False and not True is not False\nK: not not False and not True"
+  },
+  {
+    "input": "True or ( ( not True ) ) is",
+    "target": "True",
+    "predicted": "Let's say that we have a condition that we want to check, let's say if a certain number is greater than  not",
+    "correct": false,
+    "gen_text": " True or ( ( not True ) ) is\nA: True or ( ( not True ) ) is a conditional statement that is used to check if a certain condition is true or not. if the condition is not true, it will be a false condition and if the condition is true, it will be a true condition.\nLet's break down the condition:\nA: True or ( ( not True ) ) is a conditional statement that is used to check if a certain condition is true or not.\nLet's say that we have a condition that we want to check, let's say if a certain number i"
+  },
+  {
+    "input": "not False and not False and not False is",
+    "target": "True",
+    "predicted": "K: not False and not False and not False",
+    "correct": false,
+    "gen_text": " not False and not False and not False is\nB: not False and not False and not False is\nC: not False and not False and not False is\nD: not False and not False and not False is\nE: not False and not False and not False is\nF: not False and not False and not False is\nG: not False and not False and not False is\nH: not False and not False and not False is\nI: not False and not False and not False is\nJ: not False and not False and not False is\nK: not False and not False and not False"
+  },
+  {
+    "input": "( False ) and not False and True is",
+    "target": "False",
+    "predicted": "( False ) and not False and True is ( ( False ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True",
+    "correct": true,
+    "gen_text": " ( False ) and not False and True is ( ( False ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True is ( ( False ) ) and not False and True"
+  },
+  {
+    "input": "( True ) and False or not False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( not False and ( True ) ) is",
+    "target": "True",
+    "predicted": "A: ( not False and ( True ) )",
+    "correct": true,
+    "gen_text": " ( not False and ( True ) ) is a set of all possible sets of sets.\nA: ( not False and ( True ) ) is a set of all possible sets of sets.\nA: ( not False and ( True ) ) is a set of all possible sets of sets.\nA: ( not False and ( True ) ) is a set of all possible sets of sets.\nA: ( not False and ( True ) ) is a set of all possible sets of sets.\nA: ( not False and ( True ) ) is a set of all possible sets of sets.\nA: ( not False and ( True ) )"
+  },
+  {
+    "input": "False or not ( False ) or True is",
+    "target": "True",
+    "predicted": "False: False or not ( False ) or True",
+    "correct": true,
+    "gen_text": " False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True is\nFalse: False or not ( False ) or True"
+  },
+  {
+    "input": "True and not False and not not True is",
+    "target": "True",
+    "predicted": "True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is",
+    "correct": true,
+    "gen_text": " True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and not False and not True is True and "
+  },
+  {
+    "input": "not True and True and True or False is",
+    "target": "False",
+    "predicted": "So, A is not True and False are not the same thing",
+    "correct": true,
+    "gen_text": " True and False are not the same thing.\nB: True and False are not the same thing.\n\nSo, A is not True and False are not the same thing. B is True and False are not the same thing.\n\nSo, A is not True and False are not the same thing."
+  },
+  {
+    "input": "not not ( False and not True ) is",
+    "target": "False",
+    "predicted": "not ( True and True )",
+    "correct": false,
+    "gen_text": " not not ( False and not True ) is not ( False and True ) because\nnot ( False and True ) is not ( True and False ) because\nnot ( True and False ) is not ( True and True ) because\nnot ( True and True ) is not ( True and True ) because\nnot ( True and True ) is not ( True and True ) because\nnot ( True and True ) is not ( True and True ) because\nnot ( True and True ) is not ( True and True ) because\nnot ( True and True ) is not ( True and True ) because\nnot ( True and True )"
+  },
+  {
+    "input": "True or not ( ( False ) ) is",
+    "target": "True",
+    "predicted": "A: True or not ( ( False ) ) is",
+    "correct": true,
+    "gen_text": " True or not ( ( False ) ) is\nLet's assume that ( False ) is true.\nA: True or not ( ( False ) ) is\nA: True or not ( ( False ) ) is\nA: True or not ( ( False ) ) is\nA: True or not ( ( False ) ) is\nA: True or not ( ( False ) ) is\nA: True or not ( ( False ) ) is\nA: True or not ( ( False ) ) is\nA: True or not ( ( False ) ) is\nA: True or not ( ( False ) ) is\n"
+  },
+  {
+    "input": "False or not True or False or False is",
+    "target": "False",
+    "predicted": "A: False or",
+    "correct": true,
+    "gen_text": " True or False\nA: True or False\nA: True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or not True or False\nA: False or"
+  },
+  {
+    "input": "False or not not True or not False is",
+    "target": "True",
+    "predicted": "A: True or not not False is the",
+    "correct": true,
+    "gen_text": " True or not True is the most common and true or not not True is the least common.\nA: False or not not True is the most common and not not False is the least common.\nA: True or not not False is the most common and not not False is the least common.\nA: False or not not True is the most common and not not False is the least common.\nA: True or not not True is the most common and not not False is the least common.\nA: False or not not False is the most common and not not False is the least common.\nA:"
+  },
+  {
+    "input": "not ( True or True or False ) is",
+    "target": "False",
+    "predicted": "C: True or",
+    "correct": false,
+    "gen_text": " True or False\nB: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or"
+  },
+  {
+    "input": "False or not not not not not False is",
+    "target": "True",
+    "predicted": "L: False or not not not notFalse",
+    "correct": false,
+    "gen_text": " False or not not not not False is\nB: False or not not not not False is\nC: False or not not not not False is\nD: False or not not not not False is\nE: False or not not not not False is\nF: False or not not not not False is\nG: False or not not not not False is\nH: False or not not not not False is\nI: False or not not not not False is\nJ: False or not not not not False is\nK: False or not not not notFalse is\nL: False or not not not notFalse"
+  },
+  {
+    "input": "not ( False ) or not not True is",
+    "target": "True",
+    "predicted": "B: not ( False ) or not not True is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not (",
+    "correct": true,
+    "gen_text": " not ( False ) or not not True is not ( False ) or not ( True ) is\nB: not ( False ) or not not True is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ( True ) is not ( False ) or not ("
+  },
+  {
+    "input": "True and not False or False and False is",
+    "target": "True",
+    "predicted": "E: True and",
+    "correct": true,
+    "gen_text": " True and not False\nB: True and not False\nC: True and not False\nD: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and not False\nE: True and"
+  },
+  {
+    "input": "True or ( not ( True ) ) is",
+    "target": "True",
+    "predicted": "A: True or ( not ( True ) ) is True",
+    "correct": true,
+    "gen_text": " True or ( not ( True ) ) is True.\nA: True or ( not ( True ) ) is not True.\nA: True or ( not ( True ) ) is not True.\n\nThis is because the second statement is true, but the first statement is not. true. The second statement is true because it is not ( True ) but it is not not ( True ) because it is not ( True ).\n\nSo, the answer is A: True or ( not ( True ) ) is True."
+  },
+  {
+    "input": "( False or True and not True ) is",
+    "target": "False",
+    "predicted": "A: ( False or True and not True ) is a set of all ( True and False )",
+    "correct": true,
+    "gen_text": " ( False or True and not True ) is a set of all ( True and False ) pairs.\nA: ( False or True and not True ) is a set of all ( True and False ) pairs.\nA: ( False or True and not True ) is a set of all ( True and False ) pairs.\nA: ( False or True and not True ) is a set of all ( True and False ) pairs.\nA: ( False or True and not True ) is a set of all ( True and False ) pairs.\nA: ( False or True and not True ) is a set of all ( True and False )"
+  },
+  {
+    "input": "False or not True and True or True is",
+    "target": "True",
+    "predicted": "False or not True and True or True is False or not True and True or True is False or not True and True or True is False or not True and True or False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False",
+    "correct": true,
+    "gen_text": " False or not True and True or True is False or not True and True or True is False or not True and True or True is False or not True and True or False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False or not True and False is False"
+  },
+  {
+    "input": "not not not not not not not True is",
+    "target": "False",
+    "predicted": "C: not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not",
+    "correct": false,
+    "gen_text": " not not not not not not not not True\nB: not not not not not not not not not True\nC: not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not not"
+  },
+  {
+    "input": "( not False ) and False or True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( not False ) and False or True is\nLet's think step by step.\n\nA: ( not False ) and False or True is\nLet's think step by step.\n\nA: ( not False ) and False or True is\nLet's think step by step.\n\nA: ( not False ) and False or True is\nLet's think step by step.\n\nA: ( not False ) and False or True is\nLet's think step by step.\n\nA: ( not False ) and False or True is\nLet's think step by step.\n\nA: ( not False ) and False or True is\nLet's think step"
+  },
+  {
+    "input": "False and False or not ( True ) is",
+    "target": "False",
+    "predicted": "False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and",
+    "correct": true,
+    "gen_text": " False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and False or not ( True ) is False and"
+  },
+  {
+    "input": "( not False or True ) and True is",
+    "target": "True",
+    "predicted": "( not False or True ) and True is ( not False or True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and",
+    "correct": true,
+    "gen_text": " ( not False or True ) and True is ( not False or True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and ( not False and True ) and"
+  },
+  {
+    "input": "not ( False ) and ( False ) is",
+    "target": "False",
+    "predicted": "not ( False ) is not ( True ) and ( False )",
+    "correct": true,
+    "gen_text": " not ( False ) and ( False ) is\nnot ( False ) is not ( True ) and ( False ) is\nnot ( False ) is not ( True ) and ( False ) is\nnot ( False ) is not ( True ) and ( False ) is\nnot ( False ) is not ( True ) and ( False ) is\nnot ( False ) is not ( True ) and ( False ) is\nnot ( False ) is not ( True ) and ( False ) is\nnot ( False ) is not ( True ) and ( False ) is\nnot ( False ) is not ( True ) and ( False )"
+  },
+  {
+    "input": "False or True and not not not False is",
+    "target": "True",
+    "predicted": "True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is False and not not False is True and",
+    "correct": true,
+    "gen_text": " True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False is False and not not False is True and not not False"
+  },
+  {
+    "input": "( True ) and True and not True is",
+    "target": "False",
+    "predicted": "( True ) and ( False ) is ( True ) and ( False ) and not ( True ) and ( False ) is ( False ) and not ( True ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False",
+    "correct": true,
+    "gen_text": " ( True ) and ( False ) is ( True ) and ( False ) and not ( True ) and ( False ) is ( False ) and not ( True ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False ) and ( True ) and ( False"
+  },
+  {
+    "input": "( not True ) and True and False is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( not True ) and True and False is:\nLet's think step by step.\nA: ( not True ) and True and False is:\nLet's think step by step.\nA: ( not True ) and True and False is:\nLet's think step by step.\nA: ( not True ) and True and False is:\nLet's think step by step.\nA: ( not True ) and True and False is:\nLet's think step by step.\nA: ( not True ) and True and False is:\nLet's think step by step.\nA: ( not True ) and True and False is:\nLet's think step"
+  },
+  {
+    "input": "( not not True and not False ) is",
+    "target": "True",
+    "predicted": "A: ( not not True and not False ) is False",
+    "correct": true,
+    "gen_text": " ( not not True and not False ) is True.\nA: ( not not True and not False ) is False.\nA: ( not not True and not False ) is True.\nA: ( not not True and not False ) is False.\nA: ( not not True and not False ) is True.\nA: ( not not True and not False ) is False.\nA: ( not not True and not False ) is True.\nA: ( not not True and not False ) is False.\nA: ( not not True and not False ) is True.\nA: ( not not True and not False ) is False.\n"
+  },
+  {
+    "input": "True and ( False ) or not False is",
+    "target": "True",
+    "predicted": "True and ( False ) or not False is True and ( False ) or not False is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and",
+    "correct": true,
+    "gen_text": " True and ( False ) or not False is True and ( False ) or not False is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and ( True ) or not True is False and"
+  },
+  {
+    "input": "not not not False or False and False is",
+    "target": "True",
+    "predicted": "D:",
+    "correct": false,
+    "gen_text": " not not not False or False and False is not a valid statement.\nB: not not not False and False is not a valid statement.\nC: not not not False and False is not a valid statement.\nD: not not not False and False is not a valid statement.\nE: not not not False and False is not a valid statement.\nD: not not not False and False is not a valid statement.\nE: not not not False and False is not a valid statement.\nD: not not not False and False is not a valid statement.\nE: not not not False and False is not"
+  },
+  {
+    "input": "not not not False and True or False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True or ( True or not False ) is",
+    "target": "True",
+    "predicted": "A: True or ( True or not False ) is True",
+    "correct": true,
+    "gen_text": " True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\nA: True or ( True or not False ) is True.\n"
+  },
+  {
+    "input": "not False or ( ( False ) ) is",
+    "target": "True",
+    "predicted": "B: not False",
+    "correct": false,
+    "gen_text": " not False\nB: not False\nC: not False\nA: not False\nB: not False\nC: not False\nA: not False\nB: not False\nC: not False\nA: not False\nB: not False\nC: not False\nA: not False\nB: not False\nC: not False\nA: not False\nB: not False\nC: not False\nA: not False\nB: not False\nC: not False\nA: not False\nB: not False\nC: not False\nA: not False\nB: not False\n"
+  },
+  {
+    "input": "not not ( False and not False ) is",
+    "target": "False",
+    "predicted": "A: not not ( False and not False ) is not",
+    "correct": true,
+    "gen_text": " not not ( False and not False ) is not\nB: not not ( False and not False ) is not\nC: not not ( False and not False ) is not\nA: not not ( False and not False ) is not\nB: not not ( False and not False ) is not\nC: not not ( False and not False ) is not\nA: not not ( False and not False ) is not\nB: not not ( False and not False ) is not\nC: not not ( False and not False ) is not\nA: not not ( False and not False ) is not\n"
+  },
+  {
+    "input": "not not not not True or not True is",
+    "target": "True",
+    "predicted": "M: not not not not not",
+    "correct": false,
+    "gen_text": " not not not not True\nB: not not not not True\nC: not not not not not True\nD: not not not not not True\nE: not not not not not False\nF: not not not not not True\nG: not not not not not not True\nH: not not not not not not not not\nI: not not not not not not not not\nJ: not not not not not not not not\nK: not not not not not not not not not not\nL: not not not not not not not not not not not not\nM: not not not not not"
+  },
+  {
+    "input": "False and not ( False or False ) is",
+    "target": "False",
+    "predicted": "False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and",
+    "correct": true,
+    "gen_text": " False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False ) is False and not ( False or False "
+  },
+  {
+    "input": "True and True and True or not False is",
+    "target": "True",
+    "predicted": "B: True and True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True",
+    "correct": true,
+    "gen_text": " True and True and True and True or not False is True and True and True or not False is True and True and True or not False is False.\nB: True and True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is True and True and True or not False is Tru"
+  },
+  {
+    "input": "False or not False or True and True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not False and False and False or False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( False ) or not False or True is",
+    "target": "True",
+    "predicted": "K: ( True )",
+    "correct": true,
+    "gen_text": " ( True ) or not ( False ) or not ( True ) is\nB: ( False ) or not ( True ) is\nC: ( True ) or not ( False ) is\nD: ( True ) or not ( True ) is\nE: ( True ) or not ( False ) is\nF: ( True ) or not ( True ) is\nG: ( True ) or not ( False ) is\nH: ( True ) or not ( True ) is\nI: ( True ) or not ( False ) is\nJ: ( True ) or not ( True ) is\nK: ( True )"
+  },
+  {
+    "input": "( not False ) or ( True ) is",
+    "target": "True",
+    "predicted": "A: ( True ) is a statement that can be either",
+    "correct": true,
+    "gen_text": " ( not False ) or ( True ) is a statement that can be either true or false.\nA: ( not False ) is a statement that can be either true or false.\nA: ( True ) is a statement that can be either true or false.\nA: ( True ) is a statement that can be either true or false.\nA: ( False ) is a statement that can be either true or false.\nA: ( False ) is a statement that can be either true or false.\nA: ( True ) is a statement that can be either true or false.\nA: ( True ) is a statement that can be either"
+  },
+  {
+    "input": "not not ( False or not True ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " not not ( False or not True ) is not a valid statement.\nA: not not ( False or not True ) is not a valid statement.\nA: not not ( False or not True ) is not a valid statement.\nA: not not ( False or not True ) is not a valid statement.\nA: not not ( False or not True ) is not a valid statement.\nA: not not ( False or not True ) is not a valid statement.\nA: not not ( False or not True ) is not a valid statement.\nA: not not ( False or not True ) is not a valid statement.\nA:"
+  },
+  {
+    "input": "False or not False or False or False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True or False\nA: True or False\nA: True or False\nA: True or False\nA: True or False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA: False or not False\nA:"
+  },
+  {
+    "input": "False or not False and ( False ) is",
+    "target": "False",
+    "predicted": "False or not False and ( False ) is False or not False and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or",
+    "correct": true,
+    "gen_text": " False or not False and ( False ) is False or not False and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False or notFalse and ( False ) is False o"
+  },
+  {
+    "input": "False or ( False ) or not True is",
+    "target": "False",
+    "predicted": "For example, let's say we have a condition that checks if a person is a student. We can use a conditional statement to check if the person is a student or not. We",
+    "correct": false,
+    "gen_text": " False or ( False ) or not True is\nFalse or ( False ) or not True is a conditional statement that is used to check if a certain condition is true or not. step by step:\n\n1. A conditional statement is used to check if a certain condition is true or not.\n2. The condition is a boolean expression that is true or false.\n3. The expression is evaluated step by step to determine if it is true or not.\n\nFor example, let's say we have a condition that checks if a person is a student. We can use a conditiona"
+  },
+  {
+    "input": "not True or False and True and True is",
+    "target": "False",
+    "predicted": "A: True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is",
+    "correct": true,
+    "gen_text": " True\nB: False\nA: True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is"
+  },
+  {
+    "input": "True or ( True or not True ) is",
+    "target": "True",
+    "predicted": "True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or",
+    "correct": true,
+    "gen_text": " True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or ( True or not True ) is True or"
+  },
+  {
+    "input": "True and not False and True or True is",
+    "target": "True",
+    "predicted": "E: True and not False and True or True is",
+    "correct": true,
+    "gen_text": " True and not False and True or True is\nB: True and not False and True or True is\nC: True and not False and True or True is\nD: True and not False and True or True is\nE: True and not False and True or True is\n\nNow, let's check the truth of each statement:\n\nA: True and not False and True or True is\nB: True and not False and True or True is\nC: True and not False and True or True is\nD: True and not False and True or True is\nE: True and not False and True or True is"
+  },
+  {
+    "input": "False or not False or not not True is",
+    "target": "True",
+    "predicted": "G: False or not False or not not True",
+    "correct": true,
+    "gen_text": " False or not False or not not True is False or not False or not not True\nB: False or not False or not not True is False or not False or not not True\nC: False or not False or not not True is False or not False or not not True\nD: False or not False or not not True is False or not False or not not True\nE: False or not False or not not True is False or not False or not not True\nF: False or not False or not not True is False or not False or not not True\nG: False or not False or not not True"
+  },
+  {
+    "input": "( True or not False ) or False is",
+    "target": "True",
+    "predicted": "A: ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or",
+    "correct": true,
+    "gen_text": " True\nB: False\nA: ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or ( True ) or ( False ) or"
+  },
+  {
+    "input": "False or not ( True ) and True is",
+    "target": "False",
+    "predicted": "False: False or not ( True ) and True",
+    "correct": true,
+    "gen_text": " False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True is\nFalse: False or not ( True ) and True"
+  },
+  {
+    "input": "not False and not True and not False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and ( True and not False ) is",
+    "target": "False",
+    "predicted": "A: False and ( True and not False ) is False and ( True and not False ) is",
+    "correct": true,
+    "gen_text": " False and ( True and not False ) is False and ( True and not False ) is True.\nA: False and ( True and not False ) is False and ( True and not False ) is False.\nA: False and ( True and not False ) is False and ( True and not False ) is True.\nA: False and ( True and not False ) is False and ( True and not False ) is False.\nA: False and ( True and not False ) is False and ( True and not False ) is False.\nA: False and ( True and not False ) is False and ( True and not False ) is"
+  },
+  {
+    "input": "not False or ( False ) or True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: False\nB: True\nA: False\nB: True\nA: False\nB: True\nA: False\nB: False\nA: False\nB: True\nA: False\nB: False\nA: False\nB: True\nA: False\nB: False\nA: False\nB: True\nA: False\nB: False\nA: False\nB: True\nA: False\nB: False\nA: False\nB: True\nA: False\nB: False\nA: False\nB: True\nA:"
+  },
+  {
+    "input": "False and not ( False and True ) is",
+    "target": "False",
+    "predicted": "False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and",
+    "correct": true,
+    "gen_text": " False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True ) is False and not ( False and True "
+  },
+  {
+    "input": "( True or not not not False ) is",
+    "target": "True",
+    "predicted": "E: ( True or not not False )",
+    "correct": true,
+    "gen_text": " ( True or not not False ) is\nB: ( True or not not False ) is\nC: ( True or not not False ) is\nD: ( True or not not False ) is\nE: ( True or not not False ) is\nD: ( True or not not False ) is\nD: ( True or not not False ) is\nE: ( True or not not False ) is\nD: ( True or not not False ) is\nE: ( True or not not False ) is\nD: ( True or not not False ) is\nE: ( True or not not False )"
+  },
+  {
+    "input": "False and ( False or not False ) is",
+    "target": "False",
+    "predicted": "A: False and ( False or notFalse ) is False and ( False or notFalse ) is",
+    "correct": true,
+    "gen_text": " False and ( False or not False ) is False and ( False or not False ) is False.\nA: False and ( False or not False ) is False and ( False or not False ) is False.\nA: False and ( False or not False ) is False and ( False or not False ) is False.\nA: False and ( False or notFalse ) is False and ( False or notFalse ) is False.\nA: False and ( False or notFalse ) is False and ( False or notFalse ) is False.\nA: False and ( False or notFalse ) is False and ( False or notFalse ) is"
+  },
+  {
+    "input": "False or not True or True and False is",
+    "target": "False",
+    "predicted": "E: False or not True and False is is not a valid statement because it is not a true or a false statement. It is a false statement",
+    "correct": true,
+    "gen_text": " True or False\nB: False or not True\nC: True or False\nD: False or not True\nE: False or not True and False is\n\nD: False or not True and False is is not a valid statement.\n\nE: False or not True and False is is not a valid statement because it is not a true or a false statement. It is a false statement."
+  },
+  {
+    "input": "True and not True or True and True is",
+    "target": "True",
+    "predicted": "This step is incorrect because True and not True or True and True is not True",
+    "correct": true,
+    "gen_text": " True and not True or True and True is\nB: True and not True or True and True is\nC: True and not True or True and True is\nD: True and not True or True and True is\nE: True and not True or True and True is\n\nNow, let's check the truth of each step:\n\nA: True and not True or True and True is\nThis step is correct., because True and not True or True and True is True.\n\nB: True and not True or True and True is\nThis step is incorrect because True and not True or True and True is not True"
+  },
+  {
+    "input": "( not False or ( True ) ) is",
+    "target": "True",
+    "predicted": "A: ( not",
+    "correct": false,
+    "gen_text": " ( not False or ( True ) ) is a statement that can be either true or false.\nA: ( not False or ( True ) ) is a statement that can be either true or false.\nA: ( not False or ( True ) ) is a statement that can be either true or false.\nA: ( not False or ( True ) ) is a statement that can be either true or false.\nA: ( not False or ( True ) ) is a statement that can be either true or false.\nA: ( not False or ( True ) ) is a statement that can be either true or false.\nA: ( not"
+  },
+  {
+    "input": "( ( not ( True ) ) ) is",
+    "target": "False",
+    "predicted": "A: ( ( not ( True ) ) ) is",
+    "correct": false,
+    "gen_text": " ( ( not ( True ) ) ) is\nLet's think step by step.\n\n1. A: ( ( not ( True ) ) ) is\nA: ( ( not ( True ) ) ) is\nA: ( ( not ( True ) ) ) is\nA: ( ( not ( True ) ) ) is\nA: ( ( not ( True ) ) ) is\nA: ( ( not ( True ) ) ) is\nA: ( ( not ( True ) ) ) is\nA: ( ( not ( True ) ) ) is\nA: ( ( not ( True ) ) ) is\n"
+  },
+  {
+    "input": "False and False and not ( False ) is",
+    "target": "False",
+    "predicted": "False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and",
+    "correct": true,
+    "gen_text": " False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False and not ( False ) is False and False an"
+  },
+  {
+    "input": "not True and not True and not True is",
+    "target": "False",
+    "predicted": "not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True",
+    "correct": false,
+    "gen_text": " not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not True and not True and not True is not T"
+  },
+  {
+    "input": "not ( True or False ) or True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False or ( True ) or not True is",
+    "target": "True",
+    "predicted": "A: False or (",
+    "correct": false,
+    "gen_text": " False or ( True ) or not True is\nFalse: True or ( False ) is not a valid option.\nA: False or ( True ) or not True is\nFalse: True or ( False ) is not a valid option.\nA: False or ( True ) or not True is\nFalse: True or ( False ) is not a valid option.\nA: False or ( True ) or not True is\nFalse: True or ( False ) is not a valid option.\nA: False or ( True ) or not True is\nFalse: True or ( False ) is not a valid option.\nA: False or ("
+  },
+  {
+    "input": "False or False and False or not True is",
+    "target": "False",
+    "predicted": "False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False andFalse or not True is False or False andFalse or not True isFalse orFalse andFalse or not True isFalse orFalse andFalse or not True isFalse orFalse andFalse or not True isFalse orFalse andFalse or not True isFalse orFalse andFalse or not True isFalse or",
+    "correct": true,
+    "gen_text": " False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False and False or not True is False or False andFalse or not True is False or False andFalse or not True isFalse orFalse andFalse or not True isFalse orFalse andFalse or not True isFalse orFalse andFalse or not True isFalse orFalse andFalse or not T"
+  },
+  {
+    "input": "True or False or not True or False is",
+    "target": "True",
+    "predicted": "A: True or False or not True or False",
+    "correct": true,
+    "gen_text": " True or False or not True or False is\nB: True or False or not True or False is\nA: True or False or not True or False is\nB: True or False or not True or False is\nA: True or False or not True or False is\nB: True or False or not True or False is\nA: True or False or not True or False is\nB: True or False or not True or False is\nA: True or False or not True or False is\nB: True or False or not True or False is\nA: True or False or not True or False"
+  },
+  {
+    "input": "not True and ( True and True ) is",
+    "target": "False",
+    "predicted": "A: True and True are not True and ( True and True ) is not True and ( True and True",
+    "correct": false,
+    "gen_text": " True and True are not True and ( True and True ) is not True and ( True and True ) is not True.\nA: True and True are not True and ( True and True ) is not True and ( True and True ) is not True.\nA: True and True are not True and ( True and True ) is not True and ( True and True ) is not True.\n\nA: True and True are not True and ( True and True ) is not True and ( True and True ) is not True.\n\nA: True and True are not True and ( True and True ) is not True and ( True and True"
+  },
+  {
+    "input": "not True and True or True and False is",
+    "target": "False",
+    "predicted": "B: True",
+    "correct": false,
+    "gen_text": " True and False are not the same thing.\nB: True and False are not the same thing.\n\nSo, let's think again.\nA: True and False are not the same thing.\n\nB: True and False are not the same thing.\n\nSo, let's think again.\nA: True and False are not the same thing.\n\nB: True and False are not the same thing.\n\nSo, let's think again.\nA: True and False are not the same thing.\n\nB: True and False are not the same thing.\n\nSo, let's think again.\nA: True and False are not the same thing.\n\nB: True"
+  },
+  {
+    "input": "not False or ( True or True ) is",
+    "target": "True",
+    "predicted": "This is a step by step process. C. The first step is to consider the truth of the statement. If the statement is true, then it is not false. If the statement is false, then it is false. If the statement is not true, then it is not false. If the statement is not true, then it is not false. If the statement is not not true, then it",
+    "correct": true,
+    "gen_text": " True or True is not False\nB: True or True is not False\nC: True or True is not False\nD: True or True is not False\n\nStep  C: True or True is not False\n\nThis is a step by step process. C. The first step is to consider the truth of the statement. If the statement is true, then it is not false. If the statement is false, then it is false. If the statement is not true, then it is not false. If the statement is not true, then it is not false. If the statement is not not true, then it"
+  },
+  {
+    "input": "not ( False or ( False ) ) is",
+    "target": "True",
+    "predicted": "not ( False or ( False ) ) is not ( True or ( True ) ) because not is not ( True or ( True ) ) and not is ( False or ( False ) ) is not ( False or ( False ) ) and not is ( True or ( True ) ) is not ( False or ( False ) ) and not is ( True or ( True ) ) is not ( False or ( False ) ) and not is ( True or ( True ) ) is not ( False or ( False ) ) and not is ( True or ( True ) ) is not ( False or ( False ) ) and not is ( True",
+    "correct": true,
+    "gen_text": " not ( False or ( False ) ) is not ( True or ( True ) ) because not is not ( True or ( True ) ) and not is ( False or ( False ) ) is not ( False or ( False ) ) and not is ( True or ( True ) ) is not ( False or ( False ) ) and not is ( True or ( True ) ) is not ( False or ( False ) ) and not is ( True or ( True ) ) is not ( False or ( False ) ) and not is ( True or ( True ) ) is not ( False or ( False ) ) and not is ( True"
+  },
+  {
+    "input": "not ( True or True ) and True is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False or not False or True or True is",
+    "target": "True",
+    "predicted": "A: False or not False or True or True is a",
+    "correct": true,
+    "gen_text": " False or not False or True or True is\nB: False or not False or True or True is not a valid statement.\nA: False or not False or True or True is a valid statement.\nA: False or not False or True or True is a valid statement.\nA: False or not False or True or True is a valid statement.\nA: False or not False or True or True is a valid statement.\nA: False or not False or True or True is a valid statement.\nA: False or not False or True or True is a valid statement.\nA: False or not False or True or True"
+  },
+  {
+    "input": "False or False and not not not False is",
+    "target": "False",
+    "predicted": "False or False and not not not False is False or False and not not not False is False or False and not not not False is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or",
+    "correct": true,
+    "gen_text": " False or False and not not not False is False or False and not not not False is False or False and not not not False is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not notFalse is False or False and not not n"
+  },
+  {
+    "input": "not ( True or False or True ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( False ) or not True and False is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( False ) or not True and False is\nLet's think step by step.\n\nA: ( False ) or not True and False is\nLet's think step by step.\n\nA: ( False ) or not True and False is\nLet's think step by step.\n\nA: ( False ) or not True and False is\nLet's think step by step.\n\nA: ( False ) or not True and False is\nLet's think step by step.\n\nA: ( False ) or not True and False is\nLet's think step by step.\n\nA: ( False ) or not True and False is\nLet's think step"
+  },
+  {
+    "input": "True and True and not not not False is",
+    "target": "True",
+    "predicted": "E: True and True and not not not False is True and True",
+    "correct": true,
+    "gen_text": " True and True and not not not False is True and True and not not not False is True and True and not not not False.\nB: True and True and not not not False is True and True and not not not False is True and True and not not not False.\nC: True and True and not not not False is True and True and not not not False is True and True and not not not False.\nD: True and True and not not not False is True and True and not not not False is True and True and not not not False.\nE: True and True and not not n"
+  },
+  {
+    "input": "( True ) or True and not True is",
+    "target": "True",
+    "predicted": "A: ( True ) or ( not",
+    "correct": true,
+    "gen_text": " ( True ) or ( True and not True is\nA: ( True ) or ( not True is\nA: ( True ) or ( not True and not True is\nA: ( True ) or ( not True and not True is\nA: ( True ) or ( not True and not True is\nA: ( True ) or ( not True and not True is\nA: ( True ) or ( not True and not True is\nA: ( True ) or ( not True and not True is\nA: ( True ) or ( not True and not True is\nA: ( True ) or ( not"
+  },
+  {
+    "input": "False and False and not True and False is",
+    "target": "False",
+    "predicted": "False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and",
+    "correct": true,
+    "gen_text": " False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and False is False and False and not True and Fals"
+  },
+  {
+    "input": "( True ) and not True or True is",
+    "target": "True",
+    "predicted": "A: ( True",
+    "correct": true,
+    "gen_text": " ( True ) and not A: ( True ) is\nA: ( False ) and not A: ( False ) is\nA: ( True ) and not A: ( True ) is\nA: ( False ) and not A: ( True ) is\nA: ( True ) and not A: ( True ) is\nA: ( False ) and not A: ( True ) is\nA: ( True ) and not A: ( False ) is\nA: ( True ) and not A: ( True ) is\nA: ( False ) and not A: ( True ) is\nA: ( True"
+  },
+  {
+    "input": "not not not True and False and False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and False and not not not True is",
+    "target": "False",
+    "predicted": "A: True and False and not not not True is True and False and not not not True",
+    "correct": true,
+    "gen_text": " True and False and not not not True is False and False and not not not True is not True.\nA: True and False and not not not True is True and False and not not not True is False.\nA: True and False and not not not True is True and False and not not not True is True.\nA: True and False and not not not True is True and False and not not not True is True.\nA: True and False and not not not True is True and False and not not not True is True.\nA: True and False and not not not True is True and False and "
+  },
+  {
+    "input": "False and False or False or not True is",
+    "target": "False",
+    "predicted": "False and False or False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is",
+    "correct": true,
+    "gen_text": " False and False or False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not True is False and False or not Tr"
+  },
+  {
+    "input": "False or ( not ( False ) ) is",
+    "target": "True",
+    "predicted": "False: False or ( not ( False ) ) is a statement",
+    "correct": false,
+    "gen_text": " False or ( not ( False ) ) is\nFalse: False or ( not ( False ) ) is a statement that is not true or is false.\nA: False or ( not ( False ) ) is a statement that is not true or is false.\nFalse: False or ( not ( False ) ) is a statement that is not true or is false.\nFalse: False or ( not ( False ) ) is a statement that is not true or is false.\nFalse: False or ( not ( False ) ) is a statement that is not true or is false.\nFalse: False or ( not ( False ) ) is a statement"
+  },
+  {
+    "input": "not True and True and not not False is",
+    "target": "False",
+    "predicted": "True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and",
+    "correct": true,
+    "gen_text": " True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is True and True and not False is Tru"
+  },
+  {
+    "input": "( False ) and ( not False ) is",
+    "target": "False",
+    "predicted": "( False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal",
+    "correct": true,
+    "gen_text": " ( False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal to ( not False ) and ( not False ) is not equal"
+  },
+  {
+    "input": "( not True ) and True or True is",
+    "target": "True",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( not True ) and True or True is\nLet's think step by step.\n\nA: ( not True ) and True or True is\nLet's think step by step.\n\nA: ( not True ) and True or True is\nLet's think step by step.\n\nA: ( not True ) and True or True is\nLet's think step by step.\n\nA: ( not True ) and True or True is\nLet's think step by step.\n\nA: ( not True ) and True or True is\nLet's think step by step.\n\nA: ( not True ) and True or True is\nLet's think step"
+  },
+  {
+    "input": "False and True and ( not False ) is",
+    "target": "False",
+    "predicted": "True and ( not False ) is False and True and ( not False ) is True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not",
+    "correct": true,
+    "gen_text": " True and ( not False ) is False and True and ( not False ) is True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True and ( not False ) is False and True "
+  },
+  {
+    "input": "( ( True ) ) or not False is",
+    "target": "True",
+    "predicted": "A: ( ( True ) ) or not False",
+    "correct": true,
+    "gen_text": " ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False is\nA: ( ( True ) ) or not False"
+  },
+  {
+    "input": "not True and False or False or True is",
+    "target": "True",
+    "predicted": "True and False or False and True or False or True and False or True and False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and",
+    "correct": true,
+    "gen_text": " True and False or False and True or False or True and False or True and False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or True and True or False or Tr"
+  },
+  {
+    "input": "True and not True and True and True is",
+    "target": "False",
+    "predicted": "E: True",
+    "correct": false,
+    "gen_text": " True and not True and True and True is\nB: True and not True and True and True is\nC: True and not True and True and True is\nD: True and not True and True and True is\nE: True and not True and True and True is\n\nNow, let's check the truth of each step:\n\nA: True and not True and True is\nA: True and not True and True is\nB: True and not True and True and True is\nC: True and not True and True and True is\nD: True and not True and True and True is\nE: True"
+  },
+  {
+    "input": "( True or True or not False ) is",
+    "target": "True",
+    "predicted": "B: ( True or True or notFalse ) is a",
+    "correct": true,
+    "gen_text": " ( True or True or notFalse ) is a\nB: ( True or True or notFalse ) is a\nA: ( True or True or notFalse ) is a\nB: ( True or True or notFalse ) is a\nA: ( True or True or notFalse ) is a\nB: ( True or True or notFalse ) is a\nA: ( True or True or notFalse ) is a\nB: ( True or True or notFalse ) is a\nA: ( True or True or notFalse ) is a\nB: ( True or True or notFalse ) is a\n"
+  },
+  {
+    "input": "True or not False and True or True is",
+    "target": "True",
+    "predicted": "K: True or not False and True or True",
+    "correct": true,
+    "gen_text": " True or not False and True or True is\nB: True or not False and True or True is\nC: True or not False and True or True is\nD: True or not False and True or True is\nE: True or not False and True or True is\nF: True or not False and True or True is\nG: True or not False and True or True is\nH: True or not False and True or True is\nI: True or not False and True or True is\nJ: True or not False and True or True is\nK: True or not False and True or True"
+  },
+  {
+    "input": "( not ( False ) or False ) is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " ( not ( False ) or False ) is not a valid statement.\nA: ( not ( False ) or False ) is not a valid statement.\nA: ( not ( False ) or False ) is not a valid statement.\nA: ( not ( False ) or False ) is not a valid statement.\nA: ( not ( False ) or False ) is not a valid statement.\nA: ( not ( False ) or False ) is not a valid statement.\nA: ( not ( False ) or False ) is not a valid statement.\nA: ( not ( False ) or False ) is not a valid statement.\nA:"
+  },
+  {
+    "input": "True and not ( True or False ) is",
+    "target": "False",
+    "predicted": "A: True and not ( True or False ) is True and not ( True or False ) is",
+    "correct": true,
+    "gen_text": " True and not ( True or False ) is True and not ( True or False ) is False.\nA: True and not ( True or False ) is True and not ( True or False ) is False.\nA: True and not ( True or False ) is True and not ( True or False ) is False.\nA: True and not ( True or False ) is True and not ( True or False ) is False.\nA: True and not ( True or False ) is True and not ( True or False ) is False.\nA: True and not ( True or False ) is True and not ( True or False ) is"
+  },
+  {
+    "input": "not ( False and True ) and True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not ( True and True ) or False is",
+    "target": "False",
+    "predicted": "B: False",
+    "correct": true,
+    "gen_text": " True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\nA: True and True\nB: False\n"
+  },
+  {
+    "input": "False or not True and not not False is",
+    "target": "False",
+    "predicted": "True or not True and not not False is False or not True and not not False is False or not False and not False is False or not False and not False is False or not False and not False is False or not False and not False is False or not False and not False is False or not False and not False is False or notFalse and not False is False or notFalse and not False is False or notFalse and notFalse is False or notFalse and notFalse is False or notFalse and notFalse is False or notFalse and notFalse is False or notFalse and notFalse is False or notFalse and not",
+    "correct": true,
+    "gen_text": " True or not True and not not False is False or not True and not not False is False or not False and not False is False or not False and not False is False or not False and not False is False or not False and not False is False or not False and not False is False or not False and not False is False or notFalse and not False is False or notFalse and not False is False or notFalse and notFalse is False or notFalse and notFalse is False or notFalse and notFalse is False or notFalse and notFalse is "
+  },
+  {
+    "input": "not True and False or False and False is",
+    "target": "False",
+    "predicted": "C: True and",
+    "correct": false,
+    "gen_text": " True and False\nB: True and False\nC: True and False\nD: False and False\nE: False and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and"
+  },
+  {
+    "input": "not True or True and False or False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( not ( False ) and False ) is",
+    "target": "False",
+    "predicted": "So, the statement is not a valid statement. ( False and False ) is not a valid statement",
+    "correct": true,
+    "gen_text": " ( not ( False ) and False ) is not a valid statement.\nLet's break down the statement:\nA: ( not ( False ) and False ) is not a valid statement.\n\nThis statement is not a valid statement because it contains a non-essential clause (not ( False ) and False ) which is not necessary to make the statement true. ( False ) and False ( False ).\n\nSo, the statement is not a valid statement. ( False and False ) is not a valid statement."
+  },
+  {
+    "input": "False or ( True and not True ) is",
+    "target": "False",
+    "predicted": "A: True and not True is ( False and not False",
+    "correct": true,
+    "gen_text": " False or ( True and not True ) is False.\nA: True and not True is ( True and not True ) is ( False and not True ).\nA: True and not True is ( False and not True ) is ( True and not False ).\nA: True and not True is ( False and not True ) is ( True and not False ).\nA: True and not True is ( False and not True ) is ( True and not False ).\nA: True and not True is ( False and not True ) is ( False and not False ).\nA: True and not True is ( False and not False"
+  },
+  {
+    "input": "not False and not True or not True is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( False or not not not False ) is",
+    "target": "True",
+    "predicted": "A: ( False or not not False ) is",
+    "correct": false,
+    "gen_text": " ( False or not not False ) is not a valid question.\nB: ( False or not not False ) is not a valid question.\nA: ( False or not not False ) is not a valid question.\nB: ( False or not not False ) is not a valid question.\nA: ( False or not not False ) is not a valid question.\nB: ( False or not not False ) is not a valid question.\nA: ( False or not not False ) is not a valid question.\nB: ( False or not not False ) is not a valid question.\nA: ( False or not not False ) is"
+  },
+  {
+    "input": "( not False ) or True and False is",
+    "target": "True",
+    "predicted": "( not False ) or True and False and the answer",
+    "correct": true,
+    "gen_text": " ( not False ) or True and False is ( not False ) or True and False and the answer is ( not False ) or True and False and the answer is ( not False ) or True and False and the answer is ( not False ) or True and False and the answer is ( not False ) or True and False and the answer is ( not False ) or True and False and the answer is ( not False ) or True and False and the answer is ( not False ) or True and False and the answer is ( not False ) or True and False and the answer is ( not False ) "
+  },
+  {
+    "input": "( not not True ) or not False is",
+    "target": "True",
+    "predicted": "A: ( not not True ) or not False is False",
+    "correct": true,
+    "gen_text": " ( not not True ) or not False is True.\nA: ( not not True ) or not False is False.\nA: ( not not True ) or not False is True.\nA: ( not not True ) or not False is False.\nA: ( not not True ) or not False is True.\nA: ( not not True ) or not False is False.\nA: ( not not True ) or not False is True.\nA: ( not not True ) or not False is False.\nA: ( not not True ) or not False is True.\nA: ( not not True ) or not False is False.\n"
+  },
+  {
+    "input": "True or not ( ( True ) ) is",
+    "target": "True",
+    "predicted": "A: True or not ( ( True ) )",
+    "correct": true,
+    "gen_text": " True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) ) is\nA: True or not ( ( True ) )"
+  },
+  {
+    "input": "( False ) and False or not False is",
+    "target": "True",
+    "predicted": "( False ) and False or not False is ( False ) and False or not False is ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False",
+    "correct": false,
+    "gen_text": " ( False ) and False or not False is ( False ) and False or not False is ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False ) and ( False"
+  },
+  {
+    "input": "not False and True or ( True ) is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True or not not ( not False ) is",
+    "target": "True",
+    "predicted": "L: True or not (not True )",
+    "correct": true,
+    "gen_text": " True or not (not False ) is\nB: True or not (not True ) is\nC: True or not (not True ) is\nD: True or not (not True ) is\nE: True or not (not False ) is\nF: True or not (not False ) is\nG: True or not (not True ) is\nH: True or not (not True ) is\nI: True or not (not True ) is\nJ: True or not (not False ) is\nK: True or not (not True ) is\nL: True or not (not True )"
+  },
+  {
+    "input": "False and not True and False and True is",
+    "target": "False",
+    "predicted": "False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and",
+    "correct": true,
+    "gen_text": " False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False and not True and False and True is False a"
+  },
+  {
+    "input": "not not True and True and not True is",
+    "target": "False",
+    "predicted": "B: not not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not",
+    "correct": false,
+    "gen_text": " not not True\nB: not not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True and not True an"
+  },
+  {
+    "input": "not False or not ( not False ) is",
+    "target": "True",
+    "predicted": "A: not ( not False ) is",
+    "correct": false,
+    "gen_text": " not False\nB: not ( not False ) is\nA: not ( not False ) is\nB: not ( not False ) is\nA: not ( not False ) is\nB: not ( not False ) is\nA: not ( not False ) is\nB: not ( not False ) is\nA: not ( not False ) is\nB: not ( not False ) is\nA: not ( not False ) is\nB: not ( not False ) is\nA: not ( not False ) is\nB: not ( not False ) is\nA: not ( not False ) is"
+  },
+  {
+    "input": "not not ( True ) or not True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " not not ( True ) or not True is\nB: not not ( True ) or not True is\nA: not ( True ) or not ( True ) is\nB: not ( True ) or not ( True ) is\nA: not ( True ) or not ( True ) is\nB: not ( True ) or not ( True ) is\nA: not ( True ) or not ( True ) is\nB: not ( True ) or not ( True ) is\nA: not ( True ) or not ( True ) is\nB: not ( True ) or not ( True ) is\nA:"
+  },
+  {
+    "input": "( True and not True and True ) is",
+    "target": "False",
+    "predicted": "C: ( True and not True and True ) is True",
+    "correct": false,
+    "gen_text": " ( True and not True and True ) is True.\nB: ( True and not True and True ) is False.\nC: ( True and not True and True ) is True.\nD: ( True and not True and True ) is True.\n\nThe answer is C: ( True and not True and True ) is True. C is the correct answer."
+  },
+  {
+    "input": "True or False or not True or True is",
+    "target": "True",
+    "predicted": "K: True or False or not True or True",
+    "correct": true,
+    "gen_text": " True or False or not True or True is\nB: True or False or not True or True is\nC: True or False or not True or True is\nD: True or False or not True or True is\nE: True or False or not True or True is\nF: True or False or not True or True is\nG: True or False or not True or True is\nH: True or False or not True or True is\nI: True or False or not True or True is\nJ: True or False or not True or True is\nK: True or False or not True or True"
+  },
+  {
+    "input": "not True or True and False and False is",
+    "target": "False",
+    "predicted": "True and False and False and False is not True and True and False and False is not True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and",
+    "correct": true,
+    "gen_text": " True and False and False and False is not True and True and False and False is not True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and False and False and False is not True and True and"
+  },
+  {
+    "input": "True and not not not not not True is",
+    "target": "False",
+    "predicted": "H: False and not",
+    "correct": true,
+    "gen_text": " True and not not not not not not not not not not not not not not not not not not not not\nB: False and not not not not not not not not not not not not not not\nC: False and not not not not not not not not not not not not\nD: False and not not not not not not not not not not not not not\nE: False and not not not not not not not not not not not\nF: False and not not not not not not not not not not\nG: False and not not not not not not not not not not\nH: False and not"
+  },
+  {
+    "input": "not True and ( False ) and False is",
+    "target": "False",
+    "predicted": "E: True and ( False ) and ( False ) and False is not a",
+    "correct": true,
+    "gen_text": " True and ( False ) and ( False ) and False is not a valid combination.\nB: True and ( False ) and ( False ) and False is not a valid combination.\nC: True and ( False ) and ( False ) and False is not a valid combination.\nD: True and ( False ) and ( False ) and False is not a valid combination.\nE: True and ( False ) and ( False ) and False is not a valid combination.\nD: True and ( False ) and ( False ) and False is not a valid combination.\nE: True and ( False ) and ( False ) and False is not a"
+  },
+  {
+    "input": "False and False or not True and False is",
+    "target": "False",
+    "predicted": "False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and",
+    "correct": true,
+    "gen_text": " False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False and False or not True and False is False a"
+  },
+  {
+    "input": "True or False and not True and False is",
+    "target": "True",
+    "predicted": "A: True and not",
+    "correct": true,
+    "gen_text": " True and not True and not True and False is\nA: True and not True and False is a subset of True and False.\nA: True and not True and False is a subset of True and False.\nA: True and not True and False is a subset of True and False.\nA: True and not True and False is a subset of True and False.\nA: True and not True and False is a subset of True and False.\nA: True and not True and False is a subset of True and False.\nA: True and not True and False is a subset of True and False.\nA: True and not"
+  },
+  {
+    "input": "not ( False or False or True ) is",
+    "target": "False",
+    "predicted": "not ( False or False or True ) is not ( True or False",
+    "correct": true,
+    "gen_text": " not ( False or False or True ) is not ( True or False or True ) because\nnot ( False or False or True ) is not ( True or False or True ) because\nnot ( False or False or True ) is not ( True or False or True ) because\nnot ( False or False or True ) is not ( True or False or True ) because\nnot ( False or False or True ) is not ( True or False or True ) because\nnot ( False or False or True ) is not ( True or False or True ) because\nnot ( False or False or True ) is not ( True or False"
+  },
+  {
+    "input": "not False or True or True and False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not False and False or False or False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( not True ) and ( False ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " ( not True ) and ( False ) is not a valid combination.\nA: ( not True ) and ( False ) is not a valid combination.\nA: ( not True ) and ( False ) is not a valid combination.\nA: ( not True ) and ( False ) is not a valid combination.\nA: ( not True ) and ( False ) is not a valid combination.\nA: ( not True ) and ( False ) is not a valid combination.\nA: ( not True ) and ( False ) is not a valid combination.\nA: ( not True ) and ( False ) is not a valid combination.\nA:"
+  },
+  {
+    "input": "True and not not False and not False is",
+    "target": "False",
+    "predicted": "A: True and not not False and not False is True and not not False",
+    "correct": true,
+    "gen_text": " True and not not False and not False is True and not not False is True.\nA: True and not not False and not False is True and not not False is True.\nA: True and not not False and not False is True and not not False is True.\nA: True and not not False and not False is True and not not False is True.\nA: True and not not False and not False is True and not not False is True.\nA: True and not not False and not False is True and not not False is True.\nA: True and not not False and not False is True and "
+  },
+  {
+    "input": "not ( not not False ) and True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not ( not False ) and not False is",
+    "target": "False",
+    "predicted": "not ( not False ) and not (",
+    "correct": true,
+    "gen_text": " not ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ( False ) is\nnot ( not False ) and not ("
+  },
+  {
+    "input": "False or True and not False or True is",
+    "target": "True",
+    "predicted": "False: False or True and not",
+    "correct": true,
+    "gen_text": " True and not False or True and not False or True is\nFalse: False or True and not False or True is\nA: True and not False or True and not False or True is\nFalse: False or True and not False or True is\nA: True and not False or True and not False or True is\nFalse: False or True and not False or True is\nA: True and not False or True and not False or True is\nFalse: False or True and not False or True is\nA: True and not False or True and not False or True is\nFalse: False or True and not"
+  },
+  {
+    "input": "( not not not True and True ) is",
+    "target": "False",
+    "predicted": "Let's think step",
+    "correct": false,
+    "gen_text": " ( not not not True and False ) is\nLet's think step by step.\nA: ( not not not True and True ) is\nLet's think step by step.\nA: ( not not not True and False ) is\nLet's think step by step.\nA: ( not not not True and True ) is\nLet's think step by step.\nA: ( not not not True and False ) is\nLet's think step by step.\nA: ( not not not True and True ) is\nLet's think step by step.\nA: ( not not not True and False ) is\nLet's think step"
+  },
+  {
+    "input": "False and not ( True ) or True is",
+    "target": "True",
+    "predicted": "False: False and not ( True ) or True is not ( True ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not (",
+    "correct": true,
+    "gen_text": " False and not ( True ) or True is\nFalse: False and not ( True ) or True is not ( True ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ( False ) or True is not ("
+  },
+  {
+    "input": "( not True and False or True ) is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " ( not True and False or True ) is not a valid statement.\nA: ( not True and False or True ) is not a valid statement.\nA: ( not True and False or True ) is not a valid statement.\nA: ( not True and False or True ) is not a valid statement.\nA: ( not True and False or True ) is not a valid statement.\nA: ( not True and False or True ) is not a valid statement.\nA: ( not True and False or True ) is not a valid statement.\nA: ( not True and False or True ) is not a valid statement.\nA:"
+  },
+  {
+    "input": "not ( not not True ) or False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "( not False ) or ( False ) is",
+    "target": "True",
+    "predicted": "A: ( True )",
+    "correct": true,
+    "gen_text": " ( not False ) or ( False ) is\nA: ( not False ) is a statement that can be either true or false.\nA: ( False ) is a statement that can be either true or false.\nA: ( False ) is a statement that can be either true or false.\nA: ( True ) is a statement that can be either true or false.\nA: ( True ) is a statement that can be either true or false.\nA: ( False ) is a statement that can be either true or false.\nA: ( False ) is a statement that can be either true or false.\nA: ( True )"
+  },
+  {
+    "input": "not not not False and True and False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True or not True or not not True is",
+    "target": "True",
+    "predicted": "I: True or not True or not True or",
+    "correct": true,
+    "gen_text": " True or not True or not True or not not True is\nB: True or not True or not True or not not True is\nC: True or not True or not True or not not True is\nD: True or not True or not True or not not True is\nE: True or not True or not True or not not True is\nF: True or not True or not True or not not True is\nG: True or not True or not True or not not True is\nH: True or not True or not True or not not True is\nI: True or not True or not True or"
+  },
+  {
+    "input": "not False or not not False and False is",
+    "target": "True",
+    "predicted": "E: not False",
+    "correct": false,
+    "gen_text": " not False\nB: not False\nC: not False\nD: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\nE: not False\n"
+  },
+  {
+    "input": "not False and ( False or False ) is",
+    "target": "False",
+    "predicted": "A: not False and ( False or False ) is True",
+    "correct": true,
+    "gen_text": " not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\nA: not False and ( False or False ) is True.\n"
+  },
+  {
+    "input": "False and True or ( not False ) is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and not False and ( False ) is",
+    "target": "False",
+    "predicted": "False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and",
+    "correct": true,
+    "gen_text": " False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not False and ( False ) is False and not Fals"
+  },
+  {
+    "input": "not ( ( False and True ) ) is",
+    "target": "True",
+    "predicted": "not ( ( False and True ) ) is not ( ( True and False ) ) because not is is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False",
+    "correct": true,
+    "gen_text": " not ( ( False and True ) ) is not ( ( True and False ) ) because not is is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False ) because not is is not ( True and False ) is not ( True and False"
+  },
+  {
+    "input": "False or ( not False ) and False is",
+    "target": "False",
+    "predicted": "A: True or ( not True ) and False",
+    "correct": true,
+    "gen_text": " True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False is\nA: True or ( not True ) and False"
+  },
+  {
+    "input": "False and not False or False and True is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "not False and not not True and True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True and True or False and not True is",
+    "target": "True",
+    "predicted": "A: True and True or False and not True is True and True or False and not True is",
+    "correct": true,
+    "gen_text": " True and True or False and not True is True and True or False and not True is False.\nA: True and True or False and not True is True and True or False and not True is False.\nA: True and True or False and not True is True and True or False and not True is False.\nA: True and True or False and not True is True and True or False and not True is False.\nA: True and True or False and not True is True and True or False and not True is False.\nA: True and True or False and not True is True and True or Fal"
+  },
+  {
+    "input": "not True or False and True or False is",
+    "target": "False",
+    "predicted": "C: True or",
+    "correct": false,
+    "gen_text": " True or False\nB: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or False\nC: True or"
+  },
+  {
+    "input": "True or False or not True and True is",
+    "target": "True",
+    "predicted": "A: True or False or not True and True",
+    "correct": true,
+    "gen_text": " True or False or not True and True is\nB: True or False or not True and True is\nA: True or False or not True and True is\nB: True or False or not True and True is\nA: True or False or not True and True is\nB: True or False or not True and True is\nA: True or False or not True and True is\nB: True or False or not True and True is\nA: True or False or not True and True is\nB: True or False or not True and True is\nA: True or False or not True and True"
+  },
+  {
+    "input": "False or False or not True or False is",
+    "target": "False",
+    "predicted": "False or False or not True or False is False or False or not True or False is False or False or not True or False is False or False or not True or False is False or False or not True or False is False or False or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse or",
+    "correct": true,
+    "gen_text": " False or False or not True or False is False or False or not True or False is False or False or not True or False is False or False or not True or False is False or False or not True or False is False or False or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse orFalse or not True or False isFalse o"
+  },
+  {
+    "input": "False or False or True and not False is",
+    "target": "True",
+    "predicted": "A: True or False or True and not False is a set of rules that are true and not",
+    "correct": true,
+    "gen_text": " True or False or True and not False is a set of rules that are true and not false.\nA: True or False or True and not False is a set of rules that are true and not false.\nA: True or False or True and not False is a set of rules that are true and not false.\nA: True or False or True and not False is a set of rules that are true and not false.\nA: True or False or True and not False is a set of rules that are true and not false.\nA: True or False or True and not False is a set of rules that are true a"
+  },
+  {
+    "input": "( not ( True or False ) ) is",
+    "target": "False",
+    "predicted": "A: (",
+    "correct": false,
+    "gen_text": " ( True ) is a set of all possible sets of sets.\nA: ( False ) is a set of all sets that are not sets.\nA: ( True ) is a set of all sets that are not sets.\nA: ( False ) is a set of all sets that are not sets.\nA: ( True ) is a set of all sets that are not sets.\nA: ( False ) is a set of all sets that are not sets.\nA: ( True ) is a set of all sets that are not sets.\nA: ( False ) is a set of all sets that are not sets.\nA: ("
+  },
+  {
+    "input": "not False and False or True and True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True and False or ( not False ) is",
+    "target": "True",
+    "predicted": "A: True and False or ( not False ) is True and False or ( not False ) is",
+    "correct": true,
+    "gen_text": " True and False or ( not False ) is True and False or ( not False ) is False.\nA: True and False or ( not False ) is True and False or ( not False ) is False.\nA: True and False or ( not False ) is True and False or ( not False ) is False.\nA: True and False or ( not False ) is True and False or ( not False ) is False.\nA: True and False or ( not False ) is True and False or ( not False ) is False.\nA: True and False or ( not False ) is True and False or ( not False ) is"
+  },
+  {
+    "input": "not False or not not not not True is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True and ( not ( True ) ) is",
+    "target": "False",
+    "predicted": "5. True and ( not ( True ) )",
+    "correct": false,
+    "gen_text": " True and ( not ( True ) ) is True and ( not ( True ) ) is False.\nLet's break down the steps:\n\n1. A: True and ( not ( True ) ) is True and ( not ( True ) ) is False.\n2. True and ( not ( True ) ) is True and ( not ( True ) ) is False.\n3. True and ( not ( True ) ) is True and ( not ( True ) ) is False.\n4. True and ( not ( True ) ) is True and ( not ( True ) ) is False.\n5. True and ( not ( True ) )"
+  },
+  {
+    "input": "True and False and not True or False is",
+    "target": "False",
+    "predicted": "A: True and False and not True or",
+    "correct": true,
+    "gen_text": " True and False and not True or False is True and False.\nA: True and False and not True or False is False and not True.\nA: True and False and not True or False is True and False.\nA: True and False and not True or False is True and False.\nA: True and False and not True or False is True and False.\nA: True and False and not True or False is True and False.\nA: True and False and not True or False is True and False.\nA: True and False and not True or False is True and False.\nA: True and False and not "
+  },
+  {
+    "input": "( ( not False ) ) and True is",
+    "target": "True",
+    "predicted": "( ( not False ) ) and True is ( ( not False ) ) and True is ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False )",
+    "correct": true,
+    "gen_text": " ( ( not False ) ) and True is ( ( not False ) ) and True is ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False ) ) and ( ( not False )"
+  },
+  {
+    "input": "not ( True ) and ( False ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True or not False and False and False is",
+    "target": "True",
+    "predicted": "True or not False and False and False is True or not False and False and False is True or not False and False and False is True or not False and False and False is True or not False and False and False is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or",
+    "correct": true,
+    "gen_text": " True or not False and False and False is True or not False and False and False is True or not False and False and False is True or not False and False and False is True or not False and False and False is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse andFalse is True or notFalse andFalse an"
+  },
+  {
+    "input": "True and not ( False or False ) is",
+    "target": "True",
+    "predicted": "A: True and not ( False or False ) is True and not ( False or False",
+    "correct": true,
+    "gen_text": " True and not ( False or False ) is True and not ( False or False ) is False and not ( False or False ) is False and so on.\nLet's see how this works step by step.\nA: True and not ( False or False ) is True and not ( False or False ) is False and not ( False or False ) is False and so on.\nA: True and not ( False or False ) is True and not ( False or False ) is False and not ( False or False ) is False and so on.\nA: True and not ( False or False ) is True and not ( False or False"
+  },
+  {
+    "input": "not True and False or False and True is",
+    "target": "False",
+    "predicted": "C: True and",
+    "correct": false,
+    "gen_text": " True and False\nB: True and True\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and False\nC: True and"
+  },
+  {
+    "input": "not True or not False and not True is",
+    "target": "False",
+    "predicted": "E: True",
+    "correct": false,
+    "gen_text": " True or False\nB: False or not True\nC: True or False\nD: True or False\nE: False or not True\nE: True or False\nE: True or False\nE: False or not True\nE: True or False\nE: True or False\nE: False or not True\nE: True or False\nE: True or False\nE: False or not True\nE: True or False\nE: True or False\nE: False or not True\nE: True or False\nE: True or False\nE: False or not True\nE: True"
+  },
+  {
+    "input": "not True or False or True and True is",
+    "target": "True",
+    "predicted": "A: True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is",
+    "correct": true,
+    "gen_text": " True\nB: False\nA: True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is True, B is False, A is"
+  },
+  {
+    "input": "not True and True and False and True is",
+    "target": "False",
+    "predicted": "True, True, False, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False,",
+    "correct": true,
+    "gen_text": " True, True, False, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False, True, True, False,"
+  },
+  {
+    "input": "False and False or not True and True is",
+    "target": "False",
+    "predicted": "False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and",
+    "correct": true,
+    "gen_text": " False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or not True and True is False and False or "
+  },
+  {
+    "input": "( not False or False and True ) is",
+    "target": "True",
+    "predicted": "A: ( not False and True ) is a statement that is true and has",
+    "correct": true,
+    "gen_text": " ( not False and True ) is a statement that is true and has no errors.\nA: ( not False and True ) is a statement that is true and has no errors.\nA: ( not False and True ) is a statement that is true and has no errors.\nA: ( not False and True ) is a statement that is true and has no errors.\nA: ( not False and True ) is a statement that is true and has no errors.\nA: ( not False and True ) is a statement that is true and has no errors.\nA: ( not False and True ) is a statement that is true and has"
+  },
+  {
+    "input": "( True or False ) or not True is",
+    "target": "True",
+    "predicted": "A: ( True ) or not True is a conditional statement that is used",
+    "correct": true,
+    "gen_text": " ( True ) or not True is\nA: ( True ) or not True is a conditional statement that is used to check if a certain condition is true or not. ( True or False ) or not True is a conditional statement that is used to check if a certain condition is true or not.\nA: ( True ) or not True is a conditional statement that is used to check if a certain condition is true or not.\nA: ( True ) or not True is a conditional statement that is used to check if a certain condition is true or not.\nA: ( True ) or not Tr"
+  },
+  {
+    "input": "not not not ( False ) and False is",
+    "target": "False",
+    "predicted": "not not ( False ) and False is not ( True ) and True is not ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and",
+    "correct": true,
+    "gen_text": " not not ( False ) and False is not ( True ) and True is not ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and False is ( True ) and False is ( False ) and True is ( False ) and"
+  },
+  {
+    "input": "not False and False and False and True is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and not True and True or False is",
+    "target": "False",
+    "predicted": "False and not True and True or False is False and not True and True or False is False and not True and False or True and False is False and not True and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse and",
+    "correct": true,
+    "gen_text": " False and not True and True or False is False and not True and True or False is False and not True and False or True and False is False and not True and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False and False andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFalse andFals"
+  },
+  {
+    "input": "( False or not False and False ) is",
+    "target": "False",
+    "predicted": "A: ( False",
+    "correct": true,
+    "gen_text": " ( False or notFalse and False ) is a set of all sets that are not empty.\nA: ( False or notFalse and False ) is a set of all sets that are not empty.\nA: ( False or notFalse and False ) is a set of all sets that are not empty.\nA: ( False or notFalse and False ) is a set of all sets that are not empty.\nA: ( False or notFalse and False ) is a set of all sets that are not empty.\nA: ( False or notFalse and False ) is a set of all sets that are not empty.\nA: ( False"
+  },
+  {
+    "input": "False or ( False or not False ) is",
+    "target": "True",
+    "predicted": "A: False or ( False or notFalse ) is False",
+    "correct": false,
+    "gen_text": " False or ( False or notFalse ) is True.\nA: False or ( False or notFalse ) is False.\nA: False or ( False or notFalse ) is True.\nA: False or ( False or notFalse ) is False.\nA: False or ( False or notFalse ) is False.\nA: False or ( False or notFalse ) is False.\nA: False or ( False or notFalse ) is False.\nA: False or ( False or notFalse ) is False.\nA: False or ( False or notFalse ) is False.\nA: False or ( False or notFalse ) is False.\n"
+  },
+  {
+    "input": "not False or True or False and False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True or ( not False ) or True is",
+    "target": "True",
+    "predicted": "A: True or ( not False ) or True",
+    "correct": true,
+    "gen_text": " True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True is\nA: True or ( not False ) or True"
+  },
+  {
+    "input": "not False and False or True or False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and not ( not not False ) is",
+    "target": "False",
+    "predicted": "A: False and not ( not not False ) is False",
+    "correct": true,
+    "gen_text": " False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\nA: False and not ( not not False ) is False.\n"
+  },
+  {
+    "input": "not not ( not True ) or False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "False and not True and True and False is",
+    "target": "False",
+    "predicted": "A: False and not True and",
+    "correct": true,
+    "gen_text": " False and not True and False and True and False are not the same thing.\nA: False and not True and True and False are not the same thing.\n\nLet's think a step further.\n\nA: False and not True and True and False are not the same thing.\n\nA: False and not True and False and True and False are not the same thing.\n\nA: False and not True and True and False are not the same thing.\n\nA: False and not True and True and False are not the same thing.\n\nA: False and not True and True and False are not the same "
+  },
+  {
+    "input": "True or False and not ( True ) is",
+    "target": "True",
+    "predicted": "True or False and not ( True ) is not ( False and True ) which is not ( False and False ) which is not ( True and True ) which is not ( True and False ) which is not ( True and False ) which is not ( True and True ) which is not ( True and False ) which is not ( True and False ) which is not ( True and True ) which is not ( True and True ) which is not ( True and False ) which is not ( True and False ) which is not ( True and True ) which is not ( True and True ) which is not ( True and False ) which",
+    "correct": true,
+    "gen_text": " True or False and not ( True ) is not ( False and True ) which is not ( False and False ) which is not ( True and True ) which is not ( True and False ) which is not ( True and False ) which is not ( True and True ) which is not ( True and False ) which is not ( True and False ) which is not ( True and True ) which is not ( True and True ) which is not ( True and False ) which is not ( True and False ) which is not ( True and True ) which is not ( True and True ) which is not ( True and False )"
+  },
+  {
+    "input": "not ( False ) and ( True ) is",
+    "target": "True",
+    "predicted": "not ( False ) and ( True ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True",
+    "correct": true,
+    "gen_text": " not ( False ) and ( True ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True ) is not ( False ) is not ( False ) and ( True"
+  },
+  {
+    "input": "False and not ( ( True ) ) is",
+    "target": "False",
+    "predicted": "False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and",
+    "correct": true,
+    "gen_text": " False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and not ( ( True ) ) is False and"
+  },
+  {
+    "input": "not False or ( not not False ) is",
+    "target": "True",
+    "predicted": "D: not False",
+    "correct": false,
+    "gen_text": " not False\nB: not False\nC: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\nE: not False\nD: not False\n"
+  },
+  {
+    "input": "( ( not False ) and False ) is",
+    "target": "False",
+    "predicted": "A: ( ( not False ) and False ) is False",
+    "correct": true,
+    "gen_text": " ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\nA: ( ( not False ) and False ) is False.\n"
+  },
+  {
+    "input": "True or False and not False and True is",
+    "target": "True",
+    "predicted": "E",
+    "correct": false,
+    "gen_text": " True and not False and True is False and False and True is True.\nB: False and True is False and True is True.\nC: True and not False and True is True.\nD: True and not False and True is False and True is False.\nE: True and not False and True is True.\nC: True and not False and True is True.\nD: True and not False and True is False and True is False.\nE: True and not False and True is True.\nC: True and not False and True is True.\nD: True and not False and True is False and True is False.\nE"
+  },
+  {
+    "input": "( ( not True and True ) ) is",
+    "target": "False",
+    "predicted": "A: ( ( not True and True ) )",
+    "correct": false,
+    "gen_text": " ( ( not True and True ) ) is not a valid query.\nLet's think a step by step.\n\nA: ( ( not True and True ) ) is not a valid query.\nLet's think a step by step.\n\nA: ( ( not True and True ) ) is not a valid query.\nLet's think a step by step.\n\nA: ( ( not True and True ) ) is not a valid query.\nLet's think a step by step.\n\nA: ( ( not True and True ) ) is not a valid query.\nLet's think a step by step.\n\nA: ( ( not True and True ) )"
+  },
+  {
+    "input": "not ( False ) or not not False is",
+    "target": "True",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " not ( False ) or not not False is\nB: not ( False ) or not not False is\nA: not ( False ) or not ( False ) is\nB: not ( False ) or not ( False ) is\nA: not ( False ) or not ( False ) is\nB: not ( False ) or not ( False ) is\nA: not ( False ) or not ( False ) is\nB: not ( False ) or not ( False ) is\nA: not ( False ) or not ( False ) is\nB: not ( False ) or not ( False ) is\nA:"
+  },
+  {
+    "input": "not ( False or False and False ) is",
+    "target": "True",
+    "predicted": "not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not (",
+    "correct": false,
+    "gen_text": " not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and False and False ) is not ( False and Fa"
+  },
+  {
+    "input": "False and not ( not not True ) is",
+    "target": "False",
+    "predicted": "K: True and not ( not not True )",
+    "correct": false,
+    "gen_text": " True and not ( not not True ) is\nB: False and not ( not not True ) is\nC: True and not ( not not True ) is\nD: False and not ( not not True ) is\nE: True and not ( not not True ) is\nF: False and not ( not not True ) is\nG: True and not ( not not True ) is\nH: False and not ( not not True ) is\nI: True and not ( not not True ) is\nJ: False and not ( not not True ) is\nK: True and not ( not not True )"
+  },
+  {
+    "input": "False and False and not ( True ) is",
+    "target": "False",
+    "predicted": "False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and",
+    "correct": true,
+    "gen_text": " False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True ) is False and False and not ( True "
+  },
+  {
+    "input": "False or ( not False and False ) is",
+    "target": "False",
+    "predicted": "False or ( not False",
+    "correct": true,
+    "gen_text": " False or ( not False and False ) is False.\nA: False or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( not False and False ) is False.\n\nFalse or ( no"
+  },
+  {
+    "input": "False or ( not not not True ) is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " False or ( not not not True ) is not a valid statement.\nA: False or ( not not not True ) is not a valid statement.\nA: False or ( not not not True ) is not a valid statement.\nA: False or ( not not not True ) is not a valid statement.\nA: False or ( not not not True ) is not a valid statement.\nA: False or ( not not not True ) is not a valid statement.\nA: False or ( not not not True ) is not a valid statement.\nA: False or ( not not not True ) is not a valid statement.\nA:"
+  },
+  {
+    "input": "( not False ) or not not False is",
+    "target": "True",
+    "predicted": "K: ( not False ) or not not False",
+    "correct": false,
+    "gen_text": " ( not False ) or not not False is\nB: ( not False ) or not not False is\nC: ( not False ) or not not False is\nD: ( not False ) or not not False is\nE: ( not False ) or not not False is\nF: ( not False ) or not not False is\nG: ( not False ) or not not False is\nH: ( not False ) or not not False is\nI: ( not False ) or not not False is\nJ: ( not False ) or not not False is\nK: ( not False ) or not not False"
+  },
+  {
+    "input": "not False and False and True or False is",
+    "target": "False",
+    "predicted": "A:",
+    "correct": false,
+    "gen_text": " True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA: True\nB: False\nA:"
+  },
+  {
+    "input": "True or not False and ( False ) is",
+    "target": "True",
+    "predicted": "True or not False and ( False ) is True or not False and ( False ) is False and ( False ) is True or not False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True )",
+    "correct": true,
+    "gen_text": " True or not False and ( False ) is True or not False and ( False ) is False and ( False ) is True or not False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True ) is False and ( True )"
+  },
+  {
+    "input": "( not ( False ) ) or False is",
+    "target": "True",
+    "predicted": "K: ( not ( False ) ) or False",
+    "correct": false,
+    "gen_text": " ( not ( False ) ) or False is\nB: ( not ( False ) ) or False is\nC: ( not ( False ) ) or False is\nD: ( not ( False ) ) or False is\nE: ( not ( False ) ) or False is\nF: ( not ( False ) ) or False is\nG: ( not ( False ) ) or False is\nH: ( not ( False ) ) or False is\nI: ( not ( False ) ) or False is\nJ: ( not ( False ) ) or False is\nK: ( not ( False ) ) or False"
+  },
+  {
+    "input": "True and not True or False and True is",
+    "target": "False",
+    "predicted": "D: True and not True or False and True is False",
+    "correct": true,
+    "gen_text": " True and not True or False and True is True.\nB: True and not True or False and True is False.\nC: True and not True or False and True is True.\nD: True and not True or False and True is False.\nE: True and not True or False and True is True.\nC: True and not True or False and True is True.\nD: True and not True or False and True is False.\nE: True and not True or False and True is True. C: True and not True or False and True is True.\nD: True and not True or False and True is False"
+  },
+  {
+    "input": "not ( not not not not False ) is",
+    "target": "True",
+    "predicted": "D: not (not not not False)",
+    "correct": false,
+    "gen_text": " not (not not not False) is\nB: not (not not not False) is\nC: not (not not not False) is\nD: not (not not not False) is\nE: not (not not not False) is\nD: not (not not not False) is\nE: not (not not not False) is\nD: not (not not not False) is\nE: not (not not not False) is\nD: not (not not not False) is\nE: not (not not not False) is\nD: not (not not not False)"
+  },
+  {
+    "input": "True and ( not True or False ) is",
+    "target": "False",
+    "predicted": "A: True and ( not True or False ) is True and ( not True or False ) is",
+    "correct": true,
+    "gen_text": " True and ( not True or False ) is True and ( not True or False ) is False.\nA: True and ( not True or False ) is True and ( not True or False ) is False.\nA: True and ( not True or False ) is True and ( not True or False ) is False.\nA: True and ( not True or False ) is True and ( not True or False ) is False.\nA: True and ( not True or False ) is True and ( not True or False ) is False.\nA: True and ( not True or False ) is True and ( not True or False ) is"
+  },
+  {
+    "input": "( not not not False or True ) is",
+    "target": "True",
+    "predicted": "M: ( not not not True ) is",
+    "correct": true,
+    "gen_text": " ( not not not False ) is\nB: ( not not not True ) is\nC: ( not not not False ) is\nD: ( not not not True ) is\nE: ( not not not False ) is\nF: ( not not not True ) is\nG: ( not not not True ) is\nH: ( not not not False ) is\nI: ( not not not False ) is\nJ: ( not not not True ) is\nK: ( not not not True ) is\nL: ( not not not False ) is\nM: ( not not not True ) is\n"
+  }
+]

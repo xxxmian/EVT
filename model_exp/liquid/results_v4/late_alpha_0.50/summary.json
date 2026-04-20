@@ -1,0 +1,27 @@
+{
+  "condition": "late",
+  "alpha": 0.5,
+  "target_layers": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.58,
+      "n_examples": 250,
+      "n_correct": 145
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.5,
+      "n_examples": 250,
+      "n_correct": 125
+    }
+  }
+}

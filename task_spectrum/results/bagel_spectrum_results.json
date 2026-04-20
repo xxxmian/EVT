@@ -1,0 +1,81 @@
+{
+  "model": "BAGEL-7B-MoT",
+  "n_samples": 250,
+  "intervention_layers": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+  ],
+  "alpha": 0.5,
+  "axis_method": "DiffMean Gen path (real COCO images)",
+  "axis_path": "./pilot/begel/bagel_diffmean_gen_real_axis.pt",
+  "tasks": {
+    "navigate": {
+      "spatial_score": 5,
+      "short_name": "navigate",
+      "baseline_accuracy": 0.58,
+      "baseline_n": 250,
+      "early_accuracy": 0.048,
+      "early_n": 250,
+      "delta": -0.5319999999999999
+    },
+    "relative_position": {
+      "spatial_score": 4,
+      "short_name": "relative_pos",
+      "baseline_accuracy": 0.82,
+      "baseline_n": 250,
+      "early_accuracy": 0.264,
+      "early_n": 250,
+      "delta": -0.5559999999999999
+    },
+    "reasoning_about_colored_objects": {
+      "spatial_score": 3,
+      "short_name": "colored_obj",
+      "baseline_accuracy": 0.552,
+      "baseline_n": 250,
+      "early_accuracy": 0.076,
+      "early_n": 250,
+      "delta": -0.47600000000000003
+    },
+    "temporal_simple": {
+      "spatial_score": 2,
+      "short_name": "temporal",
+      "baseline_accuracy": 0.944,
+      "baseline_n": 250,
+      "early_accuracy": 0.02,
+      "early_n": 250,
+      "delta": -0.9239999999999999
+    },
+    "date_understanding": {
+      "spatial_score": 1.5,
+      "short_name": "date",
+      "baseline_accuracy": 0.608,
+      "baseline_n": 250,
+      "early_accuracy": 0.288,
+      "early_n": 250,
+      "delta": -0.32
+    },
+    "causal_judgement": {
+      "spatial_score": 1,
+      "short_name": "causal",
+      "baseline_accuracy": 0.49732620320855614,
+      "baseline_n": 187,
+      "early_accuracy": 0.11764705882352941,
+      "early_n": 187,
+      "delta": -0.3796791443850267
+    },
+    "boolean_expressions": {
+      "spatial_score": 0,
+      "short_name": "boolean",
+      "baseline_accuracy": 0.7,
+      "baseline_n": 250,
+      "early_accuracy": 0.208,
+      "early_n": 250,
+      "delta": -0.492
+    }
+  }
+}

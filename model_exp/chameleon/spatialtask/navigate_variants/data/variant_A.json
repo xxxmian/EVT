@@ -1,0 +1,1005 @@
+{
+  "task": "variant_A",
+  "examples": [
+    {
+      "input": "Move 5 units right. Move 4 units right. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units down. Move 5 units right. Move 4 units left. Move 5 units left. Move 3 units right. Move 1 units right. Move 5 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units left. Move 5 units left. Move 2 units down. Move 5 units up. Move 5 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 5 units up. Move 1 units down. Move 4 units down. Move 5 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units up. Move 4 units right. Move 2 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 3 units right. Move 2 units down. Move 3 units left. Move 6 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 4 units right. Move 3 units down. Move 6 units left. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 3 units left. Move 5 units left. Move 5 units up. Move 2 units up. Move 8 units right. Move 10 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 5 units down. Move 5 units left. Move 2 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units up. Move 1 units right. Move 3 units left. Move 1 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units left. Move 5 units up. Move 5 units up. Move 2 units right. Move 10 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units down. Move 4 units left. Move 5 units down. Move 4 units right. Move 7 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units left. Move 4 units down. Move 3 units down. Move 3 units right. Move 1 units left. Move 7 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units down. Move 4 units left. Move 1 units up. Move 2 units right. Move 2 units left. Move 4 units right. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units right. Move 4 units left. Move 1 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units down. Move 1 units left. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 5 units down. Move 3 units up. Move 2 units down. Move 2 units right. Move 2 units left. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units down. Move 2 units up. Move 1 units right. Move 1 units down. Move 1 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units up. Move 5 units up. Move 4 units left. Move 2 units up. Move 4 units right. Move 11 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 2 units up. Move 1 units right. Move 3 units up. Move 3 units left. Move 5 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 4 units up. Move 2 units up. Move 1 units up. Move 2 units right. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units down. Move 1 units left. Move 1 units up. Move 1 units right. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units up. Move 2 units right. Move 2 units down. Move 1 units up. Move 2 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units left. Move 3 units left. Move 3 units left. Move 4 units left. Move 11 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units down. Move 4 units left. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units down. Move 4 units down. Move 6 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units up. Move 4 units up. Move 1 units right. Move 2 units down. Move 5 units down. Move 1 units left. Move 2 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units down. Move 3 units up. Move 3 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units up. Move 3 units up. Move 5 units up. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units down. Move 2 units up. Move 2 units right. Move 5 units down. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 2 units right. Move 3 units up. Move 5 units right. Move 2 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units left. Move 3 units down. Move 3 units up. Move 1 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units up. Move 5 units right. Move 5 units left. Move 4 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units up. Move 1 units left. Move 1 units left. Move 2 units left. Move 4 units left. Move 5 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units right. Move 2 units left. Move 3 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units down. Move 4 units up. Move 5 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units up. Move 4 units up. Move 3 units right. Move 3 units left. Move 9 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units up. Move 4 units up. Move 2 units up. Move 3 units left. Move 4 units right. Move 1 units left. Move 8 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units down. Move 5 units left. Move 4 units left. Move 4 units right. Move 1 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units right. Move 1 units up. Move 2 units down. Move 1 units up. Move 4 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units left. Move 3 units up. Move 4 units right. Move 5 units down. Move 4 units right. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units down. Move 2 units down. Move 5 units left. Move 1 units up. Move 3 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units up. Move 5 units down. Move 2 units down. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 4 units down. Move 1 units up. Move 3 units down. Move 2 units down. Move 3 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units down. Move 1 units left. Move 1 units right. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 1 units left. Move 2 units down. Move 5 units left. Move 1 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 5 units right. Move 4 units right. Move 4 units right. Move 14 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units left. Move 1 units left. Move 4 units down. Move 4 units up. Move 4 units right. Move 1 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units right. Move 4 units down. Move 5 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units up. Move 2 units down. Move 1 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units left. Move 3 units right. Move 2 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units up. Move 4 units right. Move 4 units left. Move 2 units right. Move 3 units up. Move 2 units left. Move 4 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units up. Move 5 units down. Move 3 units up. Move 2 units up. Move 1 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units left. Move 5 units up. Move 2 units down. Move 5 units right. Move 5 units up. Move 4 units left. Move 8 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units up. Move 1 units down. Move 2 units left. Move 5 units left. Move 4 units right. Move 3 units right. Move 4 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 3 units up. Move 3 units left. Move 2 units left. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units down. Move 2 units left. Move 2 units down. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 1 units down. Move 3 units left. Move 4 units right. Move 4 units right. Move 10 units left. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 2 units left. Move 5 units left. Move 7 units right. Move 3 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 3 units down. Move 1 units up. Move 4 units down. Move 1 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units up. Move 3 units right. Move 3 units up. Move 3 units up. Move 1 units down. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units down. Move 4 units right. Move 5 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units right. Move 3 units right. Move 1 units down. Move 2 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units left. Move 4 units right. Move 1 units left. Move 1 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 2 units up. Move 1 units right. Move 2 units down. Move 3 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units down. Move 2 units up. Move 5 units up. Move 2 units up. Move 1 units left. Move 1 units right. Move 8 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units up. Move 3 units down. Move 2 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 2 units down. Move 5 units down. Move 1 units left. Move 7 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units left. Move 3 units right. Move 5 units up. Move 4 units left. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units left. Move 4 units left. Move 2 units right. Move 3 units up. Move 1 units left. Move 5 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units right. Move 1 units right. Move 3 units down. Move 3 units left. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units right. Move 5 units left. Move 2 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units down. Move 2 units left. Move 5 units up. Move 1 units right. Move 4 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units up. Move 3 units up. Move 2 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units up. Move 4 units left. Move 4 units up. Move 3 units down. Move 5 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 5 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units left. Move 4 units up. Move 3 units up. Move 5 units down. Move 3 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 4 units up. Move 1 units up. Move 5 units down. Move 2 units right. Move 3 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units up. Move 3 units right. Move 2 units left. Move 3 units left. Move 1 units left. Move 2 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 4 units down. Move 5 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units left. Move 1 units right. Move 3 units right. Move 2 units left. Move 1 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units up. Move 4 units up. Move 4 units up. Move 3 units up. Move 5 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units left. Move 2 units left. Move 5 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 4 units left. Move 3 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units down. Move 1 units down. Move 5 units down. Move 2 units right. Move 5 units right. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 4 units right. Move 1 units right. Move 5 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units left. Move 2 units left. Move 3 units down. Move 1 units down. Move 7 units right. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units down. Move 3 units down. Move 1 units right. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 5 units right. Move 5 units left. Move 4 units right. Move 3 units up. Move 1 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units up. Move 4 units up. Move 5 units up. Move 5 units right. Move 5 units left. Move 13 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units down. Move 2 units up. Move 4 units right. Move 4 units left. Move 2 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 3 units up. Move 5 units up. Move 3 units left. Move 5 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units up. Move 4 units down. Move 3 units up. Move 1 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units left. Move 5 units right. Move 3 units left. Move 5 units up. Move 2 units up. Move 2 units right. Move 7 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units up. Move 2 units right. Move 2 units left. Move 5 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units left. Move 2 units left. Move 5 units right. Move 3 units down. Move 3 units right. Move 2 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units down. Move 4 units left. Move 4 units right. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units left. Move 4 units up. Move 3 units right. Move 1 units left. Move 4 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units down. Move 4 units left. Move 4 units right. Move 1 units left. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 1 units right. Move 2 units right. Move 3 units left. Move 3 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 5 units up. Move 2 units down. Move 5 units up. Move 2 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units up. Move 5 units left. Move 5 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units left. Move 1 units right. Move 3 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units right. Move 1 units left. Move 2 units right. Move 3 units up. Move 3 units up. Move 2 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 5 units up. Move 1 units left. Move 5 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units left. Move 1 units right. Move 1 units left. Move 2 units down. Move 3 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units up. Move 4 units left. Move 2 units down. Move 5 units left. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units up. Move 4 units up. Move 2 units up. Move 4 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units down. Move 4 units left. Move 5 units right. Move 1 units left. Move 2 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units left. Move 3 units down. Move 4 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 1 units left. Move 1 units left. Move 1 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units up. Move 5 units up. Move 5 units left. Move 5 units down. Move 5 units right. Move 2 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units right. Move 5 units left. Move 3 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units left. Move 5 units up. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units right. Move 2 units up. Move 1 units up. Move 1 units left. Move 1 units left. Move 3 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units left. Move 5 units up. Move 1 units down. Move 5 units right. Move 5 units up. Move 3 units left. Move 9 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units down. Move 3 units down. Move 2 units left. Move 4 units up. Move 1 units up. Move 2 units right. Move 2 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 2 units right. Move 5 units up. Move 5 units up. Move 3 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units up. Move 5 units down. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units left. Move 5 units left. Move 4 units down. Move 5 units down. Move 1 units down. Move 7 units right. Move 10 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units up. Move 5 units left. Move 4 units down. Move 5 units right. Move 1 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units up. Move 2 units up. Move 1 units up. Move 4 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units down. Move 3 units left. Move 3 units down. Move 1 units down. Move 4 units up. Move 2 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 4 units left. Move 3 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units down. Move 5 units up. Move 3 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units left. Move 3 units left. Move 3 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units down. Move 1 units left. Move 4 units up. Move 3 units down. Move 1 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 1 units up. Move 2 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units left. Move 1 units down. Move 2 units left. Move 2 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units up. Move 2 units right. Move 4 units left. Move 2 units left. Move 4 units right. Move 2 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units down. Move 1 units down. Move 4 units right. Move 2 units right. Move 3 units left. Move 3 units left. Move 5 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units right. Move 5 units up. Move 2 units down. Move 2 units left. Move 3 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units right. Move 4 units down. Move 3 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units up. Move 1 units down. Move 2 units left. Move 4 units down. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 1 units down. Move 4 units right. Move 5 units left. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units down. Move 2 units left. Move 5 units right. Move 4 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units right. Move 5 units left. Move 3 units right. Move 3 units right. Move 4 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 3 units up. Move 4 units left. Move 2 units left. Move 1 units left. Move 7 units right. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units down. Move 4 units down. Move 3 units right. Move 5 units up. Move 4 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units down. Move 1 units right. Move 5 units down. Move 1 units left. Move 6 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units left. Move 3 units down. Move 1 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units down. Move 5 units up. Move 5 units down. Move 2 units down. Move 5 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 4 units up. Move 5 units left. Move 5 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units down. Move 1 units left. Move 4 units down. Move 5 units right. Move 4 units left. Move 8 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units down. Move 1 units right. Move 3 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units left. Move 2 units down. Move 2 units right. Move 1 units left. Move 2 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units left. Move 1 units up. Move 5 units down. Move 4 units down. Move 3 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units left. Move 5 units left. Move 3 units right. Move 4 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units up. Move 3 units down. Move 2 units left. Move 5 units down. Move 2 units right. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units down. Move 2 units right. Move 1 units left. Move 4 units left. Move 4 units down. Move 3 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 2 units right. Move 3 units right. Move 4 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 3 units left. Move 2 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units left. Move 4 units up. Move 5 units left. Move 10 units right. Move 4 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 5 units left. Move 4 units right. Move 2 units left. Move 4 units right. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units up. Move 4 units down. Move 5 units up. Move 1 units right. Move 3 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units up. Move 2 units right. Move 5 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units left. Move 3 units right. Move 2 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units up. Move 5 units up. Move 3 units down. Move 1 units right. Move 5 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units right. Move 4 units right. Move 1 units left. Move 7 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units left. Move 5 units down. Move 4 units left. Move 4 units up. Move 4 units right. Move 3 units right. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units right. Move 4 units down. Move 5 units down. Move 4 units up. Move 1 units up. Move 4 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 4 units right. Move 2 units left. Move 3 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units down. Move 4 units left. Move 5 units right. Move 1 units left. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units left. Move 1 units down. Move 3 units down. Move 4 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units right. Move 3 units down. Move 1 units down. Move 2 units down. Move 4 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units up. Move 2 units right. Move 1 units right. Move 5 units up. Move 3 units left. Move 6 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units left. Move 4 units left. Move 2 units right. Move 5 units right. Move 2 units left. Move 1 units right. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units up. Move 5 units up. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 1 units left. Move 5 units down. Move 5 units down. Move 4 units right. Move 3 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 2 units left. Move 1 units up. Move 3 units left. Move 4 units left. Move 9 units right. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units up. Move 4 units down. Move 2 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 4 units up. Move 4 units up. Move 2 units left. Move 8 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units left. Move 5 units right. Move 4 units left. Move 2 units right. Move 5 units down. Move 5 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units down. Move 1 units right. Move 1 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units down. Move 3 units left. Move 1 units left. Move 1 units down. Move 3 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 2 units right. Move 4 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units down. Move 1 units left. Move 4 units down. Move 1 units right. Move 6 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units left. Move 4 units up. Move 4 units left. Move 4 units up. Move 1 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units left. Move 3 units left. Move 4 units up. Move 5 units up. Move 6 units right. Move 9 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units down. Move 2 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units down. Move 3 units right. Move 1 units up. Move 3 units right. Move 4 units right. Move 2 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units down. Move 2 units left. Move 2 units right. Move 5 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units left. Move 5 units down. Move 1 units right. Move 3 units up. Move 5 units left. Move 3 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units left. Move 1 units up. Move 4 units up. Move 3 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units up. Move 4 units left. Move 5 units right. Move 4 units up. Move 5 units down. Move 5 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units up. Move 3 units down. Move 4 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 4 units down. Move 3 units right. Move 2 units down. Move 1 units right. Move 5 units left. Move 6 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units left. Move 2 units right. Move 3 units up. Move 4 units right. Move 5 units left. Move 3 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units left. Move 3 units left. Move 4 units down. Move 4 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units right. Move 2 units right. Move 5 units down. Move 2 units right. Move 1 units up. Move 6 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units left. Move 3 units right. Move 3 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units left. Move 2 units left. Move 5 units down. Move 3 units down. Move 4 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units down. Move 4 units right. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units right. Move 1 units left. Move 3 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units left. Move 5 units right. Move 3 units right. Move 2 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units down. Move 4 units right. Move 2 units up. Move 5 units right. Move 10 units left. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 3 units up. Move 6 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units up. Move 5 units down. Move 4 units down. Move 3 units left. Move 5 units left. Move 4 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units left. Move 2 units left. Move 2 units left. Move 3 units up. Move 8 units right. Move 3 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units up. Move 5 units down. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units down. Move 3 units down. Move 3 units left. Move 1 units up. Move 3 units right. Move 5 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units down. Move 1 units left. Move 2 units right. Move 2 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units right. Move 1 units up. Move 4 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units left. Move 5 units down. Move 2 units right. Move 5 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units left. Move 3 units down. Move 3 units right. Move 4 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units right. Move 5 units up. Move 5 units down. Move 2 units up. Move 2 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units left. Move 2 units up. Move 5 units right. Move 3 units down. Move 1 units left. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units up. Move 5 units up. Move 1 units left. Move 1 units right. Move 10 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units left. Move 4 units left. Move 4 units left. Move 5 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units down. Move 5 units right. Move 5 units left. Move 3 units left. Move 3 units right. Move 2 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units up. Move 3 units up. Move 2 units up. Move 4 units right. Move 4 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 2 units up. Move 4 units up. Move 3 units right. Move 2 units right. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 3 units down. Move 2 units left. Move 2 units right. Move 7 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units right. Move 2 units right. Move 3 units right. Move 3 units down. Move 5 units up. Move 9 units left. Move 2 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units right. Move 5 units down. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 1 units up. Move 3 units right. Move 3 units up. Move 2 units left. Move 6 units left. Move 4 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 5 units up. Move 1 units up. Move 5 units down. Move 2 units down. Move 5 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 1 units down. Move 3 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 3 units right. Move 3 units left. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 5 units right. Move 2 units down. Move 4 units down. Move 4 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units left. Move 4 units right. Move 1 units left. Move 5 units up. Move 4 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units right. Move 4 units left. Move 3 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units up. Move 3 units right. Move 4 units down. Move 5 units right. Move 8 units left. Move 2 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 2 units left. Move 3 units left. Move 3 units right. Move 3 units up. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units up. Move 4 units left. Move 5 units up. Move 2 units up. Move 5 units down. Move 4 units right. Move 3 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units up. Move 4 units down. Move 3 units up. Move 2 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units right. Move 3 units up. Move 3 units left. Move 1 units up. Move 3 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units up. Move 5 units left. Move 2 units down. Move 5 units right. Move 1 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units right. Move 2 units down. Move 5 units left. Move 2 units down. Move 1 units right. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units left. Move 2 units up. Move 1 units up. Move 3 units left. Move 5 units up. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 3 units right. Move 1 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units right. Move 3 units left. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units left. Move 5 units right. Move 1 units right. Move 1 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units down. Move 5 units right. Move 2 units right. Move 4 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units up. Move 2 units up. Move 4 units right. Move 2 units left. Move 3 units down. Move 2 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units up. Move 4 units left. Move 4 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units left. Move 4 units down. Move 5 units left. Move 5 units up. Move 4 units left. Move 10 units right. Move 1 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units left. Move 1 units right. Move 3 units down. Move 2 units right. Move 3 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units up. Move 2 units right. Move 5 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 5 units up. Move 3 units up. Move 5 units down. Move 2 units left. Move 2 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 4 units down. Move 4 units right. Move 4 units left. Move 3 units up. Move 3 units left. Move 3 units right. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units up. Move 4 units up. Move 3 units right. Move 3 units left. Move 2 units up. Move 1 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 1 units left. Move 2 units right. Move 3 units right. Move 5 units right. Move 9 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units down. Move 3 units left. Move 2 units left. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 3 units right. Move 2 units up. Move 5 units down. Move 1 units left. Move 1 units down. Did you return to the starting point?",
+      "target": "No"
+    },
+    {
+      "input": "Move 2 units up. Move 5 units right. Move 5 units left. Move 2 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units left. Move 2 units left. Move 1 units down. Move 6 units right. Move 1 units up. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 4 units right. Move 4 units right. Move 3 units right. Move 3 units left. Move 8 units left. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 3 units right. Move 5 units left. Move 4 units up. Move 3 units down. Move 4 units up. Move 2 units right. Move 5 units down. Did you return to the starting point?",
+      "target": "Yes"
+    },
+    {
+      "input": "Move 1 units right. Move 3 units up. Move 3 units down. Move 4 units down. Move 5 units left. Move 4 units right. Move 4 units up. Did you return to the starting point?",
+      "target": "Yes"
+    }
+  ]
+}

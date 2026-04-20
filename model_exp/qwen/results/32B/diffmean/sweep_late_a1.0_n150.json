@@ -1,0 +1,164 @@
+{
+  "model": "32B",
+  "hf_id": "Qwen/Qwen3-VL-32B-Instruct",
+  "n_samples": 150,
+  "num_layers": 64,
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.18,
+      "n": 150
+    },
+    "boolean_expressions": {
+      "accuracy": 0.9,
+      "n": 150
+    },
+    "temporal_sequences": {
+      "accuracy": 0.9866666666666667,
+      "n": 150
+    },
+    "logical_deduction_three_objects": {
+      "accuracy": 0.9866666666666667,
+      "n": 150
+    },
+    "hyperbaton": {
+      "accuracy": 0.92,
+      "n": 150
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.8933333333333333,
+      "n": 150
+    },
+    "ruin_names": {
+      "accuracy": 0.8733333333333333,
+      "n": 150
+    },
+    "date_understanding": {
+      "accuracy": 0.78,
+      "n": 150
+    },
+    "snarks": {
+      "accuracy": 0.8,
+      "n": 150
+    },
+    "movie_recommendation": {
+      "accuracy": 0.76,
+      "n": 150
+    },
+    "penguins_in_a_table": {
+      "accuracy": 0.7902097902097902,
+      "n": 143
+    },
+    "sports_understanding": {
+      "accuracy": 0.7933333333333333,
+      "n": 150
+    },
+    "logical_deduction_five_objects": {
+      "accuracy": 0.7066666666666667,
+      "n": 150
+    },
+    "logical_deduction_seven_objects": {
+      "accuracy": 0.6866666666666666,
+      "n": 150
+    },
+    "geometric_shapes": {
+      "accuracy": 0.6533333333333333,
+      "n": 150
+    },
+    "salient_translation_error_detection": {
+      "accuracy": 0.6733333333333333,
+      "n": 150
+    },
+    "causal_judgement": {
+      "accuracy": 0.64,
+      "n": 150
+    },
+    "disambiguation_qa": {
+      "accuracy": 0.64,
+      "n": 150
+    }
+  },
+  "interventions": [
+    {
+      "block": "late",
+      "alpha": 1.0,
+      "layers": [
+        32,
+        47
+      ],
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.4,
+          "delta": 0.22000000000000003
+        },
+        "boolean_expressions": {
+          "accuracy": 0.6,
+          "delta": -0.30000000000000004
+        },
+        "temporal_sequences": {
+          "accuracy": 0.24,
+          "delta": -0.7466666666666667
+        },
+        "logical_deduction_three_objects": {
+          "accuracy": 0.36666666666666664,
+          "delta": -0.6200000000000001
+        },
+        "hyperbaton": {
+          "accuracy": 0.5333333333333333,
+          "delta": -0.3866666666666667
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.06666666666666667,
+          "delta": -0.8266666666666667
+        },
+        "ruin_names": {
+          "accuracy": 0.24,
+          "delta": -0.6333333333333333
+        },
+        "date_understanding": {
+          "accuracy": 0.23333333333333334,
+          "delta": -0.5466666666666666
+        },
+        "snarks": {
+          "accuracy": 0.4533333333333333,
+          "delta": -0.34666666666666673
+        },
+        "movie_recommendation": {
+          "accuracy": 0.32666666666666666,
+          "delta": -0.43333333333333335
+        },
+        "penguins_in_a_table": {
+          "accuracy": 0.1258741258741259,
+          "delta": -0.6643356643356644
+        },
+        "sports_understanding": {
+          "accuracy": 0.52,
+          "delta": -0.2733333333333333
+        },
+        "logical_deduction_five_objects": {
+          "accuracy": 0.18666666666666668,
+          "delta": -0.52
+        },
+        "logical_deduction_seven_objects": {
+          "accuracy": 0.14666666666666667,
+          "delta": -0.54
+        },
+        "geometric_shapes": {
+          "accuracy": 0.31333333333333335,
+          "delta": -0.33999999999999997
+        },
+        "salient_translation_error_detection": {
+          "accuracy": 0.2,
+          "delta": -0.47333333333333333
+        },
+        "causal_judgement": {
+          "accuracy": 0.4866666666666667,
+          "delta": -0.15333333333333332
+        },
+        "disambiguation_qa": {
+          "accuracy": 0.34,
+          "delta": -0.3
+        }
+      }
+    }
+  ]
+}

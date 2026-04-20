@@ -1,0 +1,45 @@
+{
+  "alpha": 0.3,
+  "hub_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.224,
+      "n_examples": 250,
+      "n_correct": 56
+    },
+    "geometric_shapes": {
+      "group": "spatial",
+      "accuracy": 0.0,
+      "n_examples": 250,
+      "n_correct": 0
+    },
+    "tracking_shuffled_objects_three_objects": {
+      "group": "grayzone",
+      "accuracy": 0.128,
+      "n_examples": 250,
+      "n_correct": 32
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.464,
+      "n_examples": 250,
+      "n_correct": 116
+    },
+    "multistep_arithmetic_two": {
+      "group": "control",
+      "accuracy": 0.048,
+      "n_examples": 250,
+      "n_correct": 12
+    }
+  }
+}

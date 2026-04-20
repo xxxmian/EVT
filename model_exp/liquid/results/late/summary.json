@@ -1,0 +1,27 @@
+{
+  "condition": "late",
+  "target_layers": [
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "model": "Junfeng5/Liquid_V1_7B",
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.564,
+      "n_examples": 250,
+      "n_correct": 141
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.54,
+      "n_examples": 250,
+      "n_correct": 135
+    }
+  }
+}

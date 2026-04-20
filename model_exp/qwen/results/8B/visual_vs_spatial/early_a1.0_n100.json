@@ -1,0 +1,99 @@
+{
+  "experiment": "visual_vs_spatial",
+  "model": "8B",
+  "block": "early",
+  "alpha": 1.0,
+  "n_samples": 100,
+  "task_groups": {
+    "navigate": "spatial",
+    "reasoning_about_colored_objects": "spatial",
+    "tracking_shuffled_objects_three_objects": "spatial",
+    "object_counting": "visual_nonspatial",
+    "penguins_in_a_table": "visual_nonspatial",
+    "geometric_shapes": "visual_nonspatial",
+    "boolean_expressions": "logic",
+    "web_of_lies": "logic",
+    "hyperbaton": "logic"
+  },
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.63,
+      "n": 100
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.82,
+      "n": 100
+    },
+    "tracking_shuffled_objects_three_objects": {
+      "accuracy": 0.36,
+      "n": 100
+    },
+    "object_counting": {
+      "accuracy": 0.0,
+      "n": 100
+    },
+    "penguins_in_a_table": {
+      "accuracy": 0.54,
+      "n": 100
+    },
+    "geometric_shapes": {
+      "accuracy": 0.44,
+      "n": 100
+    },
+    "boolean_expressions": {
+      "accuracy": 0.89,
+      "n": 100
+    },
+    "web_of_lies": {
+      "accuracy": 0.42,
+      "n": 100
+    },
+    "hyperbaton": {
+      "accuracy": 0.69,
+      "n": 100
+    }
+  },
+  "intervened": {
+    "navigate": {
+      "accuracy": 0.61,
+      "n": 100
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.49,
+      "n": 100
+    },
+    "tracking_shuffled_objects_three_objects": {
+      "accuracy": 0.25,
+      "n": 100
+    },
+    "object_counting": {
+      "accuracy": 0.0,
+      "n": 100
+    },
+    "penguins_in_a_table": {
+      "accuracy": 0.44,
+      "n": 100
+    },
+    "geometric_shapes": {
+      "accuracy": 0.27,
+      "n": 100
+    },
+    "boolean_expressions": {
+      "accuracy": 0.82,
+      "n": 100
+    },
+    "web_of_lies": {
+      "accuracy": 0.45,
+      "n": 100
+    },
+    "hyperbaton": {
+      "accuracy": 0.6,
+      "n": 100
+    }
+  },
+  "group_avg_deltas": {
+    "spatial": -0.15333333333333332,
+    "visual_nonspatial": -0.09000000000000001,
+    "logic": -0.043333333333333335
+  }
+}

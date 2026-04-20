@@ -1,0 +1,23 @@
+{
+  "condition": "single_27",
+  "target_layers": [
+    27
+  ],
+  "model": "Junfeng5/Liquid_V1_7B",
+  "method": "per-layer DiffMean axes (v2)",
+  "axes_source": "./pilot/liquid/results/layer_axes.pt",
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.42,
+      "n_examples": 250,
+      "n_correct": 105
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.636,
+      "n_examples": 250,
+      "n_correct": 159
+    }
+  }
+}

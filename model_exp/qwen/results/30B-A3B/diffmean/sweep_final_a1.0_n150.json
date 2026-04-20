@@ -1,0 +1,108 @@
+{
+  "model": "30B-A3B",
+  "hf_id": "Qwen/Qwen3-VL-30B-A3B-Instruct",
+  "n_samples": 150,
+  "num_layers": 48,
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.68,
+      "n": 150
+    },
+    "boolean_expressions": {
+      "accuracy": 0.92,
+      "n": 150
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.7866666666666666,
+      "n": 150
+    },
+    "web_of_lies": {
+      "accuracy": 0.4866666666666667,
+      "n": 150
+    },
+    "geometric_shapes": {
+      "accuracy": 0.5066666666666667,
+      "n": 150
+    },
+    "temporal_sequences": {
+      "accuracy": 0.46,
+      "n": 150
+    },
+    "sports_understanding": {
+      "accuracy": 0.7,
+      "n": 150
+    },
+    "date_understanding": {
+      "accuracy": 0.6733333333333333,
+      "n": 150
+    },
+    "snarks": {
+      "accuracy": 0.84,
+      "n": 150
+    },
+    "causal_judgement": {
+      "accuracy": 0.6733333333333333,
+      "n": 150
+    },
+    "hyperbaton": {
+      "accuracy": 0.8533333333333334,
+      "n": 150
+    }
+  },
+  "interventions": [
+    {
+      "block": "final",
+      "alpha": 1.0,
+      "layers": [
+        36,
+        47
+      ],
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.68,
+          "delta": 0.0
+        },
+        "boolean_expressions": {
+          "accuracy": 0.8933333333333333,
+          "delta": -0.026666666666666727
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.7466666666666667,
+          "delta": -0.039999999999999925
+        },
+        "web_of_lies": {
+          "accuracy": 0.4866666666666667,
+          "delta": 0.0
+        },
+        "geometric_shapes": {
+          "accuracy": 0.5266666666666666,
+          "delta": 0.019999999999999907
+        },
+        "temporal_sequences": {
+          "accuracy": 0.47333333333333333,
+          "delta": 0.013333333333333308
+        },
+        "sports_understanding": {
+          "accuracy": 0.72,
+          "delta": 0.020000000000000018
+        },
+        "date_understanding": {
+          "accuracy": 0.5933333333333334,
+          "delta": -0.07999999999999996
+        },
+        "snarks": {
+          "accuracy": 0.8066666666666666,
+          "delta": -0.033333333333333326
+        },
+        "causal_judgement": {
+          "accuracy": 0.66,
+          "delta": -0.013333333333333308
+        },
+        "hyperbaton": {
+          "accuracy": 0.8466666666666667,
+          "delta": -0.00666666666666671
+        }
+      }
+    }
+  ]
+}

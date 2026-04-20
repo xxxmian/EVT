@@ -1,0 +1,1752 @@
+[
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Ulysses, Bob gets Frankenstein, and Claire gets L",
+    "target": "(B)",
+    "predicted": "(C) Lolita",
+    "correct": false,
+    "gen_text": " Claire and Bob swap books. Claire gets Lolita and Bob gets Frankenstein.\nB: Bob and Alice swap books. Bob gets Ulysses and Alice gets Lolita.\nC: Claire and Bob swap books again. Claire gets Frankenstein and Bob gets Ulysses.\nAt the end of the semester, Bob has Lolita.\nTherefore, the correct answer is (C) Lolita."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Hound of the Baskervilles, Bob gets The Odyssey, ",
+    "target": "(A)",
+    "predicted": "M: Alice has",
+    "correct": false,
+    "gen_text": " Alice starts with Hound of the Baskervilles.\nB: Bob starts with The Odyssey.\nC: Claire starts with Catch-22.\nD: Alice and Bob swap books.\nE: Bob and Claire swap books.\nF: Alice and Claire swap books.\nG: Alice has Hound of the Baskervilles.\nH: Bob has The Odyssey.\nI: Claire has Catch-22.\nJ: Alice has Catch-22.\nK: Bob has Hound of the Baskervilles.\nL: Claire has The Odyssey.\nM: Alice has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets Catch-22, and Claire gets ",
+    "target": "(C)",
+    "predicted": "O: Claire has U",
+    "correct": false,
+    "gen_text": " Alice starts with Frankenstein.\nB: Bob starts with Catch-22.\nC: Claire starts with Ulysses.\nD: Alice and Bob swap books.\nE: Alice and Claire swap books.\nF: Claire and Bob swap books.\nG: Alice has Frankenstein.\nH: Bob has Catch-22.\nI: Claire has Ulysses.\nJ: Alice has Ulysses.\nK: Bob has Frankenstein.\nL: Claire has Catch-22.\nM: Alice has Catch-22.\nN: Bob has Frankenstein.\nO: Claire has U"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Lola, and Claire is dancing with Ophelia.\nThrou",
+    "target": "(C)",
+    "predicted": "At the end",
+    "correct": false,
+    "gen_text": " Alice is dancing with Helga at the start of the song.\nB: Bob is dancing with Lola at the start of the song.\nC: Claire is dancing with Ophelia at the start of the song.\nA: Alice and Bob switch partners, so Alice is now dancing with Lola and Bob is dancing with Helga.\nB: Bob and Claire switch partners, so Bob is now dancing with Ophelia and Claire is dancing with Lola.\nC: Alice and Bob switch partners again, so Alice is now dancing with Ophelia and Bob is dancing with Helga.\nAt the end"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Odyssey, and Claire ge",
+    "target": "(A)",
+    "predicted": "(D) Claire and Bob swap books",
+    "correct": false,
+    "gen_text": " Alice gets Frankenstein, Bob gets The Odyssey, and Claire gets Lolita.\nB: Alice and Claire swap books, so Alice now has The Odyssey and Claire has Lolita.\nC: Bob and Alice swap books, so Bob now has Frankenstein and Alice has Lolita.\nD: Claire and Bob swap books, so Claire now has Frankenstein and Bob has Lolita.\nE: None of the above.\n\nThe correct answer is (D) Claire and Bob swap books, so Claire now has Frankenstein and Bob has Lolita.\n\nExplanation:\nAt the start of the semester, Alice has Fra"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Catch-22, Bob gets Moby Dick, and Claire gets The",
+    "target": "(B)",
+    "predicted": "C: The Great Gatsby",
+    "correct": false,
+    "gen_text": " Alice gets Catch-22 at the start of the semester.\nB: Bob gets Moby Dick at the start of the semester.\nC: Claire gets The Great Gatsby at the start of the semester.\nA: Claire and Bob swap books.\nB: Claire and Alice swap books.\nC: Bob and Claire swap books.\nAt the end of the semester, Alice has\nA: Catch-22\nB: Moby Dick\nC: The Great Gatsby\nThe correct answer is C: The Great Gatsby.\nAlice started with Catch-22, Bob started with"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Izzi, Bob is dancing with Melissa, and Claire is dancing with Lola.\nThroug",
+    "target": "(A)",
+    "predicted": "(D) Alice is dancing with Melissa",
+    "correct": false,
+    "gen_text": " At the start of the song, Alice is dancing with Izzi.\nB: Claire and Alice switch partners, so Alice is now dancing with Lola.\nC: Bob and Claire switch partners, so Bob is now dancing with Lola.\nD: Alice and Bob switch partners, so Alice is now dancing with Melissa.\nE: None of the above.\n\nTherefore, the correct answer is (D) Alice is dancing with Melissa."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets The Odyssey, and Clair",
+    "target": "(A)",
+    "predicted": "(A) The Great Gatsby",
+    "correct": true,
+    "gen_text": " Alice and Bob swap books. Alice gets The Odyssey and Bob gets Lolita.\nB: Alice and Claire swap books. Alice gets Lolita and Claire gets The Great Gatsby.\nC: Bob and Claire swap books. Bob gets The Great Gatsby and Claire gets The Odyssey.\nAt the end of the semester, Claire has The Great Gatsby. Therefore, the correct answer is (A) The Great Gatsby."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a brown ball, Bob has a red ball, and Claire has a white ball.\nAs the game progresses, pair",
+    "target": "(A)",
+    "predicted": "C: Claire and Bob swap balls, so Bob now has the white ball. Bob and Alice swap",
+    "correct": false,
+    "gen_text": " Claire and Bob swap balls, so Bob now has the white ball. Bob and Alice swap balls, so Alice now has the white ball. Finally, Claire and Alice swap balls, so Alice now has the brown ball. Therefore, Bob has the red ball.\nB: Claire and Bob swap balls, so Bob now has the white ball. Bob and Alice swap balls, so Alice now has the white ball. Finally, Claire and Alice swap balls, so Alice now has the brown ball. Therefore, Bob has the red ball.\nC: Claire and Bob swap balls, so Bob now has the white"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a yellow ball, Bob has a brown ball, and Claire has a green ball.\nAs the game progresses, p",
+    "target": "(C)",
+    "predicted": "B: At the start of the game, Bob has the brown ball. Bob and Claire swap balls, so Bob now has the yellow ball and Claire has the brown ball. Bob and Alice",
+    "correct": false,
+    "gen_text": " At the start of the game, Alice has the yellow ball. Bob and Claire swap balls, so Bob now has the yellow ball and Claire has the brown ball. Bob and Alice swap balls, so Bob now has the brown ball and Alice has the green ball. Finally, Bob and Claire swap balls, so Bob now has the green ball and Claire has the yellow ball. Therefore, Alice has the yellow ball at the end of the game.\nB: At the start of the game, Bob has the brown ball. Bob and Claire swap balls, so Bob now has the yellow ball a"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a yellow ball, Bob has a orange ball, and Claire has a white ball.\nAs the game progresses, ",
+    "target": "(A)",
+    "predicted": "(C) white ball",
+    "correct": false,
+    "gen_text": " Claire and Alice swap balls. Claire has the white ball and Alice has the yellow ball.\nB: Bob and Alice swap balls. Bob has the orange ball and Alice has the white ball.\nC: Bob and Claire swap balls. Bob has the white ball and Claire has the orange ball.\nAt the end of the game, Bob has the white ball. Therefore, the correct answer is (C) white ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Karl, Bob is dancing with Rodrigo, and Claire is dancing with Helga.\nThrou",
+    "target": "(A)",
+    "predicted": "N: Alice is dancing with Helga",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Alice and Claire switch partners.\nC: Alice and Bob switch partners.\nD: Alice is dancing with Helga.\nE: Alice is dancing with Karl.\nF: Alice is dancing with Rodrigo.\nG: Alice is dancing with Bob.\nH: Alice is dancing with Claire.\nI: Alice is dancing with Helga.\nJ: Alice is dancing with Karl.\nK: Alice is dancing with Rodrigo.\nL: Alice is dancing with Bob.\nM: Alice is dancing with Claire.\nN: Alice is dancing with Helga."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a red present, Bob has a black ball, and C",
+    "target": "(C)",
+    "predicted": "O: Bob has",
+    "correct": false,
+    "gen_text": " Bob has the red present.\nB: Bob has the black ball.\nC: Bob has the white present.\nD: Bob has the red present.\nE: Bob has the black ball.\nF: Bob has the white present.\nG: Bob has the red present.\nH: Bob has the black ball.\nI: Bob has the white present.\nJ: Bob has the red present.\nK: Bob has the black ball.\nL: Bob has the white present.\nM: Bob has the red present.\nN: Bob has the black ball.\nO: Bob has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a orange ball, Bob has a purple present, a",
+    "target": "(C)",
+    "predicted": "E",
+    "correct": false,
+    "gen_text": " Claire has the red present.\nB: Bob has the purple present.\nC: Alice has the orange ball.\nD: None of the above.\nE: All of the above.\n\nAnswer: E. All of the above.\n\nExplanation:\nAt the start of the event, Claire has the red present, Bob has the purple present, and Alice has the orange ball.\nAfter the first swap, Claire and Bob have swapped their gifts, so Claire now has the orange ball and Bob has the red present.\nAfter the second swap, Alice and Bob have swapped their gifts, so Alice"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a blue ball, Bob has a red ball, and Claire has a yellow ball.\nAs the game progresses, pair",
+    "target": "(C)",
+    "predicted": "C: Claire has the yellow ball at the start of the game. She trades with Bob, so",
+    "correct": false,
+    "gen_text": " Claire has the blue ball at the start of the game. She trades with Bob, so she now has the red ball. She trades with Alice, so she now has the yellow ball. Therefore, Claire has the yellow ball at the end of the game.\nB: Bob has the red ball at the start of the game. He trades with Claire, so he now has the yellow ball. He trades with Alice, so he now has the blue ball. Therefore, Bob has the blue ball at the end of the game.\nC: Claire has the yellow ball at the start of the game. She trades wi"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Ophelia, Bob is dancing with Jamie, and Claire is dancing with Rodrigo.\nTh",
+    "target": "(B)",
+    "predicted": "(C) Rodrigo",
+    "correct": false,
+    "gen_text": " Bob and Claire switch partners.\nB: Alice and Bob switch partners.\nC: Bob and Claire switch partners.\nAt the end of the dance, Bob is dancing with\nC: Rodrigo.\nTherefore, the correct answer is (C) Rodrigo."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets Moby Dick, and Claire gets",
+    "target": "(B)",
+    "predicted": "(C) The Fellowship of the Ring",
+    "correct": false,
+    "gen_text": " Alice and Bob swap books. Bob gets Frankenstein and Alice gets Moby Dick.\nB: Claire and Alice swap books. Alice gets The Fellowship of the Ring and Claire gets Moby Dick.\nC: Bob and Claire swap books. Bob gets The Fellowship of the Ring and Claire gets Frankenstein.\nAt the end of the semester, Bob has The Fellowship of the Ring. Therefore, the correct answer is (C) The Fellowship of the Ring."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing left winger, and Claire is p",
+    "target": "(B)",
+    "predicted": "K: Alice is playing goalkeeper",
+    "correct": false,
+    "gen_text": " Alice is playing goalkeeper at the start of the match.\nB: Bob is playing left winger at the start of the match.\nC: Claire is playing center midfielder at the start of the match.\nD: Alice and Bob swap positions.\nE: Claire and Bob swap positions.\nF: Alice and Claire swap positions.\nG: Claire and Alice swap positions.\nH: Alice is playing goalkeeper at the end of the match.\nI: Alice is playing left winger at the end of the match.\nJ: Alice is playing center midfielder at the end of the match.\nK: Ali"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing cheerleader, Bob is playing right winger, and Claire is",
+    "target": "(A)",
+    "predicted": "At the end of the match, Alice is",
+    "correct": false,
+    "gen_text": " Alice is playing cheerleader at the start of the match.\nB: Bob is playing right winger at the start of the match.\nC: Claire is playing benchwarmer at the start of the match.\nA: Alice and Claire trade positions, so Alice is now playing right winger and Claire is now playing benchwarmer.\nB: Bob and Claire trade positions, so Bob is now playing cheerleader and Claire is now playing benchwarmer.\nC: Alice and Bob trade positions, so Alice is now playing benchwarmer and Bob is now playing cheerleader"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets Frankenstein, and Clai",
+    "target": "(B)",
+    "predicted": "N: Bob has The Great Gatsby",
+    "correct": false,
+    "gen_text": " Alice starts with The Great Gatsby.\nB: Bob starts with Frankenstein.\nC: Claire starts with Ulysses.\nD: Alice and Bob swap books.\nE: Bob and Claire swap books.\nF: Claire and Alice swap books.\nG: Alice has The Great Gatsby.\nH: Bob has Frankenstein.\nI: Claire has Ulysses.\nJ: Alice has Frankenstein.\nK: Bob has Ulysses.\nL: Claire has The Great Gatsby.\nM: Alice has Ulysses.\nN: Bob has The Great Gatsby."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Ophelia, Bob is dancing with Lola, and Claire is dancing with Izzi.\nThroug",
+    "target": "(C)",
+    "predicted": "(C) Alice and Bob switch partners",
+    "correct": true,
+    "gen_text": " Bob and Claire switch partners.\nB: Claire and Alice switch partners.\nC: Alice and Bob switch partners.\nD: None of the above.\nThe correct answer is (C) Alice and Bob switch partners.\nAlice is dancing with Ophelia at the start of the song. Bob is dancing with Lola. Claire is dancing with Izzi. At the end of the dance, Alice is dancing with Bob. Therefore, the correct answer is (C) Alice and Bob switch partners."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right midfielder, Bob is playing center midfielder, and",
+    "target": "(A)",
+    "predicted": "(C) striker",
+    "correct": false,
+    "gen_text": " Alice and Bob trade positions. Alice is now playing center midfielder and Bob is playing right midfielder.\nB: Alice and Claire trade positions. Alice is now playing striker and Claire is playing center midfielder.\nC: Bob and Claire trade positions. Bob is now playing striker and Claire is playing right midfielder.\nAt the end of the match, Claire is playing striker. Therefore, the correct answer is (C) striker."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Patrick, and Claire is dancing with Sam.\nThroug",
+    "target": "(A)",
+    "predicted": "(A) Helga",
+    "correct": true,
+    "gen_text": " Claire and Alice switch partners. Claire is now dancing with Sam.\nB: Claire and Bob switch partners. Claire is now dancing with Patrick.\nC: Alice and Bob switch partners. Alice is now dancing with Helga.\nAt the end of the dance, Alice is dancing with Helga. Therefore, the correct answer is (A) Helga."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a purple ball, Bob has a yellow ball, and Claire has a orange ball.\nAs the game progresses,",
+    "target": "(A)",
+    "predicted": "(C) Alice has the purple ball at the end of the game",
+    "correct": false,
+    "gen_text": " Claire has the orange ball at the end of the game.\nB: Bob has the yellow ball at the end of the game.\nC: Alice has the purple ball at the end of the game.\nD: None of the above.\nSo, the correct answer is (C) Alice has the purple ball at the end of the game."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Great Gatsby, and Clai",
+    "target": "(C)",
+    "predicted": "O: Claire",
+    "correct": false,
+    "gen_text": " Alice starts with Frankenstein.\nB: Bob starts with The Great Gatsby.\nC: Claire starts with Ulysses.\nD: Alice and Bob swap books.\nE: Claire and Bob swap books.\nF: Bob and Alice swap books.\nG: Alice has Frankenstein.\nH: Bob has The Great Gatsby.\nI: Claire has Ulysses.\nJ: Alice has The Great Gatsby.\nK: Bob has Frankenstein.\nL: Claire has Ulysses.\nM: Alice has Ulysses.\nN: Bob has Frankenstein.\nO: Claire"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Pearl, and Claire gets",
+    "target": "(A)",
+    "predicted": "D: Bob starts with The Pearl. He trades it with Claire, who starts with The Fellowship of the Ring",
+    "correct": false,
+    "gen_text": " Bob starts with The Pearl. He trades it with Claire, who starts with The Fellowship of the Ring. So, Bob ends up with The Fellowship of the Ring.\nB: Bob starts with The Pearl. He trades it with Claire, who starts with The Fellowship of the Ring. So, Bob ends up with The Fellowship of the Ring.\nC: Bob starts with The Pearl. He trades it with Claire, who starts with The Fellowship of the Ring. So, Bob ends up with The Fellowship of the Ring.\nD: Bob starts with The Pearl. He trades it with Claire,"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a orange ball, and Cl",
+    "target": "(A)",
+    "predicted": "O: Bob has",
+    "correct": false,
+    "gen_text": " Bob has the orange ball.\nB: Bob has the orange ball.\nC: Bob has the white present.\nD: Bob has the pink ball.\nE: Bob has the white present.\nF: Bob has the orange ball.\nG: Bob has the pink ball.\nH: Bob has the white present.\nI: Bob has the orange ball.\nJ: Bob has the white present.\nK: Bob has the pink ball.\nL: Bob has the orange ball.\nM: Bob has the white present.\nN: Bob has the pink ball.\nO: Bob has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a white present, and ",
+    "target": "(B)",
+    "predicted": "So, at the end of the event, Alice has the pink ball. Therefore, the correct answer is",
+    "correct": false,
+    "gen_text": " At the start of the event, Alice has a pink ball. Bob has a white present, and Claire has a blue present.\nB: Bob and Claire swap their gifts. Bob now has a blue present, and Claire has a pink ball.\nC: Claire and Alice swap their gifts. Claire now has a pink ball, and Alice has a white present.\nD: Claire and Bob swap their gifts. Claire now has a white present, and Bob has a pink ball.\nE: None of the above.\nSo, at the end of the event, Alice has the pink ball. Therefore, the correct answer is"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Great Gatsby, and Clai",
+    "target": "(A)",
+    "predicted": "M: Claire has two of the three books",
+    "correct": false,
+    "gen_text": " Alice and Bob swap books.\nB: Claire and Bob swap books.\nC: Bob and Alice swap books.\nD: Claire has Frankenstein.\nE: Claire has The Great Gatsby.\nF: Claire has Ulysses.\nG: Claire has none of the three books.\nH: Claire has all of the three books.\nI: Claire has two of the three books.\nJ: Claire has one of the three books.\nK: Claire has none of the three books.\nL: Claire has all of the three books.\nM: Claire has two of the three books."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Karl, Bob is dancing with Rodrigo, and Claire is dancing with Patrick.\nThr",
+    "target": "(B)",
+    "predicted": "(C) Alice",
+    "correct": false,
+    "gen_text": " Claire and Alice switch partners.\nB: Bob and Alice switch partners.\nC: Alice and Claire switch partners.\nAt the end of the dance, Claire is dancing with Patrick.\nTherefore, the correct answer is (C) Alice."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a orange ball, a",
+    "target": "(C)",
+    "predicted": "(A)",
+    "correct": false,
+    "gen_text": " Alice starts with a yellow present.\nB: Bob starts with an orange ball.\nC: Claire starts with a green present.\nA: Claire and Bob swap their gifts, so Claire now has an orange ball and Bob has a green present.\nB: Alice and Claire swap their gifts, so Alice now has a green present and Claire has an orange ball.\nC: Bob and Alice swap their gifts, so Bob now has a yellow present and Alice has an orange ball.\nTherefore, at the end of the event, Alice has the yellow present.\nSo, the correct answer is "
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Jamie, Bob is dancing with Patrick, and Claire is dancing with Melissa.\nTh",
+    "target": "(C)",
+    "predicted": "(E) All of the above",
+    "correct": false,
+    "gen_text": " Claire and Bob switch partners.\nB: Bob and Alice switch partners.\nC: Alice and Claire switch partners.\nD: None of the above.\nE: All of the above.\n\nLet's analyze the steps:\n\n1. Claire and Bob switch partners.\n2. Bob and Alice switch partners.\n3. Alice and Claire switch partners.\n\nTherefore, the correct answer is (E) All of the above. Claire is dancing with Jamie, Patrick, and Melissa at the end of the dance."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Rodrigo, Bob is dancing with Sam, and Claire is dancing with Lola.\nThrough",
+    "target": "(C)",
+    "predicted": "C: Claire and Alice switch partners",
+    "correct": false,
+    "gen_text": " Claire and Bob switch partners.\nB: Bob and Alice switch partners.\nC: Claire and Alice switch partners.\nD: None of the above.\nThe correct answer is C: Claire and Alice switch partners.\nTherefore, at the end of the dance, Claire is dancing with Alice."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a white present, Bob has a pink ball, and ",
+    "target": "(B)",
+    "predicted": "C: Claire and Alice swap their gifts. Claire gives Alice the black ball, and Alice gives Claire the white present. So, at the end of the event, Claire has the white present",
+    "correct": false,
+    "gen_text": " Alice and Claire swap their gifts. Alice gives Claire the white present, and Claire gives Alice the black ball. So, at the end of the event, Alice has the black ball and Claire has the white present.\nB: Alice and Bob swap their gifts. Alice gives Bob the pink ball, and Bob gives Alice the white present. So, at the end of the event, Alice has the white present and Bob has the pink ball.\nC: Claire and Alice swap their gifts. Claire gives Alice the black ball, and Alice gives Claire the white pres"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Hound of the Baskervilles, Bob gets Frankenstein,",
+    "target": "(B)",
+    "predicted": "(B) Frankenstein",
+    "correct": true,
+    "gen_text": " Alice starts with Hound of the Baskervilles.\nB: Bob starts with Frankenstein.\nC: Claire starts with The Odyssey.\nA: Bob and Claire swap books, so Bob now has The Odyssey and Claire has Frankenstein.\nB: Alice and Bob swap books, so Alice now has Frankenstein and Bob has The Odyssey.\nC: Alice and Claire swap books, so Alice now has Frankenstein and Claire has Hound of the Baskervilles.\nTherefore, Alice has Frankenstein at the end of the semester.\nSo, the correct answer is (B) Frankenstein."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a yellow ball, Bob has a purple ball, and Claire has a blue ball.\nAs the game progresses, p",
+    "target": "(B)",
+    "predicted": "(A) yellow ball",
+    "correct": false,
+    "gen_text": " Alice starts with the yellow ball. She trades with Claire, who has the blue ball. So, Alice ends up with the blue ball.\nB: Bob starts with the purple ball. He trades with Claire, who has the blue ball. So, Bob ends up with the blue ball.\nC: Claire starts with the blue ball. She trades with Alice, who has the yellow ball. So, Claire ends up with the yellow ball.\nTherefore, Alice has the yellow ball at the end of the game.\n\nSo, the correct answer is (A) yellow ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a yellow ball, and Claire has a white ball.\nAs the game progresses, pa",
+    "target": "(C)",
+    "predicted": "(B) yellow ball",
+    "correct": false,
+    "gen_text": " Claire and Bob swap balls. Claire has the white ball and Bob has the pink ball.\nB: Alice and Bob swap balls. Alice has the yellow ball and Bob has the white ball.\nC: Claire and Bob swap balls again. Claire has the pink ball and Bob has the yellow ball.\nSo, at the end of the game, Alice has the yellow ball.\nTherefore, the correct answer is (B) yellow ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a orange ball, Bob has a purple present, a",
+    "target": "(C)",
+    "predicted": "(B) purple present",
+    "correct": false,
+    "gen_text": " Alice starts with an orange ball.\nB: Bob starts with a purple present.\nC: Claire starts with a blue present.\nA: Claire and Bob swap their gifts, so Claire now has a purple present and Bob has a blue present.\nB: Claire and Alice swap their gifts, so Claire now has a blue present and Alice has a purple present.\nC: Bob and Alice swap their gifts, so Bob now has an orange ball and Alice has a purple present.\nTherefore, at the end of the event, Alice has the purple present.\nSo, the correct answer is"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a brown ball, and Claire has a orange ball.\nAs the game progresses, pa",
+    "target": "(B)",
+    "predicted": "B: At the start of the game, Bob has the brown ball. When Claire and Alice swap balls, Bob still has the brown ball. When Alice and Bob swap balls, Bob still has the brown ball. When Bob and Claire swap balls, Bob still has the brown ball. Therefore",
+    "correct": false,
+    "gen_text": " At the start of the game, Alice has the pink ball. When Claire and Alice swap balls, Alice still has the pink ball. When Alice and Bob swap balls, Alice still has the pink ball. When Bob and Claire swap balls, Alice still has the pink ball. Therefore, Alice has the pink ball at the end of the game.\nB: At the start of the game, Bob has the brown ball. When Claire and Alice swap balls, Bob still has the brown ball. When Alice and Bob swap balls, Bob still has the brown ball. When Bob and Claire s"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Lola, Bob is dancing with Patrick, and Claire is dancing with Melissa.\nThr",
+    "target": "(A)",
+    "predicted": "O",
+    "correct": false,
+    "gen_text": " Alice and Claire switch partners.\nB: Bob and Claire switch partners.\nC: Claire and Alice switch partners.\nD: Bob is dancing with Lola.\nE: Bob is dancing with Patrick.\nF: Bob is dancing with Melissa.\nG: Bob is dancing with Alice.\nH: Bob is dancing with Claire.\nI: Bob is dancing with Lola.\nJ: Bob is dancing with Patrick.\nK: Bob is dancing with Melissa.\nL: Bob is dancing with Alice.\nM: Bob is dancing with Claire.\nN: Bob is dancing with Lola.\nO"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a blue present, Bob has a red present, and",
+    "target": "(B)",
+    "predicted": "(A) blue present",
+    "correct": false,
+    "gen_text": " Alice and Bob swap their gifts. Alice now has a red present and Bob has a blue present.\nB: Claire and Bob swap their gifts. Claire now has a blue present and Bob has a green present.\nC: Alice and Claire swap their gifts. Alice now has a green present and Claire has a blue present.\nTherefore, at the end of the event, Claire has the blue present.\nSo, the correct answer is (A) blue present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing fullback, Bob is playing goalkeeper, and Claire is play",
+    "target": "(A)",
+    "predicted": "E: Claire is playing right winger at the end of the match. She trades positions",
+    "correct": false,
+    "gen_text": " Claire is playing fullback at the start of the match. She trades positions with Bob, so she is now playing goalkeeper.\nB: Bob is playing goalkeeper at the start of the match. He trades positions with Claire, so he is now playing fullback.\nC: Alice is playing right winger at the start of the match. She trades positions with Claire, so she is now playing goalkeeper.\nD: Bob is playing right winger at the start of the match. He trades positions with Alice, so he is now playing fullback.\nE: Claire i"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing cheerleader, Bob is playing benchwarmer, and Claire is ",
+    "target": "(C)",
+    "predicted": "B: Bob is playing benchwarmer at the start of the match. He trades with Claire and becomes a left winger. Then, he trades with Alice and becomes a cheerleader. Finally, he trades with Claire and becomes a benchwarmer again. So, Bob is playing benchwarmer at the end of the match",
+    "correct": false,
+    "gen_text": " Claire is playing cheerleader at the start of the match. She trades with Bob and becomes a benchwarmer. Then, she trades with Alice and becomes a left winger. Finally, she trades with Bob and becomes a cheerleader again. So, Claire is playing cheerleader at the end of the match.\nB: Bob is playing benchwarmer at the start of the match. He trades with Claire and becomes a left winger. Then, he trades with Alice and becomes a cheerleader. Finally, he trades with Claire and becomes a benchwarmer ag"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a yellow ball, Bob has a green ball, and Claire has a blue ball.\nAs the game progresses, pa",
+    "target": "(B)",
+    "predicted": "H: Alice and Claire swap balls again. Claire now has the yellow",
+    "correct": false,
+    "gen_text": " Alice and Bob swap balls. Bob now has the yellow ball.\nB: Alice and Claire swap balls. Claire now has the yellow ball.\nC: Claire and Bob swap balls. Bob now has the green ball.\nD: Alice and Bob swap balls again. Bob now has the blue ball.\nE: Alice and Claire swap balls again. Claire now has the blue ball.\nF: Claire and Bob swap balls again. Bob now has the green ball.\nG: Alice and Bob swap balls again. Bob now has the yellow ball.\nH: Alice and Claire swap balls again. Claire now has the yellow"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Catch-22, Bob gets Moby Dick, and Claire gets The",
+    "target": "(C)",
+    "predicted": "D: Bob has The Great Gatsby at the start of the semester. He trades",
+    "correct": false,
+    "gen_text": " Claire has Catch-22 at the start of the semester. She trades it with Bob for Moby Dick. So, she ends up with Moby Dick.\nB: Bob has Moby Dick at the start of the semester. He trades it with Claire for The Great Gatsby. So, he ends up with The Great Gatsby.\nC: Claire has The Great Gatsby at the start of the semester. She trades it with Bob for Moby Dick. So, she ends up with Moby Dick.\nD: Bob has The Great Gatsby at the start of the semester. He trades"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a black ball, Bob has a purple present, an",
+    "target": "(B)",
+    "predicted": "(C) blue present",
+    "correct": false,
+    "gen_text": " Claire has the blue present at the start of the event. When she and Alice swap gifts, Claire still has the blue present. Therefore, Claire does not have the black ball.\nB: Bob has the purple present at the start of the event. When he and Claire swap gifts, Bob still has the purple present. Therefore, Bob does not have the blue present.\nC: Alice has the black ball at the start of the event. When she and Bob swap gifts, Alice still has the black ball. Therefore, Alice does not have the purple pre"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a white present, Bob has a blue present, a",
+    "target": "(C)",
+    "predicted": "Therefore, at the end of the event, Bob has the white",
+    "correct": false,
+    "gen_text": " Alice and Claire swap their gifts. Alice gives Claire her pink ball and Claire gives Alice her white present. So, Alice now has a white present and Claire has a pink ball.\nB: Claire and Bob swap their gifts. Claire gives Bob her pink ball and Bob gives Claire his blue present. So, Claire now has a blue present and Bob has a pink ball.\nC: Bob and Alice swap their gifts. Bob gives Alice his blue present and Alice gives Bob her white present. So, Bob now has a white present and Alice has a blue pr"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Odyssey, and Claire ge",
+    "target": "(B)",
+    "predicted": "So, at the end of the semester, Claire has The Great Gatsby",
+    "correct": false,
+    "gen_text": " Alice gets Frankenstein, Bob gets The Odyssey, and Claire gets The Great Gatsby.\nB: Alice and Claire swap books, so Alice now has The Odyssey and Claire has The Great Gatsby.\nC: Alice and Bob swap books, so Alice now has The Great Gatsby and Bob has Frankenstein.\nD: Alice and Claire swap books again, so Alice now has Frankenstein and Claire has The Odyssey.\nE: None of the above.\n\nSo, at the end of the semester, Claire has The Great Gatsby."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing left midfielder, Bob is playing right midfielder, and C",
+    "target": "(B)",
+    "predicted": "(C) goalkeeper",
+    "correct": false,
+    "gen_text": " Bob and Alice trade positions. Bob is now playing left midfielder and Alice is playing right midfielder.\nB: Alice and Claire trade positions. Alice is now playing goalkeeper and Claire is playing right midfielder.\nC: Bob and Alice trade positions again. Bob is now playing goalkeeper and Alice is playing left midfielder.\nTherefore, at the end of the match, Claire is playing goalkeeper.\nSo, the correct answer is (C) goalkeeper."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a black ball, and Cla",
+    "target": "(C)",
+    "predicted": "So, at the end of the event, Claire has the purple present. Therefore, the correct answer is",
+    "correct": false,
+    "gen_text": " At the start of the event, Alice has a pink ball, Bob has a black ball, and Claire has a purple present.\nB: Bob and Claire swap their gifts. Bob gives Claire his black ball and Claire gives Bob her purple present.\nC: Alice and Claire swap their gifts. Alice gives Claire her pink ball and Claire gives Alice her purple present.\nD: Claire and Bob swap their gifts. Claire gives Bob her purple present and Bob gives Claire his black ball.\nE: None of the above.\nSo, at the end of the event, Claire has "
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Fellowship of the Ring, Bob gets Frankenstein",
+    "target": "(B)",
+    "predicted": "N: Bob has",
+    "correct": false,
+    "gen_text": " Alice starts with The Fellowship of the Ring.\nB: Bob starts with Frankenstein.\nC: Claire starts with The Great Gatsby.\nD: Alice and Bob swap books.\nE: Alice and Claire swap books.\nF: Bob and Claire swap books.\nG: Alice has The Fellowship of the Ring.\nH: Bob has Frankenstein.\nI: Claire has The Great Gatsby.\nJ: Alice and Bob swap books.\nK: Alice and Claire swap books.\nL: Bob and Claire swap books.\nM: Alice has The Fellowship of the Ring.\nN: Bob has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a black ball, Bob has a brown ball, and Claire has a blue ball.\nAs the game progresses, pai",
+    "target": "(A)",
+    "predicted": "C: At the start of the game, Alice has the black ball. After the first swap, she has the brown ball. After",
+    "correct": false,
+    "gen_text": " At the start of the game, Claire has the blue ball. After the first swap, she has the brown ball. After the second swap, she has the black ball. So, Claire has the black ball.\nB: At the start of the game, Bob has the brown ball. After the first swap, he has the blue ball. After the second swap, he has the black ball. After the third swap, he has the brown ball. So, Bob has the brown ball.\nC: At the start of the game, Alice has the black ball. After the first swap, she has the brown ball. After"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a brown ball, Bob has a blue ball, and Claire has a purple ball.\nAs the game progresses, pa",
+    "target": "(C)",
+    "predicted": "B: At the start of the game, Alice has a brown ball. Bob has a blue ball, and Claire has a purple ball. When Claire and Alice swap balls, Claire will have the brown ball and Alice will have the purple ball. So, at the end of the game, Alice will have the purple ball",
+    "correct": false,
+    "gen_text": " At the start of the game, Alice has a brown ball. Bob has a blue ball, and Claire has a purple ball. When Bob and Alice swap balls, Bob will have the brown ball and Alice will have the blue ball. So, at the end of the game, Alice will have the blue ball.\nB: At the start of the game, Alice has a brown ball. Bob has a blue ball, and Claire has a purple ball. When Claire and Alice swap balls, Claire will have the brown ball and Alice will have the purple ball. So, at the end of the game, Alice wil"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Ulysses, Bob gets Frankenstein, and Claire gets C",
+    "target": "(C)",
+    "predicted": "So, at the end of the semester, Alice has Frankenstein",
+    "correct": false,
+    "gen_text": " Alice starts with Ulysses. Bob gets Frankenstein. Claire gets Catch-22.\nB: Bob and Claire swap books. Bob gets Catch-22. Claire gets Frankenstein.\nC: Claire and Alice swap books. Claire gets Frankenstein. Alice gets Catch-22.\nD: Alice and Bob swap books. Alice gets Frankenstein. Bob gets Catch-22.\nE: None of the above.\n\nSo, at the end of the semester, Alice has Frankenstein."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Sam, Bob is dancing with Karl, and Claire is dancing with Helga.\nThroughou",
+    "target": "(B)",
+    "predicted": "(A) Sam",
+    "correct": false,
+    "gen_text": " Alice is dancing with Sam at the start of the song.\nB: Alice and Claire switch partners, so Alice is now dancing with Helga.\nC: Alice and Bob switch partners, so Alice is now dancing with Karl.\nD: Claire and Bob switch partners, so Claire is now dancing with Sam.\nE: Alice and Bob switch partners again, so Alice is now dancing with Sam.\nTherefore, the correct answer is (A) Sam."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a black ball, Bob has a brown ball, and Claire has a blue ball.\nAs the game progresses, pai",
+    "target": "(C)",
+    "predicted": "C: At the start of the game, Alice has the black ball. After the first swap, she has the brown ball. After",
+    "correct": false,
+    "gen_text": " At the start of the game, Claire has the blue ball. After the first swap, she has the brown ball. After the second swap, she has the black ball. So, Claire has the black ball.\nB: At the start of the game, Bob has the brown ball. After the first swap, he has the blue ball. After the second swap, he has the black ball. After the third swap, he has the brown ball. So, Bob has the brown ball.\nC: At the start of the game, Alice has the black ball. After the first swap, she has the brown ball. After"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing benchwarmer, and Claire is play",
+    "target": "(A)",
+    "predicted": "E: None of the above",
+    "correct": false,
+    "gen_text": " Alice is playing striker at the start of the match. She trades with Bob, so she is now playing benchwarmer. Bob is playing center midfielder. Claire is playing center midfielder.\nB: Alice trades with Bob, so she is now playing center midfielder. Bob is playing striker. Claire is playing benchwarmer.\nC: Alice trades with Claire, so she is now playing striker. Bob is playing center midfielder. Claire is playing benchwarmer.\nD: Claire trades with Bob, so she is now playing striker. Bob is playing "
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a yellow ball, Bob has a blue ball, and Claire has a pink ball.\nAs the game progresses, pai",
+    "target": "(B)",
+    "predicted": "(E) Alice and Bob swap balls",
+    "correct": false,
+    "gen_text": " Claire and Alice swap balls. Claire has the pink ball, so Alice has the pink ball.\nB: Alice and Bob swap balls. Alice has the pink ball, so Bob has the pink ball.\nC: Bob and Claire swap balls. Bob has the pink ball, so Claire has the pink ball.\nD: Claire and Bob swap balls. Claire has the pink ball, so Bob has the pink ball.\nE: Alice and Bob swap balls. Alice has the pink ball, so Bob has the pink ball.\nTherefore, the correct answer is (E) Alice and Bob swap balls."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Hound of the Baskervilles, Bob gets Frankenstein,",
+    "target": "(A)",
+    "predicted": "E: Bob and Claire",
+    "correct": false,
+    "gen_text": " Bob starts with Frankenstein.\nB: Bob and Claire swap books, so Bob ends up with Lolita.\nC: Alice and Claire swap books, so Alice ends up with Frankenstein.\nD: Bob and Claire swap books again, so Bob ends up with Hound of the Baskervilles.\nE: Bob and Claire swap books one last time, so Bob ends up with Lolita.\nE: Bob and Claire swap books one last time, so Bob ends up with Lolita.\nE: Bob and Claire swap books one last time, so Bob ends up with Lolita.\nE: Bob and Claire"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing left midfielder, Bob is playing right midfielder, and C",
+    "target": "(C)",
+    "predicted": "C: Bob is playing goalkeeper at the start of the match. When Bob and Alice trade positions, Bob becomes the left midfielder. When Alice and Claire trade positions, Alice becomes the goalkeeper. Therefore, Bob is playing goalkeeper at the",
+    "correct": false,
+    "gen_text": " Bob is playing left midfielder at the start of the match. When Bob and Alice trade positions, Bob becomes the right midfielder. Therefore, Bob is playing right midfielder at the end of the match.\nB: Bob is playing right midfielder at the start of the match. When Bob and Alice trade positions, Bob becomes the left midfielder. Therefore, Bob is playing left midfielder at the end of the match.\nC: Bob is playing goalkeeper at the start of the match. When Bob and Alice trade positions, Bob becomes t"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Lolita, Bob gets Catch-22, and Claire gets The Gr",
+    "target": "(C)",
+    "predicted": "M: Bob has two of the three",
+    "correct": false,
+    "gen_text": " Alice and Claire swap books.\nB: Bob and Alice swap books.\nC: Claire and Alice swap books.\nD: Bob has Lolita.\nE: Bob has Catch-22.\nF: Bob has The Great Gatsby.\nG: Bob has none of the three books.\nH: Bob has all of the three books.\nI: Bob has two of the three books.\nJ: Bob has one of the three books.\nK: Bob has none of the three books.\nL: Bob has all of the three books.\nM: Bob has two of the three"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Sam, Bob is dancing with Lola, and Claire is dancing with Karl.\nThroughout",
+    "target": "(A)",
+    "predicted": "E: All of the above",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Bob and Claire switch partners.\nC: Alice and Bob switch partners.\nD: None of the above.\nE: All of the above.\n\nLet's analyze the steps:\n\n1. Bob and Alice switch partners.\n2. Bob and Claire switch partners.\n3. Alice and Bob switch partners.\n\nTherefore, the correct answer is E: All of the above.\n\nIn the first step, Bob and Alice switch partners. In the second step, Bob and Claire switch partners. In the third step, Alice and Bob switch partners. Therefore"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing left midfielder, Bob is playing center midfielder, and ",
+    "target": "(B)",
+    "predicted": "B: Alice is playing left midfielder at the start of the match. Bob is playing center midfielder. Alice and Bob trade positions, so Alice",
+    "correct": false,
+    "gen_text": " Alice is playing left midfielder at the start of the match. Bob is playing center midfielder. Alice and Bob trade positions, so Alice is now playing center midfielder and Bob is playing left midfielder. Alice and Bob trade positions again, so Alice is now playing left midfielder and Bob is playing benchwarmer. Finally, Alice and Bob trade positions again, so Alice is now playing benchwarmer and Bob is playing center midfielder. Therefore, Claire is playing benchwarmer at the end of the match.\nB"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing left midfielder, and Claire ",
+    "target": "(C)",
+    "predicted": "(C) Bob is playing goalkeeper at the end of the match",
+    "correct": true,
+    "gen_text": " Claire is playing goalkeeper at the start of the match. She trades positions with Alice, so she is now playing fullback.\nB: Alice is playing goalkeeper at the start of the match. She trades positions with Bob, so she is now playing left midfielder.\nC: Bob is playing left midfielder at the start of the match. He trades positions with Claire, so he is now playing goalkeeper.\nD: None of the above.\nTherefore, the correct answer is (C) Bob is playing goalkeeper at the end of the match."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing left winger, Bob is playing fullback, and Claire is pla",
+    "target": "(B)",
+    "predicted": "(C) right winger",
+    "correct": false,
+    "gen_text": " Alice is playing left winger at the start of the match. She trades with Claire, so Claire is playing left winger.\nB: Bob is playing fullback at the start of the match. He trades with Alice, so Alice is playing fullback.\nC: Claire is playing right winger at the start of the match. She trades with Alice, so Alice is playing right winger.\nD: None of the above.\nSo, the correct answer is (C) right winger."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a red ball, Bob has a orange ball, and Claire has a green ball.\nAs the game progresses, pai",
+    "target": "(A)",
+    "predicted": "(C) green ball",
+    "correct": false,
+    "gen_text": " Alice and Bob swap balls. Alice now has an orange ball and Bob has a red ball.\nB: Bob and Claire swap balls. Bob now has a green ball and Claire has an orange ball.\nC: Alice and Bob swap balls again. Alice now has a green ball and Bob has a red ball.\nTherefore, Claire has the green ball at the end of the game.\nSo, the correct answer is (C) green ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a purple ball, Bob has a blue ball, and Claire has a black ball.\nAs the game progresses, pa",
+    "target": "(B)",
+    "predicted": "(A) purple ball",
+    "correct": false,
+    "gen_text": " Claire and Bob swap balls, so Bob now has the purple ball and Claire has the blue ball. Then, Bob and Alice swap balls, so Alice now has the blue ball and Bob has the black ball. Finally, Claire and Alice swap balls, so Alice now has the black ball and Claire has the purple ball. Therefore, Alice has the purple ball at the end of the game.\nSo, the correct answer is (A) purple ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a brown present,",
+    "target": "(B)",
+    "predicted": "So,",
+    "correct": false,
+    "gen_text": " Bob and Alice swap their gifts. Bob has the brown present and Alice has the yellow present. So, Bob now has the yellow present and Alice has the brown present.\nB: Claire and Alice swap their gifts. Claire has the blue present and Alice has the brown present. So, Claire now has the brown present and Alice has the blue present.\nC: Bob and Alice swap their gifts again. Bob has the yellow present and Alice has the blue present. So, Bob now has the blue present and Alice has the yellow present.\nTher"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a blue present, and C",
+    "target": "(A)",
+    "predicted": "(C) brown present",
+    "correct": false,
+    "gen_text": " At the start of the event, Alice has a pink ball. When she and Claire swap gifts, Alice still has the pink ball. Therefore, Alice cannot have the brown present.\nB: At the start of the event, Bob has a blue present. When he and Alice swap gifts, Bob still has the blue present. Therefore, Bob cannot have the brown present.\nC: At the start of the event, Claire has a brown present. When she and Alice swap gifts, Claire still has the brown present. Therefore, Claire cannot have the pink ball.\nTheref"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing cheerleader, Bob is playing right winger, and Claire is",
+    "target": "(C)",
+    "predicted": "(C) fullback",
+    "correct": true,
+    "gen_text": " Claire is playing cheerleader at the start of the match.\nB: Bob is playing right winger at the start of the match.\nC: Alice is playing fullback at the start of the match.\nA: Claire and Alice trade positions.\nB: Bob and Claire trade positions.\nC: Claire and Alice trade positions.\nAt the end of the match, Claire is playing fullback.\nTherefore, the correct answer is (C) fullback."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a brown ball, and Claire has a orange ball.\nAs the game progresses, pa",
+    "target": "(C)",
+    "predicted": "F: Alice has the pink ball at the end of the game",
+    "correct": false,
+    "gen_text": " Claire has the pink ball at the start of the game. She trades it with Alice, so she now has the brown ball.\nB: Alice has the brown ball at the start of the game. She trades it with Bob, so she now has the orange ball.\nC: Bob has the orange ball at the start of the game. He trades it with Claire, so he now has the pink ball.\nD: Claire has the brown ball at the end of the game.\nE: Bob has the orange ball at the end of the game.\nF: Alice has the pink ball at the end of the game"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Melissa, Bob is dancing with Karl, and Claire is dancing with Patrick.\nThr",
+    "target": "(B)",
+    "predicted": "(C) Alice",
+    "correct": false,
+    "gen_text": " Alice and Bob switch partners.\nB: Claire and Alice switch partners.\nC: Alice and Bob switch partners.\nAt the end of the dance, Claire is dancing with Patrick.\nTherefore, the correct answer is (C) Alice."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a yellow ball, Bob has a purple ball, and Claire has a blue ball.\nAs the game progresses, p",
+    "target": "(A)",
+    "predicted": "F: Alice and Bob swap balls again. Alice now has a purple ball and Bob has",
+    "correct": false,
+    "gen_text": " Alice and Claire swap balls. Alice now has a purple ball and Claire has a blue ball.\nB: Bob and Claire swap balls. Bob now has a blue ball and Claire has a purple ball.\nC: Alice and Bob swap balls. Alice now has a purple ball and Bob has a blue ball.\nD: Alice and Claire swap balls again. Alice now has a blue ball and Claire has a purple ball.\nE: Bob and Claire swap balls again. Bob now has a blue ball and Claire has a purple ball.\nF: Alice and Bob swap balls again. Alice now has a purple ball a"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets Moby Dick, and Claire gets",
+    "target": "(C)",
+    "predicted": "(C) The Fellowship of the Ring",
+    "correct": true,
+    "gen_text": " Alice starts with Frankenstein.\nB: Bob starts with Moby Dick.\nC: Claire starts with The Fellowship of the Ring.\nA: Alice and Bob swap books, so Alice now has Moby Dick and Bob has Frankenstein.\nB: Claire and Alice swap books, so Claire now has Frankenstein and Alice has The Fellowship of the Ring.\nC: Bob and Claire swap books, so Bob now has The Fellowship of the Ring and Claire has Moby Dick.\nAt the end of the semester, Alice has The Fellowship of the Ring.\nTherefore, the correct answer is (C)"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a black ball, and Cla",
+    "target": "(B)",
+    "predicted": "B: Bob starts with a black ball. Bob and Claire swap their gifts, so Bob now has a purple present and Claire has a black ball. Alice and Claire swap their gifts, so Alice now has a black ball and Claire has",
+    "correct": false,
+    "gen_text": " Alice starts with a pink ball. Bob and Claire swap their gifts, so Bob now has a purple present and Claire has a black ball. Alice and Claire swap their gifts, so Alice now has a black ball and Claire has a pink ball. Finally, Claire and Bob swap their gifts, so Claire now has a pink ball and Bob has a purple present. Therefore, Alice has the pink ball.\nB: Bob starts with a black ball. Bob and Claire swap their gifts, so Bob now has a purple present and Claire has a black ball. Alice and Claire"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a yellow present, and",
+    "target": "(A)",
+    "predicted": "O: Bob has",
+    "correct": false,
+    "gen_text": " Bob has the yellow present.\nB: Bob has the yellow present.\nC: Bob has the orange ball.\nD: Bob has the pink ball.\nE: Bob has the yellow present.\nF: Bob has the orange ball.\nG: Bob has the pink ball.\nH: Bob has the yellow present.\nI: Bob has the orange ball.\nJ: Bob has the pink ball.\nK: Bob has the yellow present.\nL: Bob has the orange ball.\nM: Bob has the pink ball.\nN: Bob has the yellow present.\nO: Bob has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a black ball, Bob has a orange ball, and C",
+    "target": "(A)",
+    "predicted": "(C) white present",
+    "correct": false,
+    "gen_text": " Claire has the white present.\nB: Bob has the orange ball.\nC: Alice has the black ball.\nD: None of the above.\nSo, the correct answer is (C) white present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Odyssey, Bob gets The Fellowship of the Ring,",
+    "target": "(C)",
+    "predicted": "I:",
+    "correct": false,
+    "gen_text": " Bob starts with The Fellowship of the Ring.\nB: Bob and Alice swap books, so Bob ends up with The Odyssey.\nC: Claire and Bob swap books, so Bob ends up with Hound of the Baskervilles.\nD: Alice and Bob swap books, so Bob ends up with The Fellowship of the Ring.\nE: Alice and Claire swap books, so Bob ends up with The Odyssey.\nF: Bob ends up with The Fellowship of the Ring.\nG: Bob ends up with Hound of the Baskervilles.\nH: Bob ends up with The Odyssey.\nI:"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a brown ball, and Claire has a orange ball.\nAs the game progresses, pa",
+    "target": "(A)",
+    "predicted": "(B) brown ball",
+    "correct": false,
+    "gen_text": " Claire and Alice swap balls. Claire has the orange ball, so she gives it to Alice. Alice now has the orange ball.\nB: Alice and Bob swap balls. Alice gives Bob the orange ball, so Bob now has the orange ball.\nC: Bob and Claire swap balls. Bob gives Claire the brown ball, so Claire now has the brown ball.\nAt the end of the game, Bob has the brown ball. Therefore, the correct answer is (B) brown ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Odyssey, Bob gets Lolita, and Claire gets The",
+    "target": "(A)",
+    "predicted": "(A) The Odyssey",
+    "correct": true,
+    "gen_text": " Alice gets The Odyssey at the start of the semester.\nB: Bob gets Lolita at the start of the semester.\nC: Claire gets The Great Gatsby at the start of the semester.\nA: Bob and Alice swap books.\nB: Alice and Claire swap books.\nC: Bob and Alice swap books.\nAt the end of the semester, Alice has The Odyssey.\nTherefore, the correct answer is (A) The Odyssey."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Ophelia, and Claire is dancing with Sam.\nThroug",
+    "target": "(B)",
+    "predicted": "N: Claire is dancing with Hel",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Claire and Bob switch partners.\nC: Claire and Alice switch partners.\nD: Claire is dancing with Helga.\nE: Claire is dancing with Ophelia.\nF: Claire is dancing with Sam.\nG: Claire is dancing with Alice.\nH: Claire is dancing with Bob.\nI: Claire is dancing with Helga.\nJ: Claire is dancing with Ophelia.\nK: Claire is dancing with Sam.\nL: Claire is dancing with Alice.\nM: Claire is dancing with Bob.\nN: Claire is dancing with Hel"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing center midfielder, Bob is playing right midfielder, and",
+    "target": "(C)",
+    "predicted": "C",
+    "correct": false,
+    "gen_text": " Claire is playing goalkeeper at the end of the match.\nB: Bob is playing right midfielder at the end of the match.\nC: Alice is playing center midfielder at the end of the match.\nD: None of the above.\nCorrect answer: C. Alice is playing center midfielder at the end of the match.\nExplanation: Claire is playing goalkeeper at the end of the match, Bob is playing right midfielder at the end of the match, and Alice is playing center midfielder at the end of the match.\nTherefore, the correct answer is "
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing left winger, Bob is playing fullback, and Claire is pla",
+    "target": "(C)",
+    "predicted": "C: Claire is playing right winger at the start of the match. She trades",
+    "correct": false,
+    "gen_text": " Alice is playing left winger at the start of the match. She trades positions with Claire, so she is now playing right winger. Bob is playing fullback. Since Alice is now playing right winger, Bob must be playing left winger. Therefore, option A is correct.\nB: Bob is playing fullback at the start of the match. He trades positions with Alice, so he is now playing left winger. Claire is playing right winger. Since Bob is now playing left winger, Claire must be playing fullback. Therefore, option B"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing center midfielder, Bob is playing left midfielder, and ",
+    "target": "(B)",
+    "predicted": "I hope",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing center midfielder, Bob is playing left midfielder, and Claire is playing left winger.\nB: Alice and Claire trade positions, so Alice is now playing left midfielder and Claire is now playing center midfielder.\nC: Claire and Bob trade positions, so Claire is now playing left midfielder and Bob is now playing center midfielder.\nD: Bob and Alice trade positions, so Bob is now playing left winger and Alice is now playing left midfielder.\nE: None of the abov"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Patrick, Bob is dancing with Karl, and Claire is dancing with Izzi.\nThroug",
+    "target": "(B)",
+    "predicted": "So, the",
+    "correct": false,
+    "gen_text": " Bob and Claire switch partners.\nB: Claire and Alice switch partners.\nC: Claire and Bob switch partners.\nD: Alice is dancing with Patrick.\nE: Alice is dancing with Karl.\nF: Alice is dancing with Izzi.\nG: Alice is dancing with none of the above.\nH: Alice is dancing with all of the above.\n\nLet's analyze the steps:\n\n1. Bob and Claire switch partners.\n2. Claire and Alice switch partners.\n3. Claire and Bob switch partners.\n\nTherefore, Alice is dancing with Patrick.\n\nSo, the"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a orange ball, and Claire has a white ball.\nAs the game progresses, pa",
+    "target": "(C)",
+    "predicted": "B: At the start of the game, Bob has the orange ball. Bob and Claire swap balls, so Bob now has the white ball and Claire has the orange ball. Then",
+    "correct": false,
+    "gen_text": " At the start of the game, Alice has the pink ball. Bob and Claire swap balls, so Bob now has the pink ball and Claire has the orange ball. Then, Claire and Alice swap balls, so Claire now has the pink ball and Alice has the orange ball. Finally, Alice and Bob swap balls, so Alice now has the orange ball and Bob has the white ball. Therefore, Alice has the orange ball at the end of the game.\nB: At the start of the game, Bob has the orange ball. Bob and Claire swap balls, so Bob now has the white"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Catch-22, Bob gets Moby Dick, and Claire gets The",
+    "target": "(B)",
+    "predicted": "N",
+    "correct": false,
+    "gen_text": " Alice starts with Catch-22.\nB: Bob starts with Moby Dick.\nC: Claire starts with The Fellowship of the Ring.\nD: Alice and Bob swap books.\nE: Claire and Bob swap books.\nF: Alice and Claire swap books.\nG: Bob and Claire swap books.\nH: Alice has Catch-22.\nI: Bob has Moby Dick.\nJ: Claire has The Fellowship of the Ring.\nK: Alice has The Fellowship of the Ring.\nL: Bob has Moby Dick.\nM: Claire has Catch-22.\nN"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing left midfielder, and Claire ",
+    "target": "(B)",
+    "predicted": "(A) goalkeeper",
+    "correct": false,
+    "gen_text": " Alice is playing goalkeeper at the start of the match. Bob and Claire trade positions, so Bob is now playing goalkeeper and Claire is now playing striker. Bob and Alice trade positions, so Bob is now playing striker and Alice is now playing goalkeeper. Claire and Alice trade positions, so Claire is now playing goalkeeper and Alice is now playing striker. Therefore, Alice is playing goalkeeper at the end of the match.\nTherefore, the correct answer is (A) goalkeeper."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Odyssey, and Claire ge",
+    "target": "(B)",
+    "predicted": "(C) Ulysses",
+    "correct": false,
+    "gen_text": " Claire has Frankenstein at the start of the semester. She trades it with Alice, so she ends up with Ulysses.\nB: Bob has The Odyssey at the start of the semester. He trades it with Claire, so he ends up with Frankenstein.\nC: Alice has Ulysses at the start of the semester. She trades it with Bob, so she ends up with The Odyssey.\nD: None of the above.\nTherefore, the correct answer is (C) Ulysses."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a black ball, Bob has a green present, and",
+    "target": "(A)",
+    "predicted": "(D) Alice and Claire swap their gifts",
+    "correct": false,
+    "gen_text": " Alice starts with a black ball. Bob starts with a green present. Claire starts with a brown present.\nB: Alice and Bob swap their gifts. Alice now has a green present and Bob has a black ball.\nC: Claire and Bob swap their gifts. Claire now has a black ball and Bob has a brown present.\nD: Alice and Claire swap their gifts. Alice now has a brown present and Claire has a black ball.\nE: None of the above.\nSo, the correct answer is (D) Alice and Claire swap their gifts. Alice now has a brown present "
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a green ball, Bob has a black ball, and Claire has a blue ball.\nAs the game progresses, pai",
+    "target": "(C)",
+    "predicted": "(B) black ball",
+    "correct": false,
+    "gen_text": " Bob starts with a black ball, so he can't have the green ball.\nB: Claire starts with a blue ball, so she can't have the black ball.\nC: Alice starts with a green ball, so she can't have the blue ball.\nTherefore, Bob has the black ball.\nSo, the correct answer is (B) black ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing center midfielder, Bob is playing benchwarmer, and Clai",
+    "target": "(C)",
+    "predicted": "D: Alice is playing fullback at the start of the match. She trades positions with Bob, so she",
+    "correct": false,
+    "gen_text": " Alice is playing center midfielder at the start of the match. She trades positions with Claire, so she is now playing fullback. Bob is playing benchwarmer.\nB: Alice is playing fullback at the start of the match. She trades positions with Bob, so she is now playing center midfielder. Bob is playing benchwarmer.\nC: Alice is playing center midfielder at the start of the match. She trades positions with Bob, so she is now playing fullback. Bob is playing benchwarmer.\nD: Alice is playing fullback at"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing fullback, Bob is playing goalkeeper, and Claire is play",
+    "target": "(B)",
+    "predicted": "(A) fullback",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing fullback.\nB: Bob is playing goalkeeper.\nC: Claire is playing left midfielder.\nA: Claire and Alice trade positions.\nB: Bob and Claire trade positions.\nC: Alice and Claire trade positions.\nA: Alice is playing fullback again.\nB: Bob is playing goalkeeper again.\nC: Claire is playing left midfielder again.\nTherefore, Alice is playing fullback at the end of the match.\nSo, the correct answer is (A) fullback."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing left midfielder, and Clair",
+    "target": "(B)",
+    "predicted": "(E) Alice is playing center midfielder",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing right winger.\nB: Claire and Alice trade positions, so Alice is now playing left midfielder.\nC: Bob and Alice trade positions, so Alice is now playing center midfielder.\nD: Claire and Bob trade positions, so Alice is now playing right winger.\nE: Alice is playing center midfielder.\nTherefore, the correct answer is (E) Alice is playing center midfielder."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a white present,",
+    "target": "(B)",
+    "predicted": "(A)",
+    "correct": false,
+    "gen_text": " Alice and Bob swap their gifts. Alice now has a white present and Bob has a yellow present.\nB: Bob and Claire swap their gifts. Bob now has a purple present and Claire has a white present.\nC: Bob and Alice swap their gifts. Bob now has a yellow present and Alice has a purple present.\nTherefore, at the end of the event, Bob has the yellow present.\nSo, the correct answer is (A)."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Ophelia, Bob is dancing with Rodrigo, and Claire is dancing with Karl.\nThr",
+    "target": "(C)",
+    "predicted": "(A) Ophelia",
+    "correct": false,
+    "gen_text": " Bob and Claire switch partners.\nB: Alice and Bob switch partners.\nC: Bob and Claire switch partners.\nAt the end of the dance, Alice is dancing with Ophelia.\nTherefore, the correct answer is (A) Ophelia."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Fellowship of the Ring, Bob gets Catch-22, an",
+    "target": "(A)",
+    "predicted": "(C) Mob",
+    "correct": false,
+    "gen_text": " At the start of the semester, Alice gets The Fellowship of the Ring.\nB: Bob gets Catch-22.\nC: Claire gets Moby Dick.\nA: Bob and Alice swap books. Bob gets Moby Dick and Alice gets Catch-22.\nB: Alice and Claire swap books. Alice gets Moby Dick and Claire gets Catch-22.\nC: Bob and Claire swap books. Bob gets Catch-22 and Claire gets The Fellowship of the Ring.\nAt the end of the semester, Claire has Moby Dick.\nTherefore, the correct answer is (C) Mob"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Fellowship of the Ring, Bob gets The Odyssey,",
+    "target": "(B)",
+    "predicted": "Alice gets The Odyssey",
+    "correct": false,
+    "gen_text": " Alice gets The Fellowship of the Ring, Bob gets The Odyssey, and Claire gets The Great Gatsby.\nB: Alice and Claire swap books.\nC: Alice and Bob swap books.\nD: Claire and Alice swap books.\nE: None of the above.\n\nLet's analyze each step:\nA: Alice gets The Fellowship of the Ring, Bob gets The Odyssey, and Claire gets The Great Gatsby.\nAlice gets The Fellowship of the Ring, Bob gets The Odyssey, and Claire gets The Great Gatsby.\nB: Alice and Claire swap books.\nAlice gets The Odyssey"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a green present, Bob has a blue present, a",
+    "target": "(C)",
+    "predicted": "(C) brown present",
+    "correct": true,
+    "gen_text": " Claire and Alice swap their gifts. Claire gives Alice her brown present and Alice gives Claire her green present. So, Claire now has a green present.\nB: Claire and Bob swap their gifts. Claire gives Bob her brown present and Bob gives Claire his blue present. So, Claire now has a blue present.\nC: Alice and Claire swap their gifts. Alice gives Claire her green present and Claire gives Alice her brown present. So, Claire now has a brown present.\nTherefore, at the end of the event, Claire has the "
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Pearl, and Claire gets",
+    "target": "(C)",
+    "predicted": "(C) The Odyssey",
+    "correct": true,
+    "gen_text": " Alice starts with Frankenstein.\nB: Bob starts with The Pearl.\nC: Claire starts with The Odyssey.\nA: Bob and Alice swap books, so Alice now has The Pearl.\nB: Bob and Claire swap books, so Bob now has The Odyssey.\nC: Bob and Alice swap books again, so Alice now has The Odyssey.\nTherefore, Alice has The Odyssey at the end of the semester.\nSo, the correct answer is (C) The Odyssey."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a green ball, and Claire has a white ball.\nAs the game progresses, pai",
+    "target": "(C)",
+    "predicted": "(C) white ball",
+    "correct": true,
+    "gen_text": " Claire has the pink ball at the start of the game. She trades it with Alice, so she ends up with the green ball.\nB: Alice has the green ball at the start of the game. She trades it with Bob, so she ends up with the white ball.\nC: Bob has the white ball at the start of the game. He trades it with Claire, so he ends up with the pink ball.\nTherefore, Claire has the white ball at the end of the game.\nSo, the correct answer is (C) white ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Sam, Bob is dancing with Helga, and Claire is dancing with Karl.\nThroughou",
+    "target": "(B)",
+    "predicted": "Based on the steps, we can see that Alice is dancing with",
+    "correct": false,
+    "gen_text": " Claire and Alice switch partners.\nB: Bob and Alice switch partners.\nC: Claire and Bob switch partners.\nD: Alice is dancing with Sam.\nE: Alice is dancing with Helga.\nF: Alice is dancing with Karl.\nG: Alice is dancing with none of the above.\nH: Alice is dancing with all of the above.\n\nLet's analyze the steps:\n\n1. Claire and Alice switch partners.\n2. Bob and Alice switch partners.\n3. Claire and Bob switch partners.\n\nBased on the steps, we can see that Alice is dancing with"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Jamie, Bob is dancing with Patrick, and Claire is dancing with Melissa.\nTh",
+    "target": "(A)",
+    "predicted": "(E) All of the above",
+    "correct": false,
+    "gen_text": " Claire and Bob switch partners.\nB: Bob and Alice switch partners.\nC: Alice and Claire switch partners.\nD: None of the above.\nE: All of the above.\n\nLet's analyze the steps:\n\n1. Claire and Bob switch partners.\n2. Bob and Alice switch partners.\n3. Alice and Claire switch partners.\n\nTherefore, the correct answer is (E) All of the above.\n\nIn the first step, Claire and Bob switch partners. In the second step, Bob and Alice switch partners. In the third step, Alice and Claire switch partners"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a white present, Bob has a blue present, a",
+    "target": "(C)",
+    "predicted": "(C) yellow present",
+    "correct": true,
+    "gen_text": " Alice and Bob swap their gifts. Alice now has a blue present and Bob has a white present.\nB: Claire and Alice swap their gifts. Alice now has a yellow present and Claire has a blue present.\nC: Bob and Alice swap their gifts. Bob now has a yellow present and Alice has a blue present.\nTherefore, at the end of the event, Bob has the yellow present.\nSo, the correct answer is (C) yellow present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a orange ball, Bob has a white ball, and Claire has a blue ball.\nAs the game progresses, pa",
+    "target": "(A)",
+    "predicted": "(B) white ball",
+    "correct": false,
+    "gen_text": " Alice and Bob swap balls. Alice now has the white ball and Bob has the orange ball.\nB: Bob and Claire swap balls. Bob now has the blue ball and Claire has the white ball.\nC: Alice and Bob swap balls again. Alice now has the blue ball and Bob has the white ball.\nSo, at the end of the game, Claire has the white ball.\nTherefore, the correct answer is (B) white ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Sam, and Claire is dancing with Jamie.\nThrougho",
+    "target": "(C)",
+    "predicted": "(C) Jamie",
+    "correct": true,
+    "gen_text": " Bob and Alice switch partners. Bob is now dancing with Helga.\nB: Bob and Claire switch partners. Bob is now dancing with Jamie.\nC: Alice and Claire switch partners. Alice is now dancing with Jamie.\nAt the end of the dance, Bob is dancing with Jamie. Therefore, the correct answer is (C) Jamie."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a orange ball, Bob has a white ball, and Claire has a purple ball.\nAs the game progresses, ",
+    "target": "(A)",
+    "predicted": "(A)",
+    "correct": true,
+    "gen_text": " At the start of the game, Alice has an orange ball, Bob has a white ball, and Claire has a purple ball.\nB: Bob and Claire swap balls, so Bob now has the purple ball and Claire has the white ball.\nC: Alice and Bob swap balls, so Alice now has the white ball and Bob has the orange ball.\nD: Claire and Bob swap balls again, so Claire now has the orange ball and Bob has the purple ball.\nE: At the end of the game, Claire has the orange ball.\nTherefore, the correct answer is (A)."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a orange ball, Bob has a purple present, a",
+    "target": "(B)",
+    "predicted": "(C) blue present",
+    "correct": false,
+    "gen_text": " Alice starts with an orange ball. She then swaps with Claire, who has a blue present. So, Alice ends up with a blue present.\nB: Bob starts with a purple present. He then swaps with Alice, who has an orange ball. So, Bob ends up with an orange ball.\nC: Claire starts with a blue present. She then swaps with Bob, who has a purple present. So, Claire ends up with a purple present.\nTherefore, the correct answer is (C) blue present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a blue ball, Bob has a white ball, and Claire has a red ball.\nAs the game progresses, pairs",
+    "target": "(C)",
+    "predicted": "(A) blue ball",
+    "correct": false,
+    "gen_text": " Claire and Bob swap balls. Claire has the red ball and Bob has the blue ball.\nB: Alice and Bob swap balls. Alice has the blue ball and Bob has the white ball.\nC: Claire and Bob swap balls again. Claire has the white ball and Bob has the red ball.\nSo, at the end of the game, Alice has the blue ball.\nTherefore, the correct answer is (A) blue ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a green present,",
+    "target": "(A)",
+    "predicted": "(D) Alice and Bob swap their gifts",
+    "correct": false,
+    "gen_text": " At the start of the event, Alice has a yellow present. Bob has a green present, and Claire has a purple present.\nB: Bob and Alice swap their gifts. Bob now has a purple present, and Alice now has a green present.\nC: Claire and Alice swap their gifts. Claire now has a yellow present, and Alice now has a purple present.\nD: Alice and Bob swap their gifts. Alice now has a green present, and Bob now has a yellow present.\nE: None of the above.\nSo, the correct answer is (D) Alice and Bob swap their gi"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets Catch-22, and Claire gets ",
+    "target": "(A)",
+    "predicted": "(A) Frankenstein",
+    "correct": true,
+    "gen_text": " Alice gets Frankenstein, Bob gets Catch-22, and Claire gets Ulysses.\nB: Bob and Alice swap books, so Bob now has Frankenstein and Alice has Catch-22.\nC: Alice and Claire swap books, so Alice now has Catch-22 and Claire has Frankenstein.\nD: Claire and Bob swap books, so Claire now has Frankenstein and Bob has Catch-22.\nE: None of the above.\n\nSo, at the end of the semester, Claire has Frankenstein. Therefore, the correct answer is (A) Frankenstein."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right midfielder, Bob is playing goalkeeper, and Claire",
+    "target": "(B)",
+    "predicted": "(B)",
+    "correct": true,
+    "gen_text": " At the start of the match, Alice is playing right midfielder.\nB: Bob is playing goalkeeper.\nC: Claire is playing left winger.\nA: Claire and Alice trade positions. Now, Alice is playing left winger and Claire is playing right midfielder.\nB: Bob and Claire trade positions. Now, Bob is playing left winger and Claire is playing goalkeeper.\nC: Alice and Claire trade positions again. Now, Alice is playing goalkeeper and Claire is playing right midfielder.\nD: At the end of the match, Alice is playing "
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Odyssey, Bob gets Frankenstein, and Claire ge",
+    "target": "(B)",
+    "predicted": "S: Bob has Frankenstein",
+    "correct": false,
+    "gen_text": " Alice gets The Odyssey\nB: Bob gets Frankenstein\nC: Claire gets The Pearl\nD: Bob and Alice swap books\nE: Alice and Claire swap books\nF: Bob and Alice swap books\nG: Claire has The Pearl\nH: Bob has Frankenstein\nI: Alice has The Odyssey\nJ: Claire has The Pearl\nK: Bob has Frankenstein\nL: Alice has The Odyssey\nM: Bob has Frankenstein\nN: Claire has The Pearl\nO: Alice has The Odyssey\nP: Bob has Frankenstein\nQ: Claire has The Pearl\nR: Alice has The Odyssey\nS: Bob has Frankenstein\n"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a green present, Bob has a black ball, and",
+    "target": "(B)",
+    "predicted": "(B)",
+    "correct": true,
+    "gen_text": " Alice and Claire swap their gifts. Alice gives Claire her blue present, and Claire gives Alice her green present. So, at the end of the event, Alice has the green present.\nB: Claire and Bob swap their gifts. Claire gives Bob her blue present, and Bob gives Claire his black ball. So, at the end of the event, Claire has the blue present.\nC: Alice and Bob swap their gifts. Alice gives Bob her green present, and Bob gives Alice his black ball. So, at the end of the event, Alice has the black ball.\n"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a black ball, Bob has a purple present, an",
+    "target": "(C)",
+    "predicted": "C: Alice and Bob swap their gifts. Alice gives Bob her black ball, and Bob gives Alice his purple present. So, at the end of the event, Alice has the purple present",
+    "correct": false,
+    "gen_text": " Claire and Alice swap their gifts. Claire gives Alice her blue present, and Alice gives Claire her black ball. So, at the end of the event, Claire has the blue present and Alice has the black ball.\nB: Bob and Claire swap their gifts. Bob gives Claire his purple present, and Claire gives Bob her blue present. So, at the end of the event, Bob has the purple present and Claire has the blue present.\nC: Alice and Bob swap their gifts. Alice gives Bob her black ball, and Bob gives Alice his purple pr"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a black ball, Bob has a purple present, an",
+    "target": "(A)",
+    "predicted": "(B) Bob ends up with the blue present",
+    "correct": false,
+    "gen_text": " Alice starts with a black ball.\nB: Bob starts with a purple present.\nC: Claire starts with a blue present.\nA: Claire and Alice swap their gifts.\nB: Bob and Claire swap their gifts.\nC: Alice and Bob swap their gifts.\nA: Alice ends up with the purple present.\nB: Bob ends up with the blue present.\nC: Claire ends up with the black ball.\nTherefore, the correct answer is (B) Bob ends up with the blue present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a green ball, Bob has a black ball, and Claire has a purple ball.\nAs the game progresses, p",
+    "target": "(A)",
+    "predicted": "C: Claire starts with a",
+    "correct": false,
+    "gen_text": " Alice starts with a green ball. Bob and Alice swap balls, so Alice now has a black ball. Claire and Alice swap balls, so Alice now has a purple ball. Finally, Bob and Alice swap balls, so Alice now has a green ball. Therefore, Alice has the green ball.\nB: Bob starts with a black ball. Alice and Bob swap balls, so Alice now has a black ball. Claire and Alice swap balls, so Alice now has a purple ball. Finally, Bob and Alice swap balls, so Alice now has a black ball. Therefore, Alice has the blac"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing left midfielder, and Claire ",
+    "target": "(A)",
+    "predicted": "(E) Bob is playing goalkeeper at the end of the match",
+    "correct": false,
+    "gen_text": " Bob is playing goalkeeper at the start of the match.\nB: Bob and Claire trade positions, so Bob is now playing striker and Claire is playing left midfielder.\nC: Bob and Alice trade positions, so Bob is now playing striker and Alice is playing goalkeeper.\nD: Claire and Alice trade positions, so Claire is now playing goalkeeper and Alice is playing striker.\nE: Bob is playing goalkeeper at the end of the match.\nTherefore, the correct answer is (E) Bob is playing goalkeeper at the end of the match."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Patrick, Bob is dancing with Izzi, and Claire is dancing with Karl.\nThroug",
+    "target": "(C)",
+    "predicted": "Based on the steps, we can see that Alice is dancing with",
+    "correct": false,
+    "gen_text": " Claire and Bob switch partners.\nB: Alice and Bob switch partners.\nC: Bob and Claire switch partners.\nD: Alice is dancing with Patrick.\nE: Alice is dancing with Izzi.\nF: Alice is dancing with Karl.\nG: Alice is dancing with none of the above.\nH: Alice is dancing with all of the above.\n\nLet's analyze the steps:\n\n1. Claire and Bob switch partners.\n2. Alice and Bob switch partners.\n3. Bob and Claire switch partners.\n\nBased on the steps, we can see that Alice is dancing with"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a orange ball, Bob has a red ball, and Claire has a black ball.\nAs the game progresses, pai",
+    "target": "(B)",
+    "predicted": "(B) red ball",
+    "correct": true,
+    "gen_text": " Alice and Bob swap balls. Alice now has a red ball and Bob has an orange ball.\nB: Claire and Bob swap balls. Claire now has an orange ball and Bob has a black ball.\nC: Alice and Claire swap balls. Alice now has a black ball and Claire has a red ball.\nTherefore, at the end of the game, Claire has the red ball.\nSo, the correct answer is (B) red ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Catch-22, Bob gets Lolita, and Claire gets Hound ",
+    "target": "(A)",
+    "predicted": "O: Alice has H",
+    "correct": false,
+    "gen_text": " Bob gets Lolita\nB: Bob and Alice swap books\nC: Bob and Claire swap books\nD: Alice and Claire swap books\nE: Alice has Lolita\nF: Alice has Hound of the Baskervilles\nG: Alice has Catch-22\nH: Alice has Lolita\nI: Alice has Hound of the Baskervilles\nJ: Alice has Catch-22\nK: Alice has Lolita\nL: Alice has Hound of the Baskervilles\nM: Alice has Catch-22\nN: Alice has Lolita\nO: Alice has H"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing left midfielder, Bob is playing goalkeeper, and Claire ",
+    "target": "(B)",
+    "predicted": "(A) left midfielder",
+    "correct": false,
+    "gen_text": " Claire and Bob trade positions, so Bob is now playing right winger.\nB: Claire and Alice trade positions, so Alice is now playing goalkeeper.\nC: Alice and Bob trade positions, so Bob is now playing left midfielder.\nTherefore, Bob is playing left midfielder at the end of the match.\nSo, the correct answer is (A) left midfielder."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Melissa, Bob is dancing with Sam, and Claire is dancing with Karl.\nThrough",
+    "target": "(A)",
+    "predicted": "(A) Melissa",
+    "correct": true,
+    "gen_text": " Bob and Alice switch partners.\nB: Claire and Alice switch partners.\nC: Bob and Alice switch partners.\nAt the end of the dance, Alice is dancing with Melissa.\nTherefore, the correct answer is (A) Melissa."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a red ball, and Claire has a green ball.\nAs the game progresses, pairs",
+    "target": "(A)",
+    "predicted": "(B) red ball",
+    "correct": false,
+    "gen_text": " Claire and Bob swap balls. Claire has the green ball and Bob has the pink ball.\nB: Alice and Claire swap balls. Alice has the pink ball and Claire has the green ball.\nC: Claire and Bob swap balls again. Claire has the green ball and Bob has the red ball.\nTherefore, Bob has the red ball at the end of the game.\nSo, the correct answer is (B) red ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right midfielder, Bob is playing goalkeeper, and Claire",
+    "target": "(C)",
+    "predicted": "C: Claire is playing left winger at the start of the match. When she trades positions with Alice, she becomes the right midfielder. When she trades positions with Bob, she becomes the goalkeeper. So, Claire is playing left winger at",
+    "correct": false,
+    "gen_text": " Claire is playing right midfielder at the start of the match. When she trades positions with Alice, she becomes the goalkeeper. So, Claire is not playing right midfielder at the end of the match.\nB: Claire is playing goalkeeper at the start of the match. When she trades positions with Bob, she becomes the left winger. So, Claire is not playing goalkeeper at the end of the match.\nC: Claire is playing left winger at the start of the match. When she trades positions with Alice, she becomes the rig"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing center midfielder, Bob is playing right midfielder, and",
+    "target": "(C)",
+    "predicted": "C: Claire is playing right winger at the start of the match. When she trades positions",
+    "correct": false,
+    "gen_text": " Claire is playing center midfielder at the start of the match. When she trades positions with Alice, she becomes the right midfielder. When Alice trades positions with Bob, she becomes the right midfielder again. Therefore, Claire is playing right midfielder at the end of the match.\nB: Claire is playing right midfielder at the start of the match. When she trades positions with Alice, she becomes the center midfielder. When Alice trades positions with Bob, she becomes the right midfielder again."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Lolita, Bob gets The Great Gatsby, and Claire get",
+    "target": "(A)",
+    "predicted": "(A) Lolita",
+    "correct": true,
+    "gen_text": " At the start of the semester, Alice gets Lolita.\nB: Bob gets The Great Gatsby.\nC: Claire gets The Odyssey.\nA: Claire and Alice swap books.\nB: Bob and Alice swap books.\nC: Claire and Alice swap books.\nAt the end of the semester, Alice has Lolita.\nTherefore, the answer is (A) Lolita."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a white present,",
+    "target": "(C)",
+    "predicted": "(B) Bob has a white present",
+    "correct": false,
+    "gen_text": " Alice starts with a yellow present. She swaps with Bob, who has a white present. So, Alice ends up with a white present.\nB: Bob starts with a white present. He swaps with Claire, who has a purple present. So, Bob ends up with a purple present.\nC: Claire starts with a purple present. She swaps with Alice, who has a yellow present. So, Claire ends up with a yellow present.\nTherefore, the correct answer is (B) Bob has a white present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing fullback, and Claire is play",
+    "target": "(A)",
+    "predicted": "B: Claire is playing goalkeeper at the start of the match. She trades positions with Bob, so she is now playing fullback. Bob trades positions with Alice, so he is now playing goalkeeper. Alice trades positions with Bob, so she is now playing fullback. Bob",
+    "correct": false,
+    "gen_text": " Claire is playing goalkeeper at the start of the match. She trades positions with Bob, so she is now playing fullback. Bob trades positions with Alice, so he is now playing goalkeeper. Alice trades positions with Bob, so she is now playing fullback. Bob trades positions with Claire, so he is now playing goalkeeper. Claire is still playing fullback.\nB: Claire is playing goalkeeper at the start of the match. She trades positions with Bob, so she is now playing fullback. Bob trades positions with "
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Ulysses, Bob gets Frankenstein, and Claire gets C",
+    "target": "(B)",
+    "predicted": "K: Alice trades with Bob and",
+    "correct": false,
+    "gen_text": " Bob starts with Frankenstein.\nB: Claire trades with Bob and gets Frankenstein.\nC: Claire trades with Alice and gets Catch-22.\nD: Alice trades with Bob and gets Catch-22.\nE: Bob trades with Alice and gets Ulysses.\nF: Bob trades with Claire and gets Ulysses.\nG: Alice trades with Claire and gets Frankenstein.\nH: Alice trades with Bob and gets Frankenstein.\nI: Bob trades with Alice and gets Catch-22.\nJ: Bob trades with Claire and gets Catch-22.\nK: Alice trades with Bob and"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a blue present, and C",
+    "target": "(C)",
+    "predicted": "C: Alice and Claire swap their gifts. Alice gives Claire her pink ball, and Claire gives Alice her brown present. So, at the end of the event, Alice has the brown present",
+    "correct": false,
+    "gen_text": " Claire and Alice swap their gifts. Claire gives Alice her brown present, and Alice gives Claire her pink ball. So, at the end of the event, Claire has the pink ball and Alice has the brown present.\nB: Bob and Alice swap their gifts. Bob gives Alice his blue present, and Alice gives Bob her pink ball. So, at the end of the event, Bob has the pink ball and Alice has the blue present.\nC: Alice and Claire swap their gifts. Alice gives Claire her pink ball, and Claire gives Alice her brown present. "
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Lolita, Bob gets Hound of the Baskervilles, and C",
+    "target": "(A)",
+    "predicted": "D: Claire has",
+    "correct": false,
+    "gen_text": " Claire has Lolita at the start of the semester. She trades it with Bob for Hound of the Baskervilles. So, she ends up with Hound of the Baskervilles.\nB: Bob has Hound of the Baskervilles at the start of the semester. He trades it with Alice for Lolita. So, he ends up with Lolita.\nC: Alice has Lolita at the start of the semester. She trades it with Bob for Hound of the Baskervilles. So, she ends up with Hound of the Baskervilles.\nD: Claire has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a blue present, Bob has a red present, and",
+    "target": "(A)",
+    "predicted": "E",
+    "correct": false,
+    "gen_text": " Claire has the orange ball.\nB: Bob has the red present.\nC: Alice has the blue present.\nD: None of the above.\nE: All of the above.\n\nAnswer: E. All of the above.\n\nExplanation:\nAt the start of the event, Claire has the orange ball, Bob has the red present, and Alice has the blue present.\nWhen Claire and Bob swap their gifts, Claire gets the red present and Bob gets the orange ball.\nWhen Alice and Claire swap their gifts, Alice gets the orange ball and Claire gets the blue present.\nWhen"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a black ball, Bob has a white present, and",
+    "target": "(B)",
+    "predicted": "(C) pink ball",
+    "correct": false,
+    "gen_text": " Alice and Bob swap their gifts. Alice now has a white present and Bob has a black ball.\nB: Bob and Claire swap their gifts. Bob now has a pink ball and Claire has a white present.\nC: Alice and Bob swap their gifts again. Alice now has a black ball and Bob has a pink ball.\nTherefore, at the end of the event, Bob has the pink ball.\nSo, the correct answer is (C) pink ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a white present, and ",
+    "target": "(B)",
+    "predicted": "C: Alice and Claire swap their gifts. Alice gives Claire her pink ball, and Claire gives Alice her orange ball. So, at the end of the third round, Claire has",
+    "correct": false,
+    "gen_text": " Bob and Alice swap their gifts. Bob gives Alice his white present, and Alice gives Bob her pink ball. So, at the end of the first round, Bob has the white present and Alice has the pink ball.\nB: Claire and Bob swap their gifts. Claire gives Bob her orange ball, and Bob gives Claire his white present. So, at the end of the second round, Bob has the white present and Claire has the orange ball.\nC: Alice and Claire swap their gifts. Alice gives Claire her pink ball, and Claire gives Alice her oran"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Ophelia, Bob is dancing with Jamie, and Claire is dancing with Melissa.\nTh",
+    "target": "(C)",
+    "predicted": "(C) Claire and Bob switch partners",
+    "correct": true,
+    "gen_text": " Alice and Claire switch partners.\nB: Bob and Alice switch partners.\nC: Claire and Bob switch partners.\nD: None of the above.\n\nThe correct answer is (C) Claire and Bob switch partners.\n\nExplanation:\nAt the start of the dance, Alice is dancing with Ophelia, Bob is dancing with Jamie, and Claire is dancing with Melissa.\nAlice and Claire switch partners, so Alice is now dancing with Melissa and Claire is dancing with Ophelia.\nBob and Alice switch partners, so Bob is now dancing with Ophelia and Ali"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Odyssey, Bob gets The Fellowship of the Ring,",
+    "target": "(C)",
+    "predicted": "(A) The Odyssey",
+    "correct": false,
+    "gen_text": " At the start of the semester, Alice gets The Odyssey, Bob gets The Fellowship of the Ring, and Claire gets The Pearl.\nB: Bob and Claire swap books, so Bob now has The Pearl and Claire has The Fellowship of the Ring.\nC: Claire and Alice swap books, so Claire now has The Odyssey and Alice has The Pearl.\nD: Bob and Claire swap books again, so Bob now has The Odyssey and Claire has The Fellowship of the Ring.\nE: At the end of the semester, Claire has The Odyssey.\nTherefore, the correct answer is (A"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Izzi, Bob is dancing with Jamie, and Claire is dancing with Rodrigo.\nThrou",
+    "target": "(C)",
+    "predicted": "So",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Alice and Claire switch partners.\nC: Claire and Bob switch partners.\nD: Alice is dancing with Izzi.\nE: Alice is dancing with Jamie.\nF: Alice is dancing with Rodrigo.\nG: Alice is dancing with none of the above.\nH: Alice is dancing with all of the above.\n\nLet's analyze the steps:\n\n1. Bob and Alice switch partners.\n2. Alice and Claire switch partners.\n3. Claire and Bob switch partners.\n\nTherefore, Alice is dancing with Izzi.\n\nSo"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a green ball, Bob has a blue ball, and Claire has a brown ball.\nAs the game progresses, pai",
+    "target": "(B)",
+    "predicted": "(B) blue ball",
+    "correct": true,
+    "gen_text": " Claire and Bob swap balls, so Bob now has the green ball.\nB: Alice and Claire swap balls, so Alice now has the brown ball.\nC: Alice and Bob swap balls, so Bob now has the blue ball.\nTherefore, Bob has the blue ball at the end of the game.\nSo, the correct answer is (B) blue ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing center midfielder, Bob is playing right midfielder, and",
+    "target": "(B)",
+    "predicted": "(A) center midfielder",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing center midfielder.\nB: Claire is playing goalkeeper.\nC: Bob is playing right midfielder.\nA: After Claire and Bob trade positions, Bob is playing center midfielder and Claire is playing goalkeeper.\nB: After Claire and Alice trade positions, Alice is playing center midfielder and Claire is playing goalkeeper.\nC: After Bob and Claire trade positions, Bob is playing center midfielder and Claire is playing goalkeeper.\nTherefore, at the end of the match, Ali"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Odyssey, and Claire ge",
+    "target": "(A)",
+    "predicted": "O: Bob has Frankenstein",
+    "correct": false,
+    "gen_text": " Alice starts with Frankenstein.\nB: Bob starts with The Odyssey.\nC: Claire starts with The Great Gatsby.\nD: Alice and Bob swap books.\nE: Alice and Claire swap books.\nF: Bob and Claire swap books.\nG: Alice and Claire swap books.\nH: Alice has Frankenstein.\nI: Bob has The Odyssey.\nJ: Claire has The Great Gatsby.\nK: Alice has The Great Gatsby.\nL: Bob has Frankenstein.\nM: Claire has The Odyssey.\nN: Alice has The Odyssey.\nO: Bob has Frankenstein"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing striker, and Claire is pla",
+    "target": "(A)",
+    "predicted": "(B) striker",
+    "correct": false,
+    "gen_text": " Bob and Alice trade positions. Bob is now playing striker and Alice is playing right winger.\nB: Alice and Claire trade positions. Alice is now playing striker and Claire is playing fullback.\nC: Claire and Bob trade positions. Claire is now playing striker and Bob is playing fullback.\nAt the end of the match, Claire is playing striker. Therefore, the correct answer is (B) striker."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing center midfielder, and Clair",
+    "target": "(B)",
+    "predicted": "At the end of the match",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing goalkeeper. Bob is playing center midfielder, and Claire is playing benchwarmer.\nB: Claire and Bob trade positions. Now, Bob is playing center midfielder, and Claire is playing goalkeeper.\nC: Alice and Bob trade positions. Now, Bob is playing goalkeeper, and Alice is playing center midfielder.\nD: Bob and Claire trade positions. Now, Bob is playing benchwarmer, and Claire is playing center midfielder.\nE: Bob and Claire trade positions. Now, Bob is play"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a white ball, Bob has a purple ball, and Claire has a pink ball.\nAs the game progresses, pa",
+    "target": "(B)",
+    "predicted": "C: Bob has the purple ball at the start of the game. When he trades with Alice, he gets the white ball. When he trades with Claire, he gets the pink ball. So, he has the white ball at the start",
+    "correct": false,
+    "gen_text": " Bob has the white ball at the start of the game. When he trades with Alice, he gets the purple ball. So, he has the purple ball at the end of the game.\nB: Bob has the purple ball at the start of the game. When he trades with Claire, he gets the pink ball. So, he has the pink ball at the end of the game.\nC: Bob has the purple ball at the start of the game. When he trades with Alice, he gets the white ball. When he trades with Claire, he gets the pink ball. So, he has the white ball at the start"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Rodrigo, Bob is dancing with Jamie, and Claire is dancing with Sam.\nThroug",
+    "target": "(B)",
+    "predicted": "(E) All of the above",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Bob and Claire switch partners.\nC: Alice and Claire switch partners.\nD: None of the above.\nE: All of the above.\n\nLet's analyze the steps:\n\n1. Bob and Alice switch partners.\n2. Bob and Claire switch partners.\n3. Alice and Claire switch partners.\n\nTherefore, the correct answer is (E) All of the above.\n\nIn the first step, Bob and Alice switch partners. In the second step, Bob and Claire switch partners. In the third step, Alice and Claire switch partners"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a yellow ball, and Claire has a white ball.\nAs the game progresses, pa",
+    "target": "(B)",
+    "predicted": "(A) pink ball",
+    "correct": false,
+    "gen_text": " Claire and Bob swap balls. Claire has the white ball and Bob has the pink ball.\nB: Alice and Bob swap balls. Alice has the yellow ball and Bob has the white ball.\nC: Claire and Bob swap balls again. Claire has the white ball and Bob has the pink ball.\nSo, at the end of the game, Bob has the pink ball. Therefore, the correct answer is (A) pink ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a brown present, and ",
+    "target": "(C)",
+    "predicted": "(A) pink ball",
+    "correct": false,
+    "gen_text": " Bob and Claire swap their gifts, so Bob now has the yellow present and Claire has the brown present.\nB: Bob and Alice swap their gifts, so Bob now has the pink ball and Alice has the brown present.\nC: Claire and Alice swap their gifts, so Claire now has the pink ball and Alice has the yellow present.\nTherefore, at the end of the event, Claire has the pink ball.\nSo, the correct answer is (A) pink ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a blue present, Bob has a brown present, a",
+    "target": "(B)",
+    "predicted": "E: Alice has the blue present at the start",
+    "correct": false,
+    "gen_text": " Claire has the white present at the start of the event. She swaps it with Alice, so she now has the blue present.\nB: Bob has the brown present at the start of the event. He swaps it with Claire, so he now has the white present.\nC: Alice has the blue present at the start of the event. She swaps it with Bob, so she now has the brown present.\nD: Bob has the brown present at the start of the event. He swaps it with Claire, so he now has the white present.\nE: Alice has the blue present at the start"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing fullback, Bob is playing cheerleader, and Claire is pla",
+    "target": "(C)",
+    "predicted": "B: At the start of the match, Bob is playing cheerleader. When Alice and Claire trade positions, Claire becomes the cheerleader and Alice becomes the left winger. When Bob and Alice trade positions",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing fullback. When Alice and Claire trade positions, Claire becomes the fullback and Alice becomes the left winger. When Bob and Alice trade positions, Alice becomes the fullback and Bob becomes the left winger. Finally, when Bob and Claire trade positions, Bob becomes the fullback and Claire becomes the left winger. Therefore, at the end of the match, Claire is playing fullback.\nB: At the start of the match, Bob is playing cheerleader. When Alice and Cla"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Catch-22, Bob gets Lolita, and Claire gets Hound ",
+    "target": "(C)",
+    "predicted": "B: Bob and Alice swap books, so Bob ends up",
+    "correct": false,
+    "gen_text": " Bob starts with Lolita.\nB: Bob and Alice swap books, so Bob ends up with Catch-22.\nC: Bob and Claire swap books, so Bob ends up with Hound of the Baskervilles.\nD: Alice and Claire swap books, so Alice ends up with Hound of the Baskervilles.\nE: Alice and Bob swap books, so Alice ends up with Lolita.\nTherefore, Bob has Hound of the Baskervilles.\nCorrect!\n\nA: Bob starts with Lolita.\nB: Bob and Alice swap books, so Bob ends up"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a white present, Bob has a pink ball, and ",
+    "target": "(A)",
+    "predicted": "(C) black ball",
+    "correct": false,
+    "gen_text": " Alice starts with a white present. She then swaps with Claire, who has a black ball. So, Alice ends up with a black ball.\nB: Alice starts with a white present. She then swaps with Bob, who has a pink ball. So, Alice ends up with a pink ball.\nC: Alice starts with a white present. She then swaps with Bob, who has a pink ball. She then swaps with Claire, who has a black ball. So, Alice ends up with a black ball.\nTherefore, the correct answer is (C) black ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing benchwarmer, and Claire is play",
+    "target": "(B)",
+    "predicted": "C: Alice is playing striker at the",
+    "correct": false,
+    "gen_text": " Alice is playing striker at the start of the match. She trades with Bob, so Bob is playing striker. Bob trades with Claire, so Claire is playing striker. Claire trades with Bob, so Bob is playing striker again. Therefore, Bob is playing striker at the end of the match.\nB: Alice is playing striker at the start of the match. She trades with Bob, so Bob is playing striker. Bob trades with Claire, so Claire is playing striker. Claire trades with Bob, so Bob is playing striker again. Therefore, Bob "
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a green present,",
+    "target": "(B)",
+    "predicted": "So, the",
+    "correct": false,
+    "gen_text": " Bob and Alice swap their gifts. Bob has a green present and Alice has a yellow present. So, Bob now has a yellow present and Alice has a green present.\nB: Claire and Alice swap their gifts. Claire has a purple present and Alice has a green present. So, Claire now has a green present and Alice has a purple present.\nC: Alice and Bob swap their gifts. Alice has a green present and Bob has a yellow present. So, Alice now has a yellow present and Bob has a green present.\nTherefore, at the end of the"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a brown ball, Bob has a pink ball, and Claire has a blue ball.\nAs the game progresses, pair",
+    "target": "(C)",
+    "predicted": "C: Claire has the blue ball at the start of the game. She trades with Bob, so",
+    "correct": false,
+    "gen_text": " Claire has the brown ball at the start of the game. She trades with Bob, so she now has the pink ball. She trades with Alice, so she now has the blue ball. Therefore, Claire has the blue ball at the end of the game.\nB: Bob has the pink ball at the start of the game. He trades with Claire, so he now has the blue ball. He trades with Alice, so he now has the brown ball. Therefore, Bob has the brown ball at the end of the game.\nC: Claire has the blue ball at the start of the game. She trades with "
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Patrick, Bob is dancing with Izzi, and Claire is dancing with Karl.\nThroug",
+    "target": "(B)",
+    "predicted": "(C) Bob and Claire switch partners",
+    "correct": false,
+    "gen_text": " Claire and Bob switch partners.\nB: Alice and Bob switch partners.\nC: Bob and Claire switch partners.\nD: None of the above.\nThe correct answer is (C) Bob and Claire switch partners.\nBob is dancing with Claire at the start of the dance. At the end of the dance, Bob is dancing with Claire. Therefore, Bob and Claire switch partners."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing cheerleader, Bob is playing right winger, and Claire is",
+    "target": "(C)",
+    "predicted": "(C) goalkeeper",
+    "correct": true,
+    "gen_text": " Alice is playing cheerleader at the start of the match. She trades positions with Claire, so she is now playing goalkeeper. Bob is playing right winger.\nB: Bob trades positions with Alice, so he is now playing cheerleader. Claire is playing goalkeeper.\nC: Claire trades positions with Bob, so she is now playing right winger. Alice is playing goalkeeper.\nTherefore, Claire is playing goalkeeper at the end of the match.\n\nSo, the correct answer is (C) goalkeeper."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Odyssey, and Claire ge",
+    "target": "(C)",
+    "predicted": "(A) Frankenstein",
+    "correct": false,
+    "gen_text": " Claire and Alice swap books. Claire gets Frankenstein and Alice gets Ulysses.\nB: Claire and Bob swap books. Claire gets Ulysses and Bob gets Frankenstein.\nC: Bob and Alice swap books. Bob gets Frankenstein and Alice gets The Odyssey.\nAt the end of the semester, Bob has Frankenstein. Therefore, the correct answer is (A) Frankenstein."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing cheerleader, Bob is playing right winger, and Claire is",
+    "target": "(B)",
+    "predicted": "(A) cheerleader",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing cheerleader.\nB: Bob is playing right winger.\nC: Claire is playing fullback.\nA: Claire and Alice trade positions.\nB: Bob and Claire trade positions.\nC: Claire and Alice trade positions.\nA: Alice is playing cheerleader.\nTherefore, the correct answer is (A) cheerleader."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Catch-22, Bob gets Moby Dick, and Claire gets The",
+    "target": "(C)",
+    "predicted": "C: Alice has The Fellowship of the Ring at the start of the semester. She trades it with Claire, who gets Catch-22. So, Alice has Catch-22 at the end of the semester",
+    "correct": false,
+    "gen_text": " Claire has Catch-22 at the start of the semester. She trades it with Alice, who gets Moby Dick. So, Claire has Moby Dick at the end of the semester.\nB: Bob has Moby Dick at the start of the semester. He trades it with Alice, who gets The Fellowship of the Ring. So, Bob has The Fellowship of the Ring at the end of the semester.\nC: Alice has The Fellowship of the Ring at the start of the semester. She trades it with Claire, who gets Catch-22. So, Alice has Catch-22 at the end of the semester"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a yellow ball, Bob has a green ball, and Claire has a blue ball.\nAs the game progresses, pa",
+    "target": "(C)",
+    "predicted": "C: Claire starts with the blue ball. She trades with Alice, so she ends up with the yellow ball. Then, she trades with Bob, so she ends up",
+    "correct": false,
+    "gen_text": " Alice starts with the yellow ball. She trades with Bob, so she ends up with the green ball. Then, she trades with Claire, so she ends up with the blue ball. Therefore, Alice has the blue ball.\nB: Bob starts with the green ball. He trades with Alice, so he ends up with the yellow ball. Then, he trades with Claire, so he ends up with the blue ball. Therefore, Bob has the blue ball.\nC: Claire starts with the blue ball. She trades with Alice, so she ends up with the yellow ball. Then, she trades wi"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing right midfielder, and Clai",
+    "target": "(A)",
+    "predicted": "(C) fullback",
+    "correct": false,
+    "gen_text": " Bob and Alice trade positions, so Alice is now playing right midfielder.\nB: Alice and Claire trade positions, so Alice is now playing fullback.\nC: Bob and Claire trade positions, so Bob is now playing fullback.\nTherefore, at the end of the match, Claire is playing fullback.\nSo, the correct answer is (C) fullback."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing left winger, and Claire is p",
+    "target": "(C)",
+    "predicted": "Therefore, the correct answer is",
+    "correct": false,
+    "gen_text": " Alice is playing goalkeeper at the start of the match. She trades positions with Claire, so she is now playing left midfielder. Bob is playing left winger.\nB: Bob trades positions with Alice, so he is now playing goalkeeper. Claire is playing left midfielder.\nC: Claire trades positions with Alice, so she is now playing goalkeeper. Bob is playing left winger.\nD: Bob trades positions with Claire, so he is now playing left midfielder. Alice is playing left winger.\nE: Claire trades positions with B"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a red ball, Bob has a orange ball, and Claire has a black ball.\nAs the game progresses, pai",
+    "target": "(B)",
+    "predicted": "(A) red ball",
+    "correct": false,
+    "gen_text": " Alice and Bob swap balls. Bob now has the orange ball.\nB: Alice and Claire swap balls. Alice now has the black ball.\nC: Claire and Bob swap balls. Bob now has the red ball.\nTherefore, Bob has the red ball.\nSo, the correct answer is (A) red ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a purple ball, Bob has a red ball, and Claire has a green ball.\nAs the game progresses, pai",
+    "target": "(A)",
+    "predicted": "(C) green ball",
+    "correct": false,
+    "gen_text": " Alice starts with a purple ball. She trades with Claire, who has a green ball. So, Alice ends up with a green ball.\nB: Alice trades with Bob, who has a red ball. So, Alice ends up with a red ball.\nC: Alice trades with Claire again, who has a green ball. So, Alice ends up with a green ball.\nTherefore, Alice ends up with a green ball.\nSo, the correct answer is (C) green ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a brown ball, and Claire has a white ball.\nAs the game progresses, pai",
+    "target": "(B)",
+    "predicted": "(A) Alice has the pink ball",
+    "correct": false,
+    "gen_text": " Alice starts with the pink ball. She trades it with Claire, who has the white ball. So, Alice ends up with the white ball.\nB: Bob starts with the brown ball. He trades it with Claire, who has the white ball. So, Bob ends up with the white ball.\nC: Claire starts with the white ball. She trades it with Alice, who has the pink ball. So, Claire ends up with the pink ball.\nTherefore, the correct answer is (A) Alice has the pink ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a orange ball, Bob has a red ball, and Claire has a pink ball.\nAs the game progresses, pair",
+    "target": "(A)",
+    "predicted": "(A) orange ball",
+    "correct": true,
+    "gen_text": " At the start of the game, Alice has an orange ball, Bob has a red ball, and Claire has a pink ball.\nB: Bob and Claire swap balls, so Bob now has the pink ball and Claire has the red ball.\nC: Alice and Bob swap balls, so Alice now has the red ball and Bob has the orange ball.\nD: Claire and Bob swap balls again, so Claire now has the orange ball and Bob has the pink ball.\nE: At the end of the game, Claire has the orange ball.\nTherefore, the correct answer is (A) orange ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets The Pearl, and Claire ",
+    "target": "(C)",
+    "predicted": "F: Bob and Claire swap books, so Bob gets The Great Gatsby and Claire gets",
+    "correct": false,
+    "gen_text": " Alice gets The Great Gatsby, Bob gets The Pearl, and Claire gets The Odyssey.\nB: Alice and Claire swap books, so Alice gets The Pearl and Claire gets The Odyssey.\nC: Bob and Alice swap books, so Bob gets The Great Gatsby and Alice gets The Odyssey.\nD: Alice and Bob swap books, so Alice gets The Odyssey and Bob gets The Great Gatsby.\nE: Alice and Claire swap books, so Alice gets The Odyssey and Claire gets The Great Gatsby.\nF: Bob and Claire swap books, so Bob gets The Great Gatsby and Claire ge"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Melissa, Bob is dancing with Lola, and Claire is dancing with Izzi.\nThroug",
+    "target": "(A)",
+    "predicted": "At the end of the dance, Alice is dancing with",
+    "correct": false,
+    "gen_text": " Alice is dancing with Melissa at the start of the song.\nB: Bob is dancing with Lola at the start of the song.\nC: Claire is dancing with Izzi at the start of the song.\nA: Alice and Bob switch partners, so Alice is now dancing with Lola and Bob is dancing with Melissa.\nB: Alice and Claire switch partners, so Alice is now dancing with Izzi and Claire is dancing with Melissa.\nC: Bob and Alice switch partners, so Bob is now dancing with Izzi and Alice is dancing with Melissa.\nAt the end of the dance"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Rodrigo, Bob is dancing with Jamie, and Claire is dancing with Izzi.\nThrou",
+    "target": "(A)",
+    "predicted": "We can see that Bob and Claire switch partners twice, so option E is correct",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Claire and Alice switch partners.\nC: Bob and Claire switch partners.\nD: None of the above.\nE: All of the above.\n\nLet's analyze the steps:\n\n1. Bob and Alice switch partners.\n2. Claire and Alice switch partners.\n3. Bob and Claire switch partners.\n\nWe can see that Bob and Claire switch partners twice, so option E is correct."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing benchwarmer, and Claire is",
+    "target": "(B)",
+    "predicted": "(D) Claire and Alice trade positions",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing right winger. Bob is playing benchwarmer. Claire is playing striker.\nB: Bob and Alice trade positions. Now, Bob is playing right winger and Alice is playing striker.\nC: Bob and Claire trade positions. Now, Bob is playing striker and Claire is playing right winger.\nD: Claire and Alice trade positions. Now, Claire is playing right winger and Alice is playing striker.\nE: None of the above.\nSo, the correct answer is (D) Claire and Alice trade positions."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing cheerleader, Bob is playing right winger, and Claire is",
+    "target": "(B)",
+    "predicted": "So,",
+    "correct": false,
+    "gen_text": " Alice is playing cheerleader at the start of the match.\nB: Bob is playing right winger at the start of the match.\nC: Claire is playing goalkeeper at the start of the match.\nA: Alice and Claire trade positions, so Alice is now playing goalkeeper and Claire is now playing right winger.\nB: Bob and Alice trade positions, so Bob is now playing goalkeeper and Alice is now playing right winger.\nC: Claire and Bob trade positions, so Claire is now playing cheerleader and Bob is now playing goalkeeper.\nT"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Pearl, and Claire gets",
+    "target": "(C)",
+    "predicted": "P: Claire has",
+    "correct": false,
+    "gen_text": " Bob gets The Pearl\nB: Bob and Claire swap books\nC: Bob and Alice swap books\nD: Claire and Alice swap books\nE: Claire has The Fellowship of the Ring\nF: Claire has The Pearl\nG: Claire has Frankenstein\nH: Claire has none of the books\nI: Claire has all of the books\nJ: Claire has none of the books\nK: Claire has all of the books\nL: Claire has none of the books\nM: Claire has all of the books\nN: Claire has none of the books\nO: Claire has all of the books\nP: Claire has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a blue present, Bob has a red present, and",
+    "target": "(B)",
+    "predicted": "Therefore, at the end of the event, Bob has the",
+    "correct": false,
+    "gen_text": " Claire and Bob swap their gifts. Claire gives Bob her black ball and Bob gives Claire his red present. So, Bob now has a red present and Claire has a black ball.\nB: Bob and Alice swap their gifts. Bob gives Alice his red present and Alice gives Bob her blue present. So, Bob now has a blue present and Alice has a red present.\nC: Claire and Bob swap their gifts again. Claire gives Bob her black ball and Bob gives Claire his red present. So, Bob now has a red present and Claire has a black ball.\nT"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing right winger, and Claire is pla",
+    "target": "(A)",
+    "predicted": "C: Alice and Claire are playing striker and right winger, respectively",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing striker.\nB: Bob is playing right winger.\nC: Claire is playing goalkeeper.\nA: After the first swap, Claire and Bob are playing striker and goalkeeper, respectively.\nB: Bob and Alice are playing right winger and striker, respectively.\nC: Alice and Claire are playing goalkeeper and right winger, respectively.\nA: After the second swap, Bob and Alice are playing striker and goalkeeper, respectively.\nB: Bob and Claire are playing right winger and goalkeeper"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right midfielder, Bob is playing center midfielder, and",
+    "target": "(C)",
+    "predicted": "C: Claire is playing striker at the start of the match. When she trades positions with Alice, she becomes the right",
+    "correct": false,
+    "gen_text": " Alice is playing right midfielder at the start of the match. When she trades positions with Bob, she becomes the center midfielder. When she trades positions with Claire, she becomes the striker. Therefore, Alice is playing striker at the end of the match.\nB: Bob is playing center midfielder at the start of the match. When he trades positions with Alice, he becomes the right midfielder. When he trades positions with Claire, he becomes the striker. Therefore, Bob is playing striker at the end of"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Ophelia, Bob is dancing with Rodrigo, and Claire is dancing with Patrick.\n",
+    "target": "(A)",
+    "predicted": "5",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Claire and Bob switch partners.\nC: Claire and Alice switch partners.\nD: Alice is dancing with Ophelia.\nE: Alice is dancing with Rodrigo.\nF: Alice is dancing with Patrick.\nG: Alice is dancing with none of the above.\nH: Alice is dancing with all of the above.\n\nLet's analyze the steps:\n\n1. Bob and Alice switch partners.\n2. Claire and Bob switch partners.\n3. Claire and Alice switch partners.\n4. Alice is dancing with Ophelia.\n5"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a purple ball, Bob has a yellow ball, and Claire has a orange ball.\nAs the game progresses,",
+    "target": "(C)",
+    "predicted": "(A) purple ball",
+    "correct": false,
+    "gen_text": " Claire and Bob swap balls. Claire has the orange ball and Bob has the yellow ball.\nB: Bob and Alice swap balls. Bob has the yellow ball and Alice has the purple ball.\nC: Claire and Bob swap balls again. Claire has the orange ball and Bob has the yellow ball.\nSo, at the end of the game, Alice has the purple ball. Therefore, the correct answer is (A) purple ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing left winger, and Claire is play",
+    "target": "(A)",
+    "predicted": "A: After the third swap, Alice is playing benchwarmer and Bob is playing striker",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing striker.\nB: Claire is playing benchwarmer.\nC: Bob is playing left winger.\nA: After the first swap, Alice is playing striker and Claire is playing left winger.\nB: Bob is still playing left winger.\nC: Alice is still playing striker.\nA: After the second swap, Alice is playing left winger and Bob is playing striker.\nB: Claire is still playing benchwarmer.\nC: Alice is still playing left winger.\nA: After the third swap, Alice is playing benchwarmer and Bob "
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a pink ball, Bob has a orange ball, and Claire has a white ball.\nAs the game progresses, pa",
+    "target": "(B)",
+    "predicted": "C: Bob has the white ball at the start of the game. After he trades with Claire, he has the pink",
+    "correct": false,
+    "gen_text": " Bob has the orange ball at the start of the game. After he trades with Claire, he has the white ball. After he trades with Alice, he has the pink ball. Therefore, Bob has the pink ball at the end of the game.\nB: Bob has the orange ball at the start of the game. After he trades with Claire, he has the white ball. After he trades with Alice, he has the pink ball. Therefore, Bob has the orange ball at the end of the game.\nC: Bob has the white ball at the start of the game. After he trades with Cla"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Fellowship of the Ring, Bob gets The Odyssey,",
+    "target": "(A)",
+    "predicted": "(C) The Great Gatsby",
+    "correct": false,
+    "gen_text": " Alice gets The Fellowship of the Ring at the start of the semester.\nB: Bob gets The Odyssey at the start of the semester.\nC: Claire gets The Great Gatsby at the start of the semester.\nA: Alice and Claire swap books.\nB: Alice and Bob swap books.\nC: Claire and Alice swap books.\nAt the end of the semester, Alice has The Great Gatsby.\nTherefore, the correct answer is (C) The Great Gatsby."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Melissa, Bob is dancing with Lola, and Claire is dancing with Patrick.\nThr",
+    "target": "(C)",
+    "predicted": "(A) Melissa",
+    "correct": false,
+    "gen_text": " Bob and Claire switch partners.\nB: Claire and Alice switch partners.\nC: Bob and Alice switch partners.\nAt the end of the dance, Alice is dancing with Melissa.\nTherefore, the correct answer is (A) Melissa."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a green present, Bob has a white present, ",
+    "target": "(B)",
+    "predicted": "(C)",
+    "correct": false,
+    "gen_text": " Alice and Bob swap their gifts. Alice gives Bob her green present, and Bob gives Alice his white present. So, at the end of the event, Bob has the white present.\nB: Claire and Bob swap their gifts. Claire gives Bob her black ball, and Bob gives Claire his white present. So, at the end of the event, Bob has the white present.\nC: Bob and Alice swap their gifts. Bob gives Alice his white present, and Alice gives Bob her green present. So, at the end of the event, Bob has the green present.\nTherefo"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Odyssey, Bob gets The Pearl, and Claire gets ",
+    "target": "(A)",
+    "predicted": "(A) The Odyssey",
+    "correct": true,
+    "gen_text": " Claire and Bob swap books. Claire gets Frankenstein and Bob gets The Pearl.\nB: Claire and Alice swap books. Claire gets The Odyssey and Alice gets Frankenstein.\nC: Bob and Claire swap books. Bob gets The Odyssey and Claire gets Frankenstein.\nAt the end of the semester, Bob has The Odyssey. Therefore, the correct answer is (A) The Odyssey."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Hound of the Baskervilles, Bob gets The Pearl, an",
+    "target": "(A)",
+    "predicted": "(C) Alice gets The Pearl",
+    "correct": false,
+    "gen_text": " Bob gets The Pearl\nB: Claire gets The Odyssey\nC: Alice gets The Pearl\nD: Bob gets The Odyssey\nE: None of the above\n\nThe correct answer is (C) Alice gets The Pearl.\n\nExplanation:\nAt the start of the semester, Alice gets Hound of the Baskervilles, Bob gets The Pearl, and Claire gets The Odyssey.\n\nFirst, Bob and Claire swap books. Bob gets The Odyssey and Claire gets The Pearl.\n\nThen, Claire and Alice swap books. Claire gets The Odyssey and Alice gets The Pearl.\n\nFinally, Bob"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Sam, Bob is dancing with Jamie, and Claire is dancing with Melissa.\nThroug",
+    "target": "(A)",
+    "predicted": "At the end of the dance, Alice is dancing with Bob. Therefore, the",
+    "correct": false,
+    "gen_text": " Alice is dancing with Sam at the start of the song.\nB: Claire is dancing with Melissa at the start of the song.\nC: Bob is dancing with Jamie at the start of the song.\nA: Alice and Claire switch partners, so Alice is now dancing with Melissa and Claire is dancing with Sam.\nB: Claire and Bob switch partners, so Claire is now dancing with Bob and Bob is dancing with Jamie.\nC: Alice and Bob switch partners, so Alice is now dancing with Bob and Bob is dancing with Jamie.\nAt the end of the dance, Ali"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Izzi, Bob is dancing with Jamie, and Claire is dancing with Rodrigo.\nThrou",
+    "target": "(A)",
+    "predicted": "E: All of the above",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Alice and Claire switch partners.\nC: Claire and Bob switch partners.\nD: None of the above.\nE: All of the above.\n\nThe correct answer is E: All of the above.\n\nAlice and Bob switch partners, then Alice and Claire switch partners, and finally Claire and Bob switch partners. Therefore, all four dancers have switched partners at least once during the dance."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Sam, Bob is dancing with Jamie, and Claire is dancing with Melissa.\nThroug",
+    "target": "(B)",
+    "predicted": "N: Alice and",
+    "correct": false,
+    "gen_text": " Alice and Claire switch partners.\nB: Claire and Bob switch partners.\nC: Alice and Bob switch partners.\nD: Alice and Claire switch partners again.\nE: Bob and Claire switch partners.\nF: Alice and Bob switch partners again.\nG: Claire and Bob switch partners again.\nH: Alice and Claire switch partners again.\nI: Bob and Claire switch partners again.\nJ: Alice and Bob switch partners again.\nK: Claire and Bob switch partners again.\nL: Alice and Claire switch partners again.\nM: Bob and Claire switch part"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Ulysses, Bob gets The Fellowship of the Ring, and",
+    "target": "(C)",
+    "predicted": "(B) The Fellowship of the Ring",
+    "correct": false,
+    "gen_text": " Alice gets Ulysses, Bob gets The Fellowship of the Ring, and Claire gets The Pearl.\nAlice and Claire swap books, so Alice now has The Pearl and Claire has The Fellowship of the Ring.\nBob and Claire swap books, so Bob now has Ulysses and Claire has The Pearl.\nAlice and Bob swap books, so Alice now has The Fellowship of the Ring and Bob has Ulysses.\nTherefore, at the end of the semester, Bob has The Fellowship of the Ring.\n\nSo, the correct answer is (B) The Fellowship of the Ring."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing left winger, and Claire is p",
+    "target": "(B)",
+    "predicted": "E: Claire is playing right midfielder at the start of the match. She trades positions",
+    "correct": false,
+    "gen_text": " Claire is playing goalkeeper at the start of the match. She trades positions with Alice, so she is now playing right midfielder.\nB: Bob is playing left winger at the start of the match. He trades positions with Claire, so he is now playing goalkeeper.\nC: Alice is playing goalkeeper at the start of the match. She trades positions with Bob, so she is now playing left winger.\nD: Bob is playing left winger at the start of the match. He trades positions with Alice, so he is now playing right midfiel"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a orange ball, Bob has a black ball, and C",
+    "target": "(B)",
+    "predicted": "(C) green present",
+    "correct": false,
+    "gen_text": " Claire and Bob swap their gifts. Claire gives Bob the green present and Bob gives Claire the orange ball. So, Bob now has the orange ball.\nB: Bob and Alice swap their gifts. Bob gives Alice the black ball and Alice gives Bob the orange ball. So, Bob now has the black ball.\nC: Bob and Claire swap their gifts again. Bob gives Claire the black ball and Claire gives Bob the green present. So, Bob now has the green present.\nTherefore, Bob has the green present at the end of the event.\n\nSo, the corre"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing left midfielder, and Claire ",
+    "target": "(A)",
+    "predicted": "O:",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing goalkeeper.\nB: Claire is playing fullback.\nC: Bob is playing left midfielder.\nD: Bob is playing goalkeeper.\nE: Bob is playing fullback.\nF: Bob is playing left midfielder.\nG: Bob is playing goalkeeper.\nH: Bob is playing fullback.\nI: Bob is playing left midfielder.\nJ: Bob is playing goalkeeper.\nK: Bob is playing fullback.\nL: Bob is playing left midfielder.\nM: Bob is playing goalkeeper.\nN: Bob is playing fullback.\nO:"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Lolita, Bob gets Moby Dick, and Claire gets The O",
+    "target": "(B)",
+    "predicted": "K: Bob trades with Alice and gets Lol",
+    "correct": false,
+    "gen_text": " Bob starts with Moby Dick.\nB: Alice trades with Bob and gets Moby Dick.\nC: Bob trades with Alice and gets Lolita.\nD: Alice trades with Claire and gets The Odyssey.\nE: Claire trades with Alice and gets Moby Dick.\nF: Alice trades with Bob and gets The Odyssey.\nG: Bob trades with Alice and gets Lolita.\nH: Alice trades with Claire and gets Moby Dick.\nI: Claire trades with Alice and gets The Odyssey.\nJ: Alice trades with Bob and gets The Odyssey.\nK: Bob trades with Alice and gets Lol"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a blue ball, Bob has a black ball, and Claire has a brown ball.\nAs the game progresses, pai",
+    "target": "(C)",
+    "predicted": "I:",
+    "correct": false,
+    "gen_text": " Alice and Claire swap balls. Claire now has the blue ball.\nB: Claire and Bob swap balls. Bob now has the blue ball.\nC: Alice and Bob swap balls. Alice now has the black ball.\nD: Alice and Claire swap balls. Alice now has the brown ball.\nE: Bob and Claire swap balls. Bob now has the brown ball.\nF: Alice and Bob swap balls. Alice now has the black ball.\nG: Claire and Bob swap balls. Bob now has the blue ball.\nH: Alice and Claire swap balls. Alice now has the brown ball.\nI:"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Ulysses, Bob gets Moby Dick, and Claire gets Fran",
+    "target": "(A)",
+    "predicted": "M: Claire gets Ulyss",
+    "correct": false,
+    "gen_text": " Bob gets Ulysses from Alice.\nB: Bob gets Moby Dick from Claire.\nC: Claire gets Frankenstein from Bob.\nD: Claire gets Ulysses from Alice.\nE: Claire gets Moby Dick from Bob.\nF: Claire gets Frankenstein from Alice.\nG: Claire gets Ulysses from Bob.\nH: Claire gets Moby Dick from Alice.\nI: Claire gets Frankenstein from Bob.\nJ: Claire gets Ulysses from Alice.\nK: Claire gets Moby Dick from Bob.\nL: Claire gets Frankenstein from Alice.\nM: Claire gets Ulyss"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a purple present",
+    "target": "(B)",
+    "predicted": "E: All of the above",
+    "correct": false,
+    "gen_text": " Claire has the green present.\nB: Bob has the purple present.\nC: Alice has the yellow present.\nD: None of the above.\nE: All of the above.\n\nAnswer: E: All of the above.\n\nExplanation:\nAt the start of the event, Claire has the green present, Bob has the purple present, and Alice has the yellow present.\nWhen Claire and Alice swap their gifts, Claire ends up with the yellow present and Alice ends up with the green present.\nWhen Bob and Claire swap their gifts, Bob ends up with the green present and C"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a green present, Bob has a blue present, a",
+    "target": "(B)",
+    "predicted": "(B) blue present",
+    "correct": true,
+    "gen_text": " Claire and Alice swap their gifts. Claire gives Alice her brown present, and Alice gives Claire her green present. So, Alice now has a brown present.\nB: Claire and Bob swap their gifts. Claire gives Bob her brown present, and Bob gives Claire his blue present. So, Bob now has a brown present.\nC: Alice and Bob swap their gifts. Alice gives Bob her green present, and Bob gives Alice his blue present. So, Alice now has a blue present.\nTherefore, Alice has the blue present.\n\nSo, the correct answer "
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Ulysses, Bob gets Moby Dick, and Claire gets Fran",
+    "target": "(C)",
+    "predicted": "(C) Frankenstein",
+    "correct": true,
+    "gen_text": " Alice starts with Ulysses.\nB: Bob starts with Moby Dick.\nC: Claire starts with Frankenstein.\nA: Bob and Alice swap books, so Alice now has Moby Dick and Bob has Ulysses.\nB: Bob and Claire swap books, so Bob now has Frankenstein and Claire has Moby Dick.\nC: Alice and Bob swap books, so Alice now has Frankenstein and Bob has Ulysses.\nAt the end of the semester, Alice has Frankenstein.\nTherefore, the correct answer is (C) Frankenstein."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Patrick, and Claire is dancing with Izzi.\nThrou",
+    "target": "(C)",
+    "predicted": "(A) Helga",
+    "correct": false,
+    "gen_text": " Alice and Bob switch partners.\nB: Claire and Alice switch partners.\nC: Alice and Bob switch partners.\nAt the end of the dance, Bob is dancing with Helga.\nTherefore, the correct answer is (A) Helga."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets Moby Dick, and Claire gets",
+    "target": "(A)",
+    "predicted": "So, at the end of the semester, Claire has The Fellowship of the Ring",
+    "correct": false,
+    "gen_text": " Alice gets Frankenstein, Bob gets Moby Dick, and Claire gets The Fellowship of the Ring.\nB: Alice and Bob swap books, so Alice now has Moby Dick and Bob has Frankenstein.\nC: Claire and Alice swap books, so Claire now has Frankenstein and Alice has The Fellowship of the Ring.\nD: Bob and Claire swap books, so Bob now has The Fellowship of the Ring and Claire has Moby Dick.\nE: None of the above.\n\nSo, at the end of the semester, Claire has The Fellowship of the Ring."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Patrick, and Claire is dancing with Sam.\nThroug",
+    "target": "(C)",
+    "predicted": "(C) Alice and Bob switch partners",
+    "correct": true,
+    "gen_text": " Claire and Alice switch partners.\nB: Claire and Bob switch partners.\nC: Alice and Bob switch partners.\nD: None of the above.\n\nThe correct answer is (C) Alice and Bob switch partners.\n\nExplanation:\nAt the start of the dance, Alice is dancing with Helga, Bob is dancing with Patrick, and Claire is dancing with Sam.\nClaire and Alice switch partners, so Claire is now dancing with Helga and Alice is dancing with Sam.\nClaire and Bob switch partners, so Claire is now dancing with Patrick and Bob is dan"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Rodrigo, Bob is dancing with Jamie, and Claire is dancing with Lola.\nThrou",
+    "target": "(C)",
+    "predicted": "(C) Lola",
+    "correct": true,
+    "gen_text": " Claire and Alice switch partners.\nB: Bob and Claire switch partners.\nC: Claire and Alice switch partners.\nAt the end of the dance, Claire is dancing with Lola.\nTherefore, the correct answer is (C) Lola."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a green ball, Bob has a black ball, and Claire has a purple ball.\nAs the game progresses, p",
+    "target": "(C)",
+    "predicted": "(C) purple ball",
+    "correct": true,
+    "gen_text": " Bob starts with a black ball, so he can't have the green ball at the end.\nB: Bob starts with a black ball, so he can't have the black ball at the end.\nC: Bob starts with a black ball, so he can't have the purple ball at the end.\nTherefore, the correct answer is (C) purple ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a pink ball, Bob has a yellow present, and",
+    "target": "(C)",
+    "predicted": "(C) Claire has",
+    "correct": true,
+    "gen_text": " At the start of the event, Alice has a pink ball, Bob has a yellow present, and Claire has an orange ball.\nB: Bob and Claire swap their gifts. Bob gives Claire his yellow present and Claire gives Bob her orange ball.\nC: Alice and Claire swap their gifts. Alice gives Claire her pink ball and Claire gives Alice her orange ball.\nD: Bob and Claire swap their gifts again. Bob gives Claire his orange ball and Claire gives Bob her yellow present.\nE: At the end of the event, Claire has the orange ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing right midfielder, and Claire is",
+    "target": "(C)",
+    "predicted": "(C) Alice is playing right midfielder at the end of the match",
+    "correct": true,
+    "gen_text": " Claire is playing goalkeeper at the end of the match.\nB: Bob is playing striker at the end of the match.\nC: Alice is playing right midfielder at the end of the match.\nTherefore, the correct answer is (C) Alice is playing right midfielder at the end of the match."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a red present, Bob has a blue present, and",
+    "target": "(A)",
+    "predicted": "(C) yellow present",
+    "correct": false,
+    "gen_text": " Alice and Claire swap their gifts. Alice now has a blue present and Claire has a red present.\nB: Bob and Claire swap their gifts. Bob now has a red present and Claire has a blue present.\nC: Claire and Alice swap their gifts. Claire now has a blue present and Alice has a yellow present.\nTherefore, at the end of the event, Bob has the yellow present.\nSo, the correct answer is (C) yellow present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Melissa, Bob is dancing with Lola, and Claire is dancing with Izzi.\nThroug",
+    "target": "(B)",
+    "predicted": "E: All of the above",
+    "correct": false,
+    "gen_text": " Alice and Bob switch partners.\nB: Alice and Claire switch partners.\nC: Bob and Alice switch partners.\nD: None of the above.\nE: All of the above.\n\nLet's analyze the steps:\n\n1. Alice and Bob switch partners.\n2. Alice and Claire switch partners.\n3. Bob and Alice switch partners.\n\nTherefore, the correct answer is E: All of the above.\n\nAlice and Bob switch partners, Alice and Claire switch partners, and Bob and Alice switch partners. So, at the end of the dance, Alice is dancing with Lola"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a black ball, Bob has a green present, and",
+    "target": "(C)",
+    "predicted": "(B) green present",
+    "correct": false,
+    "gen_text": " Alice and Bob swap their gifts. Alice now has a green present and Bob has a black ball.\nB: Claire and Bob swap their gifts. Claire now has a black ball and Bob has a brown present.\nC: Alice and Claire swap their gifts. Alice now has a brown present and Claire has a green present.\nTherefore, at the end of the event, Bob has the green present.\nSo, the correct answer is (B) green present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing goalkeeper, Bob is playing left midfielder, and Claire ",
+    "target": "(B)",
+    "predicted": "(A) goalkeeper",
+    "correct": false,
+    "gen_text": " Alice is playing goalkeeper at the start of the match.\nB: Bob is playing left midfielder at the start of the match.\nC: Claire is playing striker at the start of the match.\nA: Claire and Alice trade positions.\nB: Alice and Bob trade positions.\nC: Bob and Claire trade positions.\nA: Alice is playing goalkeeper at the end of the match.\nB: Bob is playing left midfielder at the end of the match.\nC: Claire is playing striker at the end of the match.\nTherefore, the correct answer is (A) goalkeeper."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing right winger, and Claire is pla",
+    "target": "(B)",
+    "predicted": "So,",
+    "correct": false,
+    "gen_text": " Alice is playing striker at the start of the match.\nB: Bob is playing right winger at the start of the match.\nC: Claire is playing goalkeeper at the start of the match.\nA: Claire and Bob trade positions.\nB: Bob and Alice trade positions.\nC: Alice and Claire trade positions.\nA: Alice is playing striker at the end of the match.\nB: Bob is playing right winger at the end of the match.\nC: Claire is playing goalkeeper at the end of the match.\nTherefore, Alice is playing striker at the end of the matc"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a red ball, Bob has a orange ball, and Claire has a black ball.\nAs the game progresses, pai",
+    "target": "(A)",
+    "predicted": "(C) black ball",
+    "correct": false,
+    "gen_text": " Alice and Bob swap balls. Alice now has an orange ball and Bob has a red ball.\nB: Alice and Claire swap balls. Alice now has a black ball and Claire has an orange ball.\nC: Claire and Bob swap balls. Claire now has a red ball and Bob has a black ball.\nTherefore, at the end of the game, Claire has the black ball.\nSo, the correct answer is (C) black ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing right winger, and Claire is pla",
+    "target": "(C)",
+    "predicted": "Therefore,",
+    "correct": false,
+    "gen_text": " Alice is playing striker at the start of the match. She trades positions with Claire, so she is now playing right midfielder. Bob is playing right winger. Therefore, Bob is not playing striker.\nB: Bob is playing right winger at the start of the match. He trades positions with Alice, so he is now playing striker. Claire is playing right midfielder. Therefore, Bob is not playing right winger.\nC: Claire is playing right midfielder at the start of the match. She trades positions with Alice, so she "
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Izzi, Bob is dancing with Patrick, and Claire is dancing with Ophelia.\nThr",
+    "target": "(C)",
+    "predicted": "N: Bob is dancing with I",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Claire and Bob switch partners.\nC: Claire and Alice switch partners.\nD: Bob is dancing with Izzi.\nE: Bob is dancing with Patrick.\nF: Bob is dancing with Ophelia.\nG: Bob is dancing with Claire.\nH: Bob is dancing with Alice.\nI: Bob is dancing with Izzi.\nJ: Bob is dancing with Patrick.\nK: Bob is dancing with Ophelia.\nL: Bob is dancing with Claire.\nM: Bob is dancing with Alice.\nN: Bob is dancing with I"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a red present, a",
+    "target": "(B)",
+    "predicted": "(A) yellow present",
+    "correct": false,
+    "gen_text": " Alice and Claire swap their gifts. Alice now has a red present and Claire has a white present.\nB: Alice and Bob swap their gifts. Alice now has a white present and Bob has a yellow present.\nC: Alice and Claire swap their gifts again. Alice now has a yellow present and Claire has a red present.\nTherefore, at the end of the event, Claire has the yellow present.\nSo, the correct answer is (A) yellow present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a purple ball, Bob has a yellow ball, and Claire has a orange ball.\nAs the game progresses,",
+    "target": "(B)",
+    "predicted": "(B) yellow ball",
+    "correct": true,
+    "gen_text": " Claire and Bob swap balls. Claire has the orange ball and Bob has the yellow ball.\nB: Bob and Alice swap balls. Bob has the yellow ball and Alice has the purple ball.\nC: Claire and Bob swap balls again. Claire has the orange ball and Bob has the yellow ball.\nSo, at the end of the game, Bob has the yellow ball.\nTherefore, the correct answer is (B) yellow ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a orange ball, Bob has a black ball, and C",
+    "target": "(B)",
+    "predicted": "(C) brown present",
+    "correct": false,
+    "gen_text": " Alice starts with an orange ball. She then swaps with Claire, who has a brown present. So, Alice ends up with a brown present.\nB: Bob starts with a black ball. He then swaps with Claire, who has a brown present. So, Bob ends up with a brown present.\nC: Claire starts with a brown present. She then swaps with Alice, who has an orange ball. So, Claire ends up with an orange ball.\nTherefore, the correct answer is (C) brown present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a red ball, Bob has a pink ball, and Claire has a black ball.\nAs the game progresses, pairs",
+    "target": "(B)",
+    "predicted": "B: Claire has the pink ball at the start of the game. She trades with Alice, so she now has the black ball. Then, Alice trades with Bob, so she now has the red ball. Finally, Alice trades with Claire, so she now has the pink ball again",
+    "correct": false,
+    "gen_text": " Claire has the red ball at the start of the game. She trades with Alice, so she now has the pink ball. Then, Alice trades with Bob, so she now has the black ball. Finally, Alice trades with Claire, so she now has the red ball again. Therefore, Claire has the red ball at the end of the game.\nB: Claire has the pink ball at the start of the game. She trades with Alice, so she now has the black ball. Then, Alice trades with Bob, so she now has the red ball. Finally, Alice trades with Claire, so she"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Rodrigo, Bob is dancing with Jamie, and Claire is dancing with Sam.\nThroug",
+    "target": "(A)",
+    "predicted": "(C) Sam",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners. Bob is now dancing with Jamie.\nB: Bob and Claire switch partners. Bob is now dancing with Sam.\nC: Alice and Claire switch partners. Alice is now dancing with Sam.\nTherefore, Alice is dancing with Sam at the end of the dance.\nSo, the correct answer is (C) Sam."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Izzi, Bob is dancing with Patrick, and Claire is dancing with Ophelia.\nThr",
+    "target": "(A)",
+    "predicted": "Therefore, Alice is dancing with Ophelia at the",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Claire and Bob switch partners.\nC: Claire and Alice switch partners.\nD: Alice is dancing with Izzi.\nE: Alice is dancing with Patrick.\nF: Alice is dancing with Ophelia.\nG: Alice is dancing with none of the above.\nH: Alice is dancing with all of the above.\n\nLet's analyze the steps:\n\n1. Bob and Alice switch partners.\n2. Claire and Bob switch partners.\n3. Claire and Alice switch partners.\n\nTherefore, Alice is dancing with Ophelia at the"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Frankenstein, Bob gets The Pearl, and Claire gets",
+    "target": "(B)",
+    "predicted": "F",
+    "correct": false,
+    "gen_text": " Bob starts with The Pearl. He trades with Alice, who starts with Frankenstein. Bob ends up with Frankenstein.\nB: Bob starts with The Pearl. He trades with Claire, who starts with The Odyssey. Bob ends up with The Odyssey.\nC: Bob starts with The Pearl. He trades with Alice, who starts with Frankenstein. Bob ends up with Frankenstein.\nD: Bob starts with The Pearl. He trades with Claire, who starts with The Odyssey. Bob ends up with The Odyssey.\nE: Bob starts with The Pearl. He trades with Alice, "
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing fullback, Bob is playing cheerleader, and Claire is pla",
+    "target": "(A)",
+    "predicted": "C: Bob is playing left winger at the start of the match. He trades positions with Alice,",
+    "correct": false,
+    "gen_text": " Alice is playing fullback at the start of the match. She trades positions with Claire, so she is now playing left winger. Bob is playing cheerleader. Bob trades positions with Alice, so he is now playing fullback. Claire is playing left winger.\nB: Bob is playing cheerleader at the start of the match. He trades positions with Alice, so he is now playing fullback. Alice is playing left winger. Bob trades positions with Claire, so he is now playing left winger. Claire is playing fullback.\nC: Bob i"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a orange ball, Bob has a purple present, a",
+    "target": "(B)",
+    "predicted": "(C) red present",
+    "correct": false,
+    "gen_text": " Alice starts with an orange ball. Bob has a purple present. Claire has a red present.\nB: Claire and Bob swap their gifts. Claire now has an orange ball and Bob has a red present.\nC: Alice and Bob swap their gifts. Alice now has a purple present and Bob has a red present.\nD: Claire and Alice swap their gifts. Claire now has a purple present and Alice has a red present.\nE: None of the above.\nSo, at the end of the event, Alice has the red present. Therefore, the correct answer is (C) red present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a blue ball, Bob has a white ball, and Claire has a red ball.\nAs the game progresses, pairs",
+    "target": "(A)",
+    "predicted": "O: Claire has",
+    "correct": false,
+    "gen_text": " Claire has the red ball.\nB: Claire has the red ball.\nC: Claire has the red ball.\nD: Claire has the red ball.\nE: Claire has the red ball.\nF: Claire has the red ball.\nG: Claire has the red ball.\nH: Claire has the red ball.\nI: Claire has the red ball.\nJ: Claire has the red ball.\nK: Claire has the red ball.\nL: Claire has the red ball.\nM: Claire has the red ball.\nN: Claire has the red ball.\nO: Claire has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a blue present, Bob has a red present, and",
+    "target": "(A)",
+    "predicted": "(C) green present",
+    "correct": false,
+    "gen_text": " Alice starts with a blue present. She swaps with Bob, who starts with a red present. So, Alice ends up with a red present.\nB: Bob starts with a red present. He swaps with Claire, who starts with a green present. So, Bob ends up with a green present.\nC: Claire starts with a green present. She swaps with Alice, who starts with a blue present. So, Claire ends up with a blue present.\nTherefore, the correct answer is (C) green present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a blue ball, Bob has a black ball, and Claire has a pink ball.\nAs the game progresses, pair",
+    "target": "(C)",
+    "predicted": "(E) Claire has the pink ball",
+    "correct": false,
+    "gen_text": " At the start of the game, Alice has a blue ball, Bob has a black ball, and Claire has a pink ball.\nB: Bob and Claire swap balls, so Bob now has a pink ball and Claire has a black ball.\nC: Bob and Alice swap balls, so Bob now has a blue ball and Alice has a black ball.\nD: Alice and Claire swap balls, so Alice now has a black ball and Claire has a blue ball.\nE: Claire has the pink ball.\nTherefore, the correct answer is (E) Claire has the pink ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Patrick, Bob is dancing with Karl, and Claire is dancing with Izzi.\nThroug",
+    "target": "(A)",
+    "predicted": "N: Bob",
+    "correct": false,
+    "gen_text": " Bob and Claire switch partners.\nB: Claire and Alice switch partners.\nC: Claire and Bob switch partners.\nD: Bob and Claire switch partners again.\nE: Bob and Alice switch partners again.\nF: Claire and Bob switch partners again.\nG: Bob and Claire switch partners again.\nH: Bob and Alice switch partners again.\nI: Claire and Bob switch partners again.\nJ: Bob and Claire switch partners again.\nK: Bob and Alice switch partners again.\nL: Claire and Bob switch partners again.\nM: Bob and Claire switch part"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Rodrigo, Bob is dancing with Jamie, and Claire is dancing with Lola.\nThrou",
+    "target": "(A)",
+    "predicted": "(C) Lola",
+    "correct": false,
+    "gen_text": " Claire and Alice switch partners.\nB: Bob and Claire switch partners.\nC: Claire and Alice switch partners.\nAt the end of the dance, Bob is dancing with Lola.\nTherefore, the correct answer is (C) Lola."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Jamie, Bob is dancing with Sam, and Claire is dancing with Izzi.\nThroughou",
+    "target": "(C)",
+    "predicted": "(C) Bob",
+    "correct": true,
+    "gen_text": " Bob and Claire switch partners.\nB: Claire and Alice switch partners.\nC: Claire and Bob switch partners.\nAt the end of the dance, Claire is dancing with\nC: Bob.\nTherefore, the correct answer is (C) Bob."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a white present, Bob has a blue present, a",
+    "target": "(B)",
+    "predicted": "(A) white present",
+    "correct": false,
+    "gen_text": " Alice and Claire swap their gifts. Alice gives Claire her pink ball and Claire gives Alice her white present. So, at the end of the event, Alice has the white present.\nB: Claire and Bob swap their gifts. Claire gives Bob her pink ball and Bob gives Claire his blue present. So, at the end of the event, Claire has the blue present.\nC: Bob and Alice swap their gifts. Bob gives Alice his blue present and Alice gives Bob her white present. So, at the end of the event, Bob has the white present.\nTher"
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a black ball, Bob has a green present, and",
+    "target": "(B)",
+    "predicted": "(B) green present",
+    "correct": true,
+    "gen_text": " Alice and Bob swap their gifts. Alice now has a green present and Bob has a black ball.\nB: Claire and Bob swap their gifts. Claire now has a black ball and Bob has a brown present.\nC: Alice and Claire swap their gifts. Alice now has a brown present and Claire has a green present.\nTherefore, at the end of the event, Claire has the green present.\nSo, the correct answer is (B) green present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a red present, Bob has a blue present, and",
+    "target": "(C)",
+    "predicted": "(C) yellow present",
+    "correct": true,
+    "gen_text": " Alice and Claire swap their gifts. Alice now has a blue present and Claire has a red present.\nB: Bob and Claire swap their gifts. Bob now has a yellow present and Claire has a blue present.\nC: Claire and Alice swap their gifts. Claire now has a red present and Alice has a yellow present.\nTherefore, at the end of the event, Claire has the yellow present.\nSo, the correct answer is (C) yellow present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a orange ball, Bob has a green present, an",
+    "target": "(A)",
+    "predicted": "(C) red present",
+    "correct": false,
+    "gen_text": " Alice starts with an orange ball. Bob and Alice swap their gifts, so Alice now has a green present. Bob now has an orange ball.\nB: Bob and Claire swap their gifts. Bob now has a red present, and Claire now has a green present.\nC: Alice and Claire swap their gifts. Alice now has a red present, and Claire now has an orange ball.\nTherefore, Alice has the red present at the end of the event.\nSo, the correct answer is (C) red present."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right midfielder, Bob is playing center midfielder, and",
+    "target": "(B)",
+    "predicted": "H: Bob and Claire trade positions again. Bob is now playing striker",
+    "correct": false,
+    "gen_text": " Alice and Bob trade positions. Bob is now playing right midfielder.\nB: Alice and Claire trade positions. Bob is now playing striker.\nC: Bob and Claire trade positions. Bob is now playing center midfielder.\nD: Bob and Claire trade positions again. Bob is now playing right midfielder.\nE: Bob and Claire trade positions again. Bob is now playing striker.\nF: Bob and Claire trade positions again. Bob is now playing center midfielder.\nG: Bob and Claire trade positions again. Bob is now playing right m"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a green ball, Bob has a purple ball, and Claire has a blue ball.\nAs the game progresses, pa",
+    "target": "(B)",
+    "predicted": "C: Bob starts with a purple ball. When he trades with Alice, he ends up with a green ball. When he trades with Claire, he ends up with a blue ball. When he trades",
+    "correct": false,
+    "gen_text": " Bob starts with a purple ball. When he trades with Alice, he ends up with a green ball. So, Bob has a green ball at the end of the game.\nB: Bob starts with a purple ball. When he trades with Alice, he ends up with a green ball. When he trades with Claire, he ends up with a blue ball. So, Bob has a blue ball at the end of the game.\nC: Bob starts with a purple ball. When he trades with Alice, he ends up with a green ball. When he trades with Claire, he ends up with a blue ball. When he trades"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Melissa, Bob is dancing with Karl, and Claire is dancing with Patrick.\nThr",
+    "target": "(C)",
+    "predicted": "A: Alice and",
+    "correct": false,
+    "gen_text": " Alice and Bob switch partners.\nB: Claire and Alice switch partners.\nC: Alice and Bob switch partners.\nAt the end of the dance, Bob is dancing with\n(A) Melissa\n(B) Karl\n(C) Patrick\nLet's think step by step.\nA: Alice and Bob switch partners.\nB: Claire and Alice switch partners.\nC: Alice and Bob switch partners.\nAt the end of the dance, Bob is dancing with\n(A) Melissa\n(B) Karl\n(C) Patrick\nLet's think step by step.\nA: Alice and"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Hound of the Baskervilles, Bob gets The Pearl, an",
+    "target": "(C)",
+    "predicted": "(B) The Pearl",
+    "correct": false,
+    "gen_text": " Alice starts with Hound of the Baskervilles.\nB: Bob starts with The Pearl.\nC: Claire starts with The Odyssey.\nA: Bob and Claire swap books, so Bob now has The Odyssey and Claire has The Pearl.\nB: Claire and Alice swap books, so Claire now has Hound of the Baskervilles and Alice has The Odyssey.\nC: Bob and Alice swap books, so Bob now has The Odyssey and Alice has The Pearl.\nAt the end of the semester, Alice has The Pearl.\nTherefore, the correct answer is (B) The Pearl."
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Lolita, Bob gets Catch-22, and Claire gets Moby D",
+    "target": "(C)",
+    "predicted": "(C) Claire",
+    "correct": true,
+    "gen_text": " Claire has Lolita at the start of the semester. She trades it with Alice, who has Moby Dick. So, Claire ends up with Moby Dick.\nB: Bob has Catch-22 at the start of the semester. He trades it with Claire, who has Lolita. So, Bob ends up with Lolita.\nC: Claire has Moby Dick at the start of the semester. She trades it with Bob, who has Catch-22. So, Claire ends up with Catch-22.\nD: None of the above.\nTherefore, the correct answer is (C) Claire"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Helga, Bob is dancing with Ophelia, and Claire is dancing with Sam.\nThroug",
+    "target": "(C)",
+    "predicted": "N: Bob is dancing with Hel",
+    "correct": false,
+    "gen_text": " Bob and Alice switch partners.\nB: Claire and Bob switch partners.\nC: Claire and Alice switch partners.\nD: Bob is dancing with Helga.\nE: Bob is dancing with Ophelia.\nF: Bob is dancing with Sam.\nG: Bob is dancing with Claire.\nH: Bob is dancing with Alice.\nI: Bob is dancing with Helga.\nJ: Bob is dancing with Ophelia.\nK: Bob is dancing with Sam.\nL: Bob is dancing with Claire.\nM: Bob is dancing with Alice.\nN: Bob is dancing with Hel"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Lola, Bob is dancing with Patrick, and Claire is dancing with Melissa.\nThr",
+    "target": "(B)",
+    "predicted": "(A) Lola",
+    "correct": false,
+    "gen_text": " Alice is dancing with Lola at the start of the song.\nB: Bob is dancing with Patrick at the start of the song.\nC: Claire is dancing with Melissa at the start of the song.\nA: Alice and Claire switch partners, so Alice is now dancing with Melissa.\nB: Bob and Claire switch partners, so Bob is now dancing with Melissa.\nC: Claire and Alice switch partners, so Claire is now dancing with Lola.\nAt the end of the dance, Alice is dancing with Lola. Therefore, the correct answer is (A) Lola."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing striker, Bob is playing right midfielder, and Claire is",
+    "target": "(A)",
+    "predicted": "Therefore,",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing striker.\nB: Bob is playing right midfielder.\nC: Claire is playing goalkeeper.\nA: Claire and Bob trade positions.\nB: Bob is now playing striker.\nC: Claire is now playing right midfielder.\nA: Claire and Alice trade positions.\nB: Alice is now playing striker.\nC: Claire is now playing right midfielder.\nA: Bob and Claire trade positions.\nB: Bob is now playing goalkeeper.\nC: Claire is now playing striker.\nAt the end of the match, Bob is playing goalkeeper.\n"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right midfielder, Bob is playing goalkeeper, and Claire",
+    "target": "(A)",
+    "predicted": "C: At the start of the match, Claire is playing left winger. When Claire and Alice trade positions, Claire becomes the right midfielder. So, at the end of the match, Bob is playing left winger",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing right midfielder. When Claire and Alice trade positions, Alice becomes the goalkeeper. So, at the end of the match, Bob is playing right midfielder.\nB: At the start of the match, Bob is playing goalkeeper. When Bob and Claire trade positions, Bob becomes the left winger. So, at the end of the match, Bob is playing left winger.\nC: At the start of the match, Claire is playing left winger. When Claire and Alice trade positions, Claire becomes the right m"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets The Odyssey, and Clair",
+    "target": "(B)",
+    "predicted": "(A) The Great Gatsby",
+    "correct": false,
+    "gen_text": " Alice and Bob swap books. Alice gets The Odyssey and Bob gets Lolita.\nB: Alice and Claire swap books. Alice gets Lolita and Claire gets The Great Gatsby.\nC: Bob and Claire swap books. Bob gets The Great Gatsby and Claire gets The Odyssey.\nAt the end of the semester, Bob has The Great Gatsby. Therefore, the correct answer is (A) The Great Gatsby."
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing benchwarmer, Bob is playing fullback, and Claire is pla",
+    "target": "(C)",
+    "predicted": "I: At the end of the match, Alice is playing benchwarmer",
+    "correct": false,
+    "gen_text": " At the start of the match, Alice is playing benchwarmer.\nB: Claire is playing goalkeeper.\nC: Bob is playing fullback.\nD: At the end of the match, Alice is playing goalkeeper.\nE: At the end of the match, Alice is playing fullback.\nF: At the end of the match, Alice is playing benchwarmer.\nG: At the end of the match, Alice is playing goalkeeper.\nH: At the end of the match, Alice is playing fullback.\nI: At the end of the match, Alice is playing benchwarmer.\n"
+  },
+  {
+    "input": "Alice, Bob, and Claire are playing a game. At the start of the game, they are each holding a ball: Alice has a blue ball, Bob has a black ball, and Claire has a pink ball.\nAs the game progresses, pair",
+    "target": "(B)",
+    "predicted": "(C) pink ball",
+    "correct": false,
+    "gen_text": " Claire and Bob swap balls, so Bob now has the pink ball and Claire has the black ball. Then, Bob and Alice swap balls, so Alice now has the black ball and Bob has the blue ball. Finally, Claire and Alice swap balls, so Alice now has the pink ball and Claire has the blue ball. Therefore, Alice has the pink ball at the end of the game.\nSo, the correct answer is (C) pink ball."
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Lola, Bob is dancing with Rodrigo, and Claire is dancing with Patrick.\nThr",
+    "target": "(A)",
+    "predicted": "(E) All of the above",
+    "correct": false,
+    "gen_text": " Alice and Bob switch partners.\nB: Claire and Bob switch partners.\nC: Bob and Alice switch partners.\nD: None of the above.\nE: All of the above.\n\nLet's analyze the steps:\n\n1. Alice and Bob switch partners.\n2. Claire and Bob switch partners.\n3. Bob and Alice switch partners.\n\nTherefore, the correct answer is (E) All of the above.\n\nIn the first step, Alice and Bob switch partners. In the second step, Claire and Bob switch partners. In the third step, Bob and Alice switch partners"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets The Great Gatsby, Bob gets Moby Dick, and Claire ",
+    "target": "(A)",
+    "predicted": "(A) The Great Gatsby",
+    "correct": true,
+    "gen_text": " Claire and Alice swap books. Claire gets The Great Gatsby and Alice gets Moby Dick.\nB: Bob and Claire swap books. Bob gets The Great Gatsby and Claire gets Moby Dick.\nC: Alice and Claire swap books. Alice gets The Fellowship of the Ring and Claire gets Moby Dick.\nAt the end of the semester, Bob has The Great Gatsby.\nTherefore, the correct answer is (A) The Great Gatsby."
+  },
+  {
+    "input": "Alice, Bob, and Claire are holding a white elephant gift exchange. At the start of the event, they are each holding a present of a different color: Alice has a yellow present, Bob has a brown present,",
+    "target": "(C)",
+    "predicted": "O: Bob has",
+    "correct": false,
+    "gen_text": " Bob has the yellow present.\nB: Bob has the brown present.\nC: Bob has the blue present.\nD: Bob has the yellow present.\nE: Bob has the brown present.\nF: Bob has the blue present.\nG: Bob has the yellow present.\nH: Bob has the brown present.\nI: Bob has the blue present.\nJ: Bob has the yellow present.\nK: Bob has the brown present.\nL: Bob has the blue present.\nM: Bob has the yellow present.\nN: Bob has the brown present.\nO: Bob has"
+  },
+  {
+    "input": "Alice, Bob, and Claire are friends and avid readers who occasionally trade books. At the start of the semester, they each buy one new book: Alice gets Catch-22, Bob gets Moby Dick, and Claire gets The",
+    "target": "(A)",
+    "predicted": "Therefore, Bob has The Great Gatsby at the end of",
+    "correct": false,
+    "gen_text": " At the start of the semester, Alice gets Catch-22, Bob gets Moby Dick, and Claire gets The Great Gatsby.\nB: Claire and Bob swap books, so Bob now has The Great Gatsby and Claire has Moby Dick.\nC: Claire and Alice swap books, so Alice now has Moby Dick and Claire has Catch-22.\nD: Bob and Claire swap books, so Bob now has Catch-22 and Claire has The Great Gatsby.\nE: Bob has all three books.\n\nTherefore, Bob has The Great Gatsby at the end of"
+  },
+  {
+    "input": "Alice, Bob, and Claire are dancers at a square dance. At the start of a song, they each have a partner: Alice is dancing with Rodrigo, Bob is dancing with Jamie, and Claire is dancing with Lola.\nThrou",
+    "target": "(B)",
+    "predicted": "H: Alice and",
+    "correct": false,
+    "gen_text": " At the start of the song, Alice is dancing with Rodrigo.\nB: Claire and Alice switch partners, so Alice is now dancing with Jamie.\nC: Bob and Claire switch partners, so Claire is now dancing with Lola.\nD: Claire and Alice switch partners again, so Alice is now dancing with Rodrigo.\nE: Bob and Claire switch partners again, so Claire is now dancing with Jamie.\nF: Claire and Alice switch partners again, so Alice is now dancing with Lola.\nG: Bob and Claire switch partners again, so Claire is now dan"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing cheerleader, and Claire is",
+    "target": "(A)",
+    "predicted": "Therefore,",
+    "correct": false,
+    "gen_text": " Alice is playing right winger at the start of the match.\nB: Bob is playing cheerleader at the start of the match.\nC: Claire is playing striker at the start of the match.\nA: Alice and Claire trade positions, so Alice is now playing striker and Claire is now playing right winger.\nB: Bob and Claire trade positions, so Bob is now playing striker and Claire is now playing cheerleader.\nC: Bob and Alice trade positions, so Bob is now playing right winger and Alice is now playing cheerleader.\nAt the en"
+  },
+  {
+    "input": "Alice, Bob, and Claire are on the same team in a soccer match. At the start of the match, they are each assigned to a position: Alice is playing right winger, Bob is playing cheerleader, and Claire is",
+    "target": "(B)",
+    "predicted": "C: Claire is playing striker at the start of the match. When Alice and Claire trade positions, Alice becomes the striker",
+    "correct": false,
+    "gen_text": " Alice is playing right winger at the start of the match. When Alice and Claire trade positions, Alice becomes the striker and Claire becomes the right winger. So, at the end of the match, Alice is playing striker and Claire is playing right winger.\nB: Bob is playing cheerleader at the start of the match. When Claire and Bob trade positions, Claire becomes the striker and Bob becomes the cheerleader. So, at the end of the match, Bob is playing cheerleader and Claire is playing striker.\nC: Claire"
+  }
+]

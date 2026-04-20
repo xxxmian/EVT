@@ -1,0 +1,47 @@
+{
+  "condition": "late",
+  "model": "Emu3-Chat",
+  "target_layers": [
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "description": "Remove text\u2194visual axis from hidden states at layers [16, 17, 18, 19, 20, 21, 22, 23]",
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.424,
+      "n_examples": 250,
+      "n_correct": 106
+    },
+    "geometric_shapes": {
+      "group": "spatial",
+      "accuracy": 0.0,
+      "n_examples": 250,
+      "n_correct": 0
+    },
+    "tracking_shuffled_objects_three_objects": {
+      "group": "grayzone",
+      "accuracy": 0.004,
+      "n_examples": 250,
+      "n_correct": 1
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.404,
+      "n_examples": 250,
+      "n_correct": 101
+    },
+    "multistep_arithmetic_two": {
+      "group": "control",
+      "accuracy": 0.044,
+      "n_examples": 250,
+      "n_correct": 11
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "model": "32B",
+  "block": "early",
+  "n_samples": 150,
+  "n_random": 5,
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.18,
+      "n": 150
+    },
+    "boolean_expressions": {
+      "accuracy": 0.9,
+      "n": 150
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.8933333333333333,
+      "n": 150
+    }
+  },
+  "real_axis": {
+    "navigate": {
+      "accuracy": 0.5733333333333334,
+      "n": 150,
+      "delta": 0.39333333333333337
+    },
+    "boolean_expressions": {
+      "accuracy": 0.78,
+      "n": 150,
+      "delta": -0.12
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.04,
+      "n": 150,
+      "delta": -0.8533333333333333
+    }
+  },
+  "random_runs": [
+    {
+      "seed": 0,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.29333333333333333,
+          "n": 150,
+          "delta": 0.11333333333333334
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9066666666666666,
+          "n": 150,
+          "delta": 0.006666666666666599
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8933333333333333,
+          "n": 150,
+          "delta": 0.0
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.2866666666666667,
+          "n": 150,
+          "delta": 0.10666666666666669
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9,
+          "n": 150,
+          "delta": 0.0
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.9,
+          "n": 150,
+          "delta": 0.00666666666666671
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.28,
+          "n": 150,
+          "delta": 0.10000000000000003
+        },
+        "boolean_expressions": {
+          "accuracy": 0.8933333333333333,
+          "n": 150,
+          "delta": -0.00666666666666671
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.8933333333333333,
+          "n": 150,
+          "delta": 0.0
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.2,
+          "n": 150,
+          "delta": 0.020000000000000018
+        },
+        "boolean_expressions": {
+          "accuracy": 0.9066666666666666,
+          "n": 150,
+          "delta": 0.006666666666666599
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.9,
+          "n": 150,
+          "delta": 0.00666666666666671
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.16666666666666666,
+          "n": 150,
+          "delta": -0.013333333333333336
+        },
+        "boolean_expressions": {
+          "accuracy": 0.8933333333333333,
+          "n": 150,
+          "delta": -0.00666666666666671
+        },
+        "reasoning_about_colored_objects": {
+          "accuracy": 0.9,
+          "n": 150,
+          "delta": 0.00666666666666671
+        }
+      }
+    }
+  ]
+}

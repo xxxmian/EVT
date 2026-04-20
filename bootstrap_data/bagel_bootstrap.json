@@ -1,0 +1,44 @@
+{
+  "model": "bagel",
+  "config": {
+    "spatial_tasks": [
+      "navigate",
+      "reasoning_about_colored_objects"
+    ],
+    "control_tasks": [
+      "boolean_expressions",
+      "logical_deduction_three_objects",
+      "hyperbaton"
+    ],
+    "n_samples": 250,
+    "description": "BAGEL-7B-MoT, final L21-27, \u03b1=0.5, Gen DiffMean (real COCO)"
+  },
+  "point_dd": 0.16799999999999998,
+  "ci_95": [
+    0.10733333333333328,
+    0.22999999999999987
+  ],
+  "n_boot": 10000,
+  "per_task": {
+    "navigate": {
+      "baseline": 0.58,
+      "intervention": 0.048
+    },
+    "reasoning_about_colored_objects": {
+      "baseline": 0.552,
+      "intervention": 0.076
+    },
+    "boolean_expressions": {
+      "baseline": 0.7,
+      "intervention": 0.208
+    },
+    "logical_deduction_three_objects": {
+      "baseline": 0.848,
+      "intervention": 0.556
+    },
+    "hyperbaton": {
+      "baseline": 0.78,
+      "intervention": 0.556
+    }
+  }
+}

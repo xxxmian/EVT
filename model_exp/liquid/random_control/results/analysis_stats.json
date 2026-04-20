@@ -1,0 +1,170 @@
+{
+  "model": "Liquid_V1_7B",
+  "target_layers": "L21-27 (final)",
+  "text_visual_axis": {
+    "navigate_acc": 0.448,
+    "boolean_acc": 0.572,
+    "navigate_drop": 0.10000000000000003,
+    "boolean_drop": -0.02399999999999991,
+    "dd_score": 0.12399999999999994
+  },
+  "baseline": {
+    "navigate": 0.548,
+    "boolean_expressions": 0.548
+  },
+  "control_directions": {
+    "n_random": 20,
+    "n_matched": 2,
+    "n_total": 22
+  },
+  "navigate_drop_stats": {
+    "control_mean": -0.00018181818181812646,
+    "control_std": 0.0490858583260322,
+    "control_min": -0.05999999999999994,
+    "control_max": 0.12800000000000006,
+    "n_exceed": 2,
+    "empirical_p": 0.13043478260869565
+  },
+  "dd_score_stats": {
+    "control_mean": -0.009818181818181771,
+    "control_std": 0.03552673303767991,
+    "control_min": -0.05999999999999994,
+    "control_max": 0.06000000000000005,
+    "n_exceed": 0,
+    "empirical_p": 0.043478260869565216
+  },
+  "per_direction": {
+    "matched_00": {
+      "nav_drop": 0.12400000000000005,
+      "bool_drop": 0.07600000000000007,
+      "dd": 0.04799999999999999,
+      "type": "matched"
+    },
+    "matched_01": {
+      "nav_drop": 0.12800000000000006,
+      "bool_drop": 0.07200000000000006,
+      "dd": 0.055999999999999994,
+      "type": "matched"
+    },
+    "random_00": {
+      "nav_drop": 0.016000000000000014,
+      "bool_drop": 0.01200000000000001,
+      "dd": 0.0040000000000000036,
+      "type": "random"
+    },
+    "random_01": {
+      "nav_drop": 0.0,
+      "bool_drop": 0.0,
+      "dd": 0.0,
+      "type": "random"
+    },
+    "random_02": {
+      "nav_drop": -0.027999999999999914,
+      "bool_drop": 0.0040000000000000036,
+      "dd": -0.03199999999999992,
+      "type": "random"
+    },
+    "random_03": {
+      "nav_drop": 0.05600000000000005,
+      "bool_drop": 0.0,
+      "dd": 0.05600000000000005,
+      "type": "random"
+    },
+    "random_04": {
+      "nav_drop": -0.051999999999999935,
+      "bool_drop": -0.01200000000000001,
+      "dd": -0.039999999999999925,
+      "type": "random"
+    },
+    "random_05": {
+      "nav_drop": -0.027999999999999914,
+      "bool_drop": -0.008000000000000007,
+      "dd": -0.019999999999999907,
+      "type": "random"
+    },
+    "random_06": {
+      "nav_drop": 0.016000000000000014,
+      "bool_drop": 0.008000000000000007,
+      "dd": 0.008000000000000007,
+      "type": "random"
+    },
+    "random_07": {
+      "nav_drop": -0.015999999999999903,
+      "bool_drop": 0.0,
+      "dd": -0.015999999999999903,
+      "type": "random"
+    },
+    "random_08": {
+      "nav_drop": -0.019999999999999907,
+      "bool_drop": 0.008000000000000007,
+      "dd": -0.027999999999999914,
+      "type": "random"
+    },
+    "random_09": {
+      "nav_drop": -0.019999999999999907,
+      "bool_drop": 0.01200000000000001,
+      "dd": -0.03199999999999992,
+      "type": "random"
+    },
+    "random_10": {
+      "nav_drop": -0.03199999999999992,
+      "bool_drop": 0.016000000000000014,
+      "dd": -0.04799999999999993,
+      "type": "random"
+    },
+    "random_11": {
+      "nav_drop": -0.01200000000000001,
+      "bool_drop": 0.008000000000000007,
+      "dd": -0.020000000000000018,
+      "type": "random"
+    },
+    "random_12": {
+      "nav_drop": -0.051999999999999935,
+      "bool_drop": 0.008000000000000007,
+      "dd": -0.05999999999999994,
+      "type": "random"
+    },
+    "random_13": {
+      "nav_drop": -0.027999999999999914,
+      "bool_drop": 0.0040000000000000036,
+      "dd": -0.03199999999999992,
+      "type": "random"
+    },
+    "random_14": {
+      "nav_drop": -0.019999999999999907,
+      "bool_drop": 0.01200000000000001,
+      "dd": -0.03199999999999992,
+      "type": "random"
+    },
+    "random_15": {
+      "nav_drop": 0.05600000000000005,
+      "bool_drop": -0.0040000000000000036,
+      "dd": 0.06000000000000005,
+      "type": "random"
+    },
+    "random_16": {
+      "nav_drop": -0.05999999999999994,
+      "bool_drop": 0.0,
+      "dd": -0.05999999999999994,
+      "type": "random"
+    },
+    "random_17": {
+      "nav_drop": -0.0040000000000000036,
+      "bool_drop": 0.0,
+      "dd": -0.0040000000000000036,
+      "type": "random"
+    },
+    "random_18": {
+      "nav_drop": -0.008000000000000007,
+      "bool_drop": -0.008000000000000007,
+      "dd": 0.0,
+      "type": "random"
+    },
+    "random_19": {
+      "nav_drop": -0.019999999999999907,
+      "bool_drop": 0.0040000000000000036,
+      "dd": -0.02399999999999991,
+      "type": "random"
+    }
+  }
+}

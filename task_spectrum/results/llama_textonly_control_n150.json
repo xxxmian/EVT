@@ -1,0 +1,174 @@
+{
+  "experiment": "llama_textonly_control",
+  "llama_model": "huggyllama/llama-7b",
+  "axis_source": "chameleon-7b_embedding_centroid_diff",
+  "intervention_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "alpha": 1.0,
+  "n_samples": 150,
+  "n_random": 5,
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.5666666666666667,
+      "correct": 85,
+      "n": 150
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.16666666666666666,
+      "correct": 25,
+      "n": 150
+    },
+    "web_of_lies": {
+      "accuracy": 0.4533333333333333,
+      "correct": 68,
+      "n": 150
+    },
+    "boolean_expressions": {
+      "accuracy": 0.6733333333333333,
+      "correct": 101,
+      "n": 150
+    }
+  },
+  "chameleon_axis": {
+    "navigate": {
+      "accuracy": 0.5466666666666666,
+      "correct": 82,
+      "n": 150
+    },
+    "reasoning_about_colored_objects": {
+      "accuracy": 0.16,
+      "correct": 24,
+      "n": 150
+    },
+    "web_of_lies": {
+      "accuracy": 0.4533333333333333,
+      "correct": 68,
+      "n": 150
+    },
+    "boolean_expressions": {
+      "accuracy": 0.7066666666666667,
+      "correct": 106,
+      "n": 150
+    }
+  },
+  "random_runs": [
+    {
+      "navigate": {
+        "accuracy": 0.56,
+        "correct": 84,
+        "n": 150
+      },
+      "reasoning_about_colored_objects": {
+        "accuracy": 0.16666666666666666,
+        "correct": 25,
+        "n": 150
+      },
+      "web_of_lies": {
+        "accuracy": 0.4533333333333333,
+        "correct": 68,
+        "n": 150
+      },
+      "boolean_expressions": {
+        "accuracy": 0.6866666666666666,
+        "correct": 103,
+        "n": 150
+      }
+    },
+    {
+      "navigate": {
+        "accuracy": 0.5733333333333334,
+        "correct": 86,
+        "n": 150
+      },
+      "reasoning_about_colored_objects": {
+        "accuracy": 0.17333333333333334,
+        "correct": 26,
+        "n": 150
+      },
+      "web_of_lies": {
+        "accuracy": 0.4533333333333333,
+        "correct": 68,
+        "n": 150
+      },
+      "boolean_expressions": {
+        "accuracy": 0.6933333333333334,
+        "correct": 104,
+        "n": 150
+      }
+    },
+    {
+      "navigate": {
+        "accuracy": 0.58,
+        "correct": 87,
+        "n": 150
+      },
+      "reasoning_about_colored_objects": {
+        "accuracy": 0.19333333333333333,
+        "correct": 29,
+        "n": 150
+      },
+      "web_of_lies": {
+        "accuracy": 0.4533333333333333,
+        "correct": 68,
+        "n": 150
+      },
+      "boolean_expressions": {
+        "accuracy": 0.68,
+        "correct": 102,
+        "n": 150
+      }
+    },
+    {
+      "navigate": {
+        "accuracy": 0.5733333333333334,
+        "correct": 86,
+        "n": 150
+      },
+      "reasoning_about_colored_objects": {
+        "accuracy": 0.18,
+        "correct": 27,
+        "n": 150
+      },
+      "web_of_lies": {
+        "accuracy": 0.4533333333333333,
+        "correct": 68,
+        "n": 150
+      },
+      "boolean_expressions": {
+        "accuracy": 0.68,
+        "correct": 102,
+        "n": 150
+      }
+    },
+    {
+      "navigate": {
+        "accuracy": 0.5666666666666667,
+        "correct": 85,
+        "n": 150
+      },
+      "reasoning_about_colored_objects": {
+        "accuracy": 0.16666666666666666,
+        "correct": 25,
+        "n": 150
+      },
+      "web_of_lies": {
+        "accuracy": 0.4533333333333333,
+        "correct": 68,
+        "n": 150
+      },
+      "boolean_expressions": {
+        "accuracy": 0.6866666666666666,
+        "correct": 103,
+        "n": 150
+      }
+    }
+  ]
+}

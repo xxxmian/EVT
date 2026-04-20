@@ -1,0 +1,39 @@
+{
+  "condition": "single_28",
+  "target_layers": [
+    28
+  ],
+  "description": "Remove text\u2194visual axis from hidden states at layers [28]",
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.396,
+      "n_examples": 250,
+      "n_correct": 99
+    },
+    "geometric_shapes": {
+      "group": "spatial",
+      "accuracy": 0.0,
+      "n_examples": 250,
+      "n_correct": 0
+    },
+    "tracking_shuffled_objects_three_objects": {
+      "group": "grayzone",
+      "accuracy": 0.188,
+      "n_examples": 250,
+      "n_correct": 47
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.44,
+      "n_examples": 250,
+      "n_correct": 110
+    },
+    "multistep_arithmetic_two": {
+      "group": "control",
+      "accuracy": 0.04,
+      "n_examples": 250,
+      "n_correct": 10
+    }
+  }
+}

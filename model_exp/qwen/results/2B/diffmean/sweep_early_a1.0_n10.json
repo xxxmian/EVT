@@ -1,0 +1,36 @@
+{
+  "model": "2B",
+  "hf_id": "Qwen/Qwen3-VL-2B-Instruct",
+  "n_samples": 10,
+  "num_layers": 28,
+  "baseline": {
+    "navigate": {
+      "accuracy": 0.6,
+      "n": 10
+    },
+    "boolean_expressions": {
+      "accuracy": 0.8,
+      "n": 10
+    }
+  },
+  "interventions": [
+    {
+      "block": "early",
+      "alpha": 1.0,
+      "layers": [
+        0,
+        6
+      ],
+      "tasks": {
+        "navigate": {
+          "accuracy": 0.5,
+          "delta": -0.09999999999999998
+        },
+        "boolean_expressions": {
+          "accuracy": 0.4,
+          "delta": -0.4
+        }
+      }
+    }
+  ]
+}

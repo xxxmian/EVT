@@ -1,0 +1,1752 @@
+[
+  {
+    "input": "Move 5 units right. Move 4 units right. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units down. Move 5 units right. Move 4 units left. Move 5 units left. Move 3 units right. Move 1 units right. Move 5 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units left. Move 5 units left. Move 2 units down. Move 5 units up. Move 5 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The starting point is the",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\nThe sequence of moves is:\n\n1. Move 5 units left.\n2. Move 5 units left.\n3. Move 2 units down.\n4. Move 5 units up.\n5. Move 5 units left.\n\nThe starting point is the"
+  },
+  {
+    "input": "Move 5 units right. Move 5 units up. Move 1 units down. Move 4 units down. Move 5 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units up. Move 4 units right. Move 2 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units up.\nB: Move 4 units right.\nC: Move 2 units up.\nD: Move 4 units left.\nE: Move 2 units down.\nF: Move 4 units right.\nG: Move 2 units up.\nH: Move 4 units left.\nI: Move 2 units down.\nJ: Move 4 units right.\nK: Move 2 units up.\nL: Move 4 units left.\nM: Move 2 units down.\nN: Move 4 units right.\nO: Move "
+  },
+  {
+    "input": "Move 4 units down. Move 3 units right. Move 2 units down. Move 3 units left. Move 6 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units right. Move 4 units right. Move 3 units down. Move 6 units left. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units up. Move 3 units left. Move 5 units left. Move 5 units up. Move 2 units up. Move 8 units right. Move 10 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "7. Move 10",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 3 units up.\n2. Move 3 units left.\n3. Move 5 units left.\n4. Move 5 units up.\n5. Move 2 units up.\n6. Move 8 units right.\n7. Move 10"
+  },
+  {
+    "input": "Move 1 units right. Move 5 units down. Move 5 units left. Move 2 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 1 unit right.\nB: Move 5 units down.\nC: Move 5 units left.\nD: Move 2 units down.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 1 unit right.\nB) Move 5 units down.\nC) Move 5 units left.\nD) Move 2 units down.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 5 units up. Move 1 units right. Move 3 units left. Move 1 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "D) Move 1 units left",
+    "correct": false,
+    "gen_text": " Move 5 units up\nB: Move 1 units right\nC: Move 3 units left\nD: Move 1 units left\nE: Return to the starting point\n\nWhat is the next step?\n\nA) Move 5 units up\nB) Move 1 units right\nC) Move 3 units left\nD) Move 1 units left\nE) Return to the starting point\n\nWhat is the next step?\n\nA) Move 5 units up\nB) Move 1 units right\nC) Move 3 units left\nD) Move 1 units left\n"
+  },
+  {
+    "input": "Move 1 units right. Move 3 units left. Move 5 units up. Move 5 units up. Move 2 units right. Move 10 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units down. Move 4 units left. Move 5 units down. Move 4 units right. Move 7 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units right. Move 3 units left. Move 4 units down. Move 3 units down. Move 3 units right. Move 1 units left. Move 7 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "The starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 1 unit right\n2. Move 3 units left\n3. Move 4 units down\n4. Move 3 units down\n5. Move 3 units right\n6. Move 1 unit left\n7. Move 7 units up\n\nThe starting point"
+  },
+  {
+    "input": "Move 4 units down. Move 4 units left. Move 1 units up. Move 2 units right. Move 2 units left. Move 4 units right. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units right. Move 4 units left. Move 1 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "What is the",
+    "correct": false,
+    "gen_text": " Move 3 units right.\nB: Move 4 units left.\nC: Move 1 units right.\nD: Return to the starting point.\n\nWhat is the next step?\n\nA) Move 3 units right.\nB) Move 4 units left.\nC) Move 1 units right.\nD) Return to the starting point.\n\nWhat is the next step?\n\nA) Move 3 units right.\nB) Move 4 units left.\nC) Move 1 units right.\nD) Return to the starting point.\n\nWhat is the"
+  },
+  {
+    "input": "Move 1 units right. Move 3 units down. Move 1 units left. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 1 units right.\nB: Move 3 units down.\nC: Move 1 units left.\nD: Move 3 units up.\nE: Return to the starting point.\n\nWhat is the next step in this sequence?\n\nA) Move 1 units right.\nB) Move 3 units down.\nC) Move 1 units left.\nD) Move 3 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 3 units up. Move 5 units down. Move 3 units up. Move 2 units down. Move 2 units right. Move 2 units left. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units down. Move 2 units up. Move 1 units right. Move 1 units down. Move 1 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 1 unit down.\nB: Move 2 units up.\nC: Move 1 unit right.\nD: Move 1 unit down.\nE: Move 1 unit left.\nF: Move 1 unit down.\nG: Move 2 units up.\nH: Move 1 unit right.\nI: Move 1 unit down.\nJ: Move 1 unit left.\nK: Move 1 unit down.\nL: Move 2 units up.\nM: Move 1 unit right.\nN: Move 1 unit down.\nO: Move "
+  },
+  {
+    "input": "Move 4 units up. Move 5 units up. Move 4 units left. Move 2 units up. Move 4 units right. Move 11 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units right. Move 2 units up. Move 1 units right. Move 3 units up. Move 3 units left. Move 5 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "G",
+    "correct": false,
+    "gen_text": " Move 2 units right.\nB: Move 2 units up.\nC: Move 1 units right.\nD: Move 3 units up.\nE: Move 3 units left.\nF: Move 5 units down.\nG: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 2 units right.\nB: Move 2 units up.\nC: Move 1 units right.\nD: Move 3 units up.\nE: Move 3 units left.\nF: Move 5 units down.\nG"
+  },
+  {
+    "input": "Move 2 units right. Move 4 units up. Move 2 units up. Move 1 units up. Move 2 units right. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units down. Move 1 units left. Move 1 units up. Move 1 units right. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "So, the correct answer",
+    "correct": false,
+    "gen_text": " Move 5 units down.\nB: Move 1 units left.\nC: Move 1 units up.\nD: Move 1 units right.\nE: Move 4 units up.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: Yes, I returned to the starting point.\n\nSo, the correct answer"
+  },
+  {
+    "input": "Move 2 units up. Move 2 units right. Move 2 units down. Move 1 units up. Move 2 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 2 units up.\nB: Move 2 units right.\nC: Move 2 units down.\nD: Move 1 units up.\nE: Move 2 units left.\nF: Move 1 units down.\nG: Move 2 units up.\nH: Move 2 units right.\nI: Move 2 units down.\nJ: Move 1 units up.\nK: Move 2 units left.\nL: Move 1 units down.\nM: Move 2 units up.\nN: Move 2 units right.\nO: Move "
+  },
+  {
+    "input": "Move 1 units left. Move 3 units left. Move 3 units left. Move 4 units left. Move 11 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 4 units left. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 4 units left.\nC: Move 2 units right.\nD: Move 4 units down.\nE: Move 4 units left.\nF: Move 2 units right.\nG: Move 4 units down.\nH: Move 4 units left.\nI: Move 2 units right.\nJ: Move 4 units down.\nK: Move 4 units left.\nL: Move 2 units right.\nM: Move 4 units down.\nN: Move 4 units left.\nO: Move "
+  },
+  {
+    "input": "Move 2 units down. Move 4 units down. Move 6 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 4 units up. Move 1 units right. Move 2 units down. Move 5 units down. Move 1 units left. Move 2 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units down. Move 3 units up. Move 3 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 2 units down.\nB: Move 3 units up.\nC: Move 3 units left.\nD: Move 2 units down.\nE: Move 3 units up.\nF: Move 3 units left.\nG: Move 2 units down.\nH: Move 3 units up.\nI: Move 3 units left.\nJ: Move 2 units down.\nK: Move 3 units up.\nL: Move 3 units left.\nM: Move 2 units down.\nN: Move 3 units up.\nO: Move "
+  },
+  {
+    "input": "Move 4 units up. Move 3 units up. Move 5 units up. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The final position is 4 units up and 1 unit down from the",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 4 units up.\n2. Move 3 units up.\n3. Move 5 units up.\n4. Move 1 units down.\n\nThe final position is 4 units up and 1 unit down from the"
+  },
+  {
+    "input": "Move 2 units down. Move 2 units up. Move 2 units right. Move 5 units down. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 2 units right. Move 3 units up. Move 5 units right. Move 2 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "Therefore, the",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 2 units right.\nC: Move 3 units up.\nD: Move 5 units right.\nE: Move 2 units down.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nTherefore, the"
+  },
+  {
+    "input": "Move 4 units left. Move 3 units down. Move 3 units up. Move 1 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 4 units left.\nB: Move 3 units down.\nC: Move 3 units up.\nD: Move 1 units right.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 4 units left.\nB) Move 3 units down.\nC) Move 3 units up.\nD) Move 1 units right.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 4 units up. Move 5 units right. Move 5 units left. Move 4 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "The sequence is a pattern of moving 4 units up",
+    "correct": false,
+    "gen_text": " Move 4 units up\nB: Move 5 units right\nC: Move 5 units left\nD: Move 4 units down\nE: Return to the starting point\n\nWhat is the next step in the sequence?\n\nA) Move 4 units up\nB) Move 5 units right\nC) Move 5 units left\nD) Move 4 units down\nE) Return to the starting point\n\nThe next step in the sequence would be:\n\nE) Return to the starting point\n\nExplanation:\n\nThe sequence is a pattern of moving 4 units up"
+  },
+  {
+    "input": "Move 2 units up. Move 1 units left. Move 1 units left. Move 2 units left. Move 4 units left. Move 5 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units right. Move 2 units left. Move 3 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "What is the",
+    "correct": false,
+    "gen_text": " Move 4 units right.\nB: Move 2 units left.\nC: Move 3 units down.\nD: Return to the starting point.\n\nWhat is the next step?\n\nA) Move 4 units right.\nB) Move 2 units left.\nC) Move 3 units down.\nD) Return to the starting point.\n\nWhat is the next step?\n\nA) Move 4 units right.\nB) Move 2 units left.\nC) Move 3 units down.\nD) Return to the starting point.\n\nWhat is the"
+  },
+  {
+    "input": "Move 3 units down. Move 4 units up. Move 5 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 3 units down.\nB: Move 4 units up.\nC: Move 5 units left.\nD: Move 3 units down.\nE: Move 4 units up.\nF: Move 5 units left.\nG: Move 3 units down.\nH: Move 4 units up.\nI: Move 5 units left.\nJ: Move 3 units down.\nK: Move 4 units up.\nL: Move 5 units left.\nM: Move 3 units down.\nN: Move 4 units up.\nO: Move "
+  },
+  {
+    "input": "Move 5 units up. Move 4 units up. Move 3 units right. Move 3 units left. Move 9 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units up. Move 4 units up. Move 2 units up. Move 3 units left. Move 4 units right. Move 1 units left. Move 8 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units down. Move 5 units left. Move 4 units left. Move 4 units right. Move 1 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units right. Move 1 units up. Move 2 units down. Move 1 units up. Move 4 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "So, the correct answer",
+    "correct": false,
+    "gen_text": " Move 3 units right.\nB: Move 1 units up.\nC: Move 2 units down.\nD: Move 1 units up.\nE: Move 4 units right.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: Yes, I returned to the starting point.\n\nSo, the correct answer"
+  },
+  {
+    "input": "Move 5 units left. Move 3 units up. Move 4 units right. Move 5 units down. Move 4 units right. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E: No, I did not return to",
+    "correct": true,
+    "gen_text": " Move 5 units left.\nB: Move 3 units up.\nC: Move 4 units right.\nD: Move 5 units down.\nE: Move 4 units right.\nF: Move 1 units down.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to"
+  },
+  {
+    "input": "Move 5 units down. Move 2 units down. Move 5 units left. Move 1 units up. Move 3 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units up. Move 5 units down. Move 2 units down. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "Q:",
+    "correct": false,
+    "gen_text": " Move 5 units up\nB: Move 5 units down\nC: Move 2 units down\nD: Move 2 units right\nE: Move 5 units up\nF: Move 5 units down\nG: Move 2 units down\nH: Move 2 units right\nI: Move 5 units up\nJ: Move 5 units down\nK: Move 2 units down\nL: Move 2 units right\nM: Move 5 units up\nN: Move 5 units down\nO: Move 2 units down\nP: Move 2 units right\nQ:"
+  },
+  {
+    "input": "Move 1 units right. Move 4 units down. Move 1 units up. Move 3 units down. Move 2 units down. Move 3 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units down. Move 1 units left. Move 1 units right. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 3 units down.\nB: Move 1 units left.\nC: Move 1 units right.\nD: Move 3 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 3 units down.\nB) Move 1 units left.\nC) Move 1 units right.\nD) Move 3 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 1 units right. Move 1 units left. Move 2 units down. Move 5 units left. Move 1 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units right. Move 5 units right. Move 4 units right. Move 4 units right. Move 14 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units left. Move 1 units left. Move 4 units down. Move 4 units up. Move 4 units right. Move 1 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units right. Move 4 units down. Move 5 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units right.\nB: Move 4 units down.\nC: Move 5 units left.\nD: Move 4 units right.\nE: Move 4 units down.\nF: Move 5 units left.\nG: Move 4 units right.\nH: Move 4 units down.\nI: Move 5 units left.\nJ: Move 4 units right.\nK: Move 4 units down.\nL: Move 5 units left.\nM: Move 4 units right.\nN: Move 4 units down.\nO: Move "
+  },
+  {
+    "input": "Move 3 units up. Move 2 units down. Move 1 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 3 units up\n2. Move 2 units down\n3. Move 1 unit down\n\nIf we follow these steps, we will end up at the starting point. Therefore, the correct answer is A: Yes, I returned"
+  },
+  {
+    "input": "Move 1 units left. Move 3 units right. Move 2 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is the correct answer?\n\nA: Yes, I did return to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 1 unit left.\n2. Move 3 units right.\n3. Move 2 units left.\n\nThe final position is the same as the starting position, so the answer is A."
+  },
+  {
+    "input": "Move 1 units up. Move 4 units right. Move 4 units left. Move 2 units right. Move 3 units up. Move 2 units left. Move 4 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 5 units down. Move 3 units up. Move 2 units up. Move 1 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units left. Move 5 units up. Move 2 units down. Move 5 units right. Move 5 units up. Move 4 units left. Move 8 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "7. Move 8 units",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 1 unit left.\n2. Move 5 units up.\n3. Move 2 units down.\n4. Move 5 units right.\n5. Move 5 units up.\n6. Move 4 units left.\n7. Move 8 units"
+  },
+  {
+    "input": "Move 5 units up. Move 1 units down. Move 2 units left. Move 5 units left. Move 4 units right. Move 3 units right. Move 4 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units up. Move 3 units up. Move 3 units left. Move 2 units left. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The final position is 3 units up, 2 units left, and",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 3 units up.\n2. Move 3 units left.\n3. Move 2 units left.\n4. Move 5 units down.\n\nThe final position is 3 units up, 2 units left, and"
+  },
+  {
+    "input": "Move 3 units down. Move 2 units left. Move 2 units down. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units right. Move 1 units down. Move 3 units left. Move 4 units right. Move 4 units right. Move 10 units left. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O:",
+    "correct": false,
+    "gen_text": " Move 5 units right.\nB: Move 1 units down.\nC: Move 3 units left.\nD: Move 4 units right.\nE: Move 4 units right.\nF: Move 10 units left.\nG: Move 1 units up.\nH: Move 5 units right.\nI: Move 1 units down.\nJ: Move 3 units left.\nK: Move 4 units right.\nL: Move 4 units right.\nM: Move 10 units left.\nN: Move 1 units up.\nO:"
+  },
+  {
+    "input": "Move 3 units up. Move 2 units left. Move 5 units left. Move 7 units right. Move 3 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "What is the correct answer",
+    "correct": false,
+    "gen_text": " Move 3 units up.\nB: Move 2 units left.\nC: Move 5 units left.\nD: Move 7 units right.\nE: Move 3 units down.\n\nDid you return to the starting point?\n\nA: Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nWhat is the correct answer"
+  },
+  {
+    "input": "Move 3 units up. Move 3 units down. Move 1 units up. Move 4 units down. Move 1 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "F: Move 4 units up",
+    "correct": false,
+    "gen_text": " Move 3 units up.\nB: Move 3 units down.\nC: Move 1 units up.\nD: Move 4 units down.\nE: Move 1 units left.\nF: Move 4 units up.\nG: Did you return to the starting point?\n\nWhat is the next step in the sequence?\n\nA: Move 3 units up.\nB: Move 3 units down.\nC: Move 1 units up.\nD: Move 4 units down.\nE: Move 1 units left.\nF: Move 4 units up."
+  },
+  {
+    "input": "Move 4 units up. Move 3 units right. Move 3 units up. Move 3 units up. Move 1 units down. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\nWhat is your answer?\nA: Yes, I returned to the starting point.\nA: Yes, I returned to the starting point.\nA: Yes, I returned to the starting point.\nA: Yes, I returned to the starting point.\nA: Yes, I returned to the starting point.\nA: Yes, I returned to the starting point.\nA: Yes, I returned to the"
+  },
+  {
+    "input": "Move 2 units down. Move 4 units right. Move 5 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "D) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 2 units down.\nB: Move 4 units right.\nC: Move 5 units up.\nD: Return to the starting point.\n\nWhat is the next step in this sequence?\n\nA) Move 2 units down.\nB) Move 4 units right.\nC) Move 5 units up.\nD) Return to the starting point.\n\nThe correct answer is D) Return to the starting point.\n\nTo return to the starting point, we need to move 2 units down, 4 units right, and 5 units up. This will bring us"
+  },
+  {
+    "input": "Move 4 units right. Move 3 units right. Move 1 units down. Move 2 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 4 units right.\nB: Move 3 units right.\nC: Move 1 units down.\nD: Move 2 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 4 units right.\nB) Move 3 units right.\nC) Move 1 units down.\nD) Move 2 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 2 units left. Move 4 units right. Move 1 units left. Move 1 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units right. Move 2 units up. Move 1 units right. Move 2 units down. Move 3 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 2 units right.\nB: Move 2 units up.\nC: Move 1 units right.\nD: Move 2 units down.\nE: Move 3 units left.\nF: Move 2 units right.\nG: Move 2 units up.\nH: Move 1 units right.\nI: Move 2 units down.\nJ: Move 3 units left.\nK: Move 2 units right.\nL: Move 2 units up.\nM: Move 1 units right.\nN: Move 2 units down.\nO: Move "
+  },
+  {
+    "input": "Move 1 units down. Move 2 units up. Move 5 units up. Move 2 units up. Move 1 units left. Move 1 units right. Move 8 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "The starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 1 unit down\n2. Move 2 units up\n3. Move 5 units up\n4. Move 2 units up\n5. Move 1 unit left\n6. Move 1 unit right\n7. Move 8 units down\n\nThe starting point"
+  },
+  {
+    "input": "Move 5 units up. Move 3 units down. Move 2 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units right. Move 2 units down. Move 5 units down. Move 1 units left. Move 7 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units left. Move 3 units right. Move 5 units up. Move 4 units left. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "So, the",
+    "correct": false,
+    "gen_text": " Move 3 units left.\nB: Move 3 units right.\nC: Move 5 units up.\nD: Move 4 units left.\nE: Move 2 units right.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nSo, the"
+  },
+  {
+    "input": "Move 5 units left. Move 4 units left. Move 2 units right. Move 3 units up. Move 1 units left. Move 5 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units right. Move 1 units right. Move 3 units down. Move 3 units left. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units right. Move 5 units left. Move 2 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "What is the",
+    "correct": false,
+    "gen_text": " Move 3 units right.\nB: Move 5 units left.\nC: Move 2 units right.\nD: Return to the starting point.\n\nWhat is the next step?\n\nA) Move 3 units right.\nB) Move 5 units left.\nC) Move 2 units right.\nD) Return to the starting point.\n\nWhat is the next step?\n\nA) Move 3 units right.\nB) Move 5 units left.\nC) Move 2 units right.\nD) Return to the starting point.\n\nWhat is the"
+  },
+  {
+    "input": "Move 5 units down. Move 2 units left. Move 5 units up. Move 1 units right. Move 4 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units up. Move 3 units up. Move 2 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "Q",
+    "correct": false,
+    "gen_text": " Move 4 units up\nB: Move 3 units up\nC: Move 2 units left\nD: Move 1 unit up\nE: Move 1 unit left\nF: Move 1 unit down\nG: Move 1 unit right\nH: Move 2 units down\nI: Move 3 units right\nJ: Move 4 units down\nK: Move 5 units right\nL: Move 6 units down\nM: Move 7 units right\nN: Move 8 units down\nO: Move 9 units right\nP: Move 10 units down\nQ"
+  },
+  {
+    "input": "Move 1 units up. Move 4 units left. Move 4 units up. Move 3 units down. Move 5 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 5 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A) Yes",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 5 units left.\nC: Move 4 units up.\nD: Return to the starting point.\n\nWhat is the correct answer?\n\nA) Yes, I returned to the starting point.\nB) No, I did not return to the starting point.\nC) I cannot tell from the information provided.\nD) I do not know.\n\nPlease provide the correct answer.\n\nA) Yes, I returned to the starting point.\n\nThe correct answer is A) Yes, I returned to the starting point.\n\nTo"
+  },
+  {
+    "input": "Move 3 units left. Move 4 units up. Move 3 units up. Move 5 units down. Move 3 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units right. Move 4 units up. Move 1 units up. Move 5 units down. Move 2 units right. Move 3 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "The third move is to move 1 unit up, which takes us to the position",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe first move is to move 1 unit right, which takes us to the position (1, 4).\nThe second move is to move 4 units up, which takes us to the position (5, 4).\nThe third move is to move 1 unit up, which takes us to the position"
+  },
+  {
+    "input": "Move 4 units up. Move 3 units right. Move 2 units left. Move 3 units left. Move 1 units left. Move 2 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The final",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I can't do that.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 4 units up\n2. Move 3 units right\n3. Move 2 units left\n4. Move 3 units left\n5. Move 1 units left\n6. Move 2 units up\n\nThe final"
+  },
+  {
+    "input": "Move 5 units right. Move 4 units down. Move 5 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 5 units right.\nB: Move 4 units down.\nC: Move 5 units left.\nD: Move 4 units up.\nE: Return to the starting point.\n\nWhat is the next step in this sequence?\n\nA) Move 5 units right.\nB) Move 4 units down.\nC) Move 5 units left.\nD) Move 4 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 3 units left. Move 1 units right. Move 3 units right. Move 2 units left. Move 1 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units up. Move 4 units up. Move 4 units up. Move 3 units up. Move 5 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "If we start at the starting point and follow the",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\nThe sequence of moves is:\n\n1. Move 4 units up\n2. Move 4 units up\n3. Move 4 units up\n4. Move 3 units up\n5. Move 5 units left\n\nIf we start at the starting point and follow the"
+  },
+  {
+    "input": "Move 3 units left. Move 2 units left. Move 5 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes",
+    "correct": true,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is the correct answer?\n\nA: Yes, I did return to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 3 units left.\n2. Move 2 units left.\n3. Move 5 units right.\n\nThe final position is 3 units to the left of the starting point. Therefore, the correct answer is A: Yes, I did return to the starting"
+  },
+  {
+    "input": "Move 1 units right. Move 4 units left. Move 3 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I did return to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I did return to the starting point."
+  },
+  {
+    "input": "Move 5 units down. Move 1 units down. Move 5 units down. Move 2 units right. Move 5 units right. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 4 units right. Move 1 units right. Move 5 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "So, the correct answer",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 4 units right.\nC: Move 1 units right.\nD: Move 5 units left.\nE: Move 4 units up.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: Yes, I returned to the starting point.\n\nSo, the correct answer"
+  },
+  {
+    "input": "Move 5 units left. Move 2 units left. Move 3 units down. Move 1 units down. Move 7 units right. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units down. Move 3 units down. Move 1 units right. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 3 units down.\nB: Move 3 units down.\nC: Move 1 units right.\nD: Move 2 units right.\nE: Move 3 units down.\nF: Move 3 units down.\nG: Move 1 units right.\nH: Move 2 units right.\nI: Move 3 units down.\nJ: Move 3 units down.\nK: Move 1 units right.\nL: Move 2 units right.\nM: Move 3 units down.\nN: Move 3 units down.\nO: Move "
+  },
+  {
+    "input": "Move 5 units right. Move 5 units right. Move 5 units left. Move 4 units right. Move 3 units up. Move 1 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units up. Move 4 units up. Move 5 units up. Move 5 units right. Move 5 units left. Move 13 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "F: Move 13 units",
+    "correct": false,
+    "gen_text": " Move 4 units up.\nB: Move 4 units up.\nC: Move 5 units up.\nD: Move 5 units right.\nE: Move 5 units left.\nF: Move 13 units down.\nG: Did you return to the starting point?\n\nWhat is the next step in the sequence?\n\nA: Move 4 units up.\nB: Move 4 units up.\nC: Move 5 units up.\nD: Move 5 units right.\nE: Move 5 units left.\nF: Move 13 units"
+  },
+  {
+    "input": "Move 4 units down. Move 2 units up. Move 4 units right. Move 4 units left. Move 2 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "Therefore, the",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 2 units up.\nC: Move 4 units right.\nD: Move 4 units left.\nE: Move 2 units up.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nTherefore, the"
+  },
+  {
+    "input": "Move 3 units up. Move 3 units up. Move 5 units up. Move 3 units left. Move 5 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The starting point is at",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\nThe sequence of moves is:\n\n1. Move 3 units up.\n2. Move 3 units up.\n3. Move 5 units up.\n4. Move 3 units left.\n5. Move 5 units right.\n\nThe starting point is at"
+  },
+  {
+    "input": "Move 4 units up. Move 4 units down. Move 3 units up. Move 1 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "D: Move 1 units right",
+    "correct": false,
+    "gen_text": " Move 4 units up\nB: Move 4 units down\nC: Move 3 units up\nD: Move 1 units right\nE: Move 1 units left\n\nWhat is the next step?\n\nA: Move 4 units up\nB: Move 4 units down\nC: Move 3 units up\nD: Move 1 units right\nE: Move 1 units left\n\nWhat is the next step?\n\nA: Move 4 units up\nB: Move 4 units down\nC: Move 3 units up\nD: Move 1 units right\n"
+  },
+  {
+    "input": "Move 4 units left. Move 5 units right. Move 3 units left. Move 5 units up. Move 2 units up. Move 2 units right. Move 7 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units up. Move 2 units right. Move 2 units left. Move 5 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "The sequence starts with the instruction \"Move 5 units",
+    "correct": false,
+    "gen_text": " Move 5 units up\nB: Move 2 units right\nC: Move 2 units left\nD: Move 5 units down\nE: Return to the starting point\n\nWhat is the next step in the sequence?\n\nA) Move 5 units up\nB) Move 2 units right\nC) Move 2 units left\nD) Move 5 units down\nE) Return to the starting point\n\nThe next step in the sequence is:\n\nE) Return to the starting point\n\nExplanation:\n\nThe sequence starts with the instruction \"Move 5 units"
+  },
+  {
+    "input": "Move 4 units left. Move 2 units left. Move 5 units right. Move 3 units down. Move 3 units right. Move 2 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units down. Move 4 units left. Move 4 units right. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 1 unit down.\nB: Move 4 units left.\nC: Move 4 units right.\nD: Move 1 unit up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 1 unit down.\nB) Move 4 units left.\nC) Move 4 units right.\nD) Move 1 unit up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the starting point,"
+  },
+  {
+    "input": "Move 2 units left. Move 4 units up. Move 3 units right. Move 1 units left. Move 4 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units right. Move 3 units down. Move 4 units left. Move 4 units right. Move 1 units left. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units up. Move 1 units right. Move 2 units right. Move 3 units left. Move 3 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "B: Move",
+    "correct": false,
+    "gen_text": " Move 3 units up\nB: Move 1 units right\nC: Move 2 units right\nD: Move 3 units left\nE: Move 3 units down\nF: Return to starting point\n\nWhat is the next step in the sequence?\n\nA: Move 3 units up\nB: Move 1 units right\nC: Move 2 units right\nD: Move 3 units left\nE: Move 3 units down\nF: Return to starting point\n\nWhat is the next step in the sequence?\n\nA: Move 3 units up\nB: Move "
+  },
+  {
+    "input": "Move 2 units right. Move 5 units up. Move 2 units down. Move 5 units up. Move 2 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units up. Move 5 units left. Move 5 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is the correct answer?\n\nA: Yes, I did return to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 3 units up.\n2. Move 5 units left.\n3. Move 5 units left.\n\nIf we follow these steps, we will end up at the starting point. Therefore, the correct answer is A: Yes, I did return to the starting"
+  },
+  {
+    "input": "Move 5 units left. Move 1 units right. Move 3 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units right. Move 1 units left. Move 2 units right. Move 3 units up. Move 3 units up. Move 2 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units right. Move 5 units up. Move 1 units left. Move 5 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 1 unit right.\nB: Move 5 units up.\nC: Move 1 unit left.\nD: Move 5 units down.\nE: Return to the starting point.\n\nWhat is the next step in this sequence?\n\nA) Move 1 unit right.\nB) Move 5 units up.\nC) Move 1 unit left.\nD) Move 5 units down.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nWe have already moved 1 unit right"
+  },
+  {
+    "input": "Move 5 units left. Move 1 units right. Move 1 units left. Move 2 units down. Move 3 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 4 units left. Move 2 units down. Move 5 units left. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 4 units up. Move 2 units up. Move 4 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The sequence of moves is \"move 1 unit up, move 4 units up, move 2 units up, move 4 units up.\" This sequence of moves takes the robot to the top of the screen, then back down to the starting point. Therefore, the correct answer",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\nThe sequence of moves is \"move 1 unit up, move 4 units up, move 2 units up, move 4 units up.\" This sequence of moves takes the robot to the top of the screen, then back down to the starting point. Therefore, the correct answer"
+  },
+  {
+    "input": "Move 2 units down. Move 4 units left. Move 5 units right. Move 1 units left. Move 2 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units left. Move 3 units down. Move 4 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 3 units left.\nB: Move 3 units down.\nC: Move 4 units right.\nD: Move 3 units left.\nE: Move 3 units down.\nF: Move 4 units right.\nG: Move 3 units left.\nH: Move 3 units down.\nI: Move 4 units right.\nJ: Move 3 units left.\nK: Move 3 units down.\nL: Move 4 units right.\nM: Move 3 units left.\nN: Move 3 units down.\nO: Move "
+  },
+  {
+    "input": "Move 1 units right. Move 1 units left. Move 1 units left. Move 1 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "B) Move 1 units left",
+    "correct": false,
+    "gen_text": " Move 1 units right.\nB: Move 1 units left.\nC: Move 1 units left.\nD: Move 1 units right.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 1 units right.\nB) Move 1 units left.\nC) Move 1 units left.\nD) Move 1 units right.\nE) Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 1 units right.\nB) Move 1 units left"
+  },
+  {
+    "input": "Move 2 units up. Move 5 units up. Move 5 units left. Move 5 units down. Move 5 units right. Move 2 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units right. Move 5 units left. Move 3 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is the correct answer?\n\nA: Yes, I did return to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 3 units right.\n2. Move 5 units left.\n3. Move 3 units left.\n\nThe final position is the same as the starting position, so the answer is A."
+  },
+  {
+    "input": "Move 1 units right. Move 3 units left. Move 5 units up. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 1 unit right.\nB: Move 3 units left.\nC: Move 5 units up.\nD: Move 1 unit down.\nE: Return to the starting point.\n\nWhat is the next step in this sequence?\n\nA) Move 1 unit right.\nB) Move 3 units left.\nC) Move 5 units up.\nD) Move 1 unit down.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\n\nThe sequence starts with the player moving"
+  },
+  {
+    "input": "Move 2 units right. Move 2 units up. Move 1 units up. Move 1 units left. Move 1 units left. Move 3 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 2 units right.\nB: Move 2 units up.\nC: Move 1 units up.\nD: Move 1 units left.\nE: Move 1 units left.\nF: Move 3 units down.\nG: Move 1 units up.\nH: Move 1 units left.\nI: Move 1 units left.\nJ: Move 1 units up.\nK: Move 1 units left.\nL: Move 1 units up.\nM: Move 1 units left.\nN: Move 1 units up.\nO: Move "
+  },
+  {
+    "input": "Move 2 units left. Move 5 units up. Move 1 units down. Move 5 units right. Move 5 units up. Move 3 units left. Move 9 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "The starting point is the center of the grid,",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n* Move 2 units left\n* Move 5 units up\n* Move 1 units down\n* Move 5 units right\n* Move 5 units up\n* Move 3 units left\n* Move 9 units down\n\nThe starting point is the center of the grid,"
+  },
+  {
+    "input": "Move 4 units down. Move 3 units down. Move 2 units left. Move 4 units up. Move 1 units up. Move 2 units right. Move 2 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units right. Move 2 units right. Move 5 units up. Move 5 units up. Move 3 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 5 units down. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units left. Move 5 units left. Move 4 units down. Move 5 units down. Move 1 units down. Move 7 units right. Move 10 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units up. Move 5 units left. Move 4 units down. Move 5 units right. Move 1 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "What is the correct answer",
+    "correct": false,
+    "gen_text": " Move 5 units up.\nB: Move 5 units left.\nC: Move 4 units down.\nD: Move 5 units right.\nE: Move 1 units down.\n\nDid you return to the starting point?\n\nA: Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nWhat is the correct answer"
+  },
+  {
+    "input": "Move 1 units up. Move 2 units up. Move 1 units up. Move 4 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\nThe sequence of moves is:\n\n1. Move 1 unit up\n2. Move 2 units up\n3. Move 1 unit up\n4. Move 4 units down\n\nThe final position is the starting point, so the correct answer is A."
+  },
+  {
+    "input": "Move 2 units down. Move 3 units left. Move 3 units down. Move 1 units down. Move 4 units up. Move 2 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 4 units left. Move 3 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units down. Move 5 units up. Move 3 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units left. Move 3 units left. Move 3 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units down. Move 1 units left. Move 4 units up. Move 3 units down. Move 1 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "So, the",
+    "correct": false,
+    "gen_text": " Move 1 units down.\nB: Move 1 units left.\nC: Move 4 units up.\nD: Move 3 units down.\nE: Move 1 units right.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nSo, the"
+  },
+  {
+    "input": "Move 2 units right. Move 1 units up. Move 2 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 2 units right.\nB: Move 1 units up.\nC: Move 2 units left.\nD: Move 1 units down.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 2 units right.\nB) Move 1 units up.\nC) Move 2 units left.\nD) Move 1 units down.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 1 units right. Move 3 units left. Move 1 units down. Move 2 units left. Move 2 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units up. Move 2 units right. Move 4 units left. Move 2 units left. Move 4 units right. Move 2 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "Q:",
+    "correct": false,
+    "gen_text": " Move 2 units up\nB: Move 2 units right\nC: Move 4 units left\nD: Move 2 units left\nE: Move 4 units right\nF: Move 2 units down\nG: Move 2 units up\nH: Move 2 units right\nI: Move 4 units left\nJ: Move 2 units left\nK: Move 4 units right\nL: Move 2 units down\nM: Move 2 units up\nN: Move 2 units right\nO: Move 4 units left\nP: Move 2 units left\nQ:"
+  },
+  {
+    "input": "Move 4 units down. Move 1 units down. Move 4 units right. Move 2 units right. Move 3 units left. Move 3 units left. Move 5 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units right. Move 5 units up. Move 2 units down. Move 2 units left. Move 3 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "Therefore, the",
+    "correct": false,
+    "gen_text": " Move 3 units right.\nB: Move 5 units up.\nC: Move 2 units down.\nD: Move 2 units left.\nE: Move 3 units up.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nTherefore, the"
+  },
+  {
+    "input": "Move 3 units right. Move 4 units down. Move 3 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 3 units right.\nB: Move 4 units down.\nC: Move 3 units left.\nD: Move 4 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 3 units right.\nB) Move 4 units down.\nC) Move 3 units left.\nD) Move 4 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the following steps:"
+  },
+  {
+    "input": "Move 2 units up. Move 1 units down. Move 2 units left. Move 4 units down. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units right. Move 1 units down. Move 4 units right. Move 5 units left. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units down. Move 2 units left. Move 5 units right. Move 4 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 3 units down.\nB: Move 2 units left.\nC: Move 5 units right.\nD: Move 4 units left.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 3 units down.\nB) Move 2 units left.\nC) Move 5 units right.\nD) Move 4 units left.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 4 units right. Move 5 units left. Move 3 units right. Move 3 units right. Move 4 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I did return to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I did return to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 3 units up. Move 4 units left. Move 2 units left. Move 1 units left. Move 7 units right. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units down. Move 4 units down. Move 3 units right. Move 5 units up. Move 4 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units down. Move 1 units right. Move 5 units down. Move 1 units left. Move 6 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "What is the next step in the sequence?",
+    "correct": false,
+    "gen_text": " Move 1 units down.\nB: Move 1 units right.\nC: Move 5 units down.\nD: Move 1 units left.\nE: Move 6 units up.\nF: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 1 units down.\nB: Move 1 units right.\nC: Move 5 units down.\nD: Move 1 units left.\nE: Move 6 units up.\nF: Return to the starting point.\n\nWhat is the next step in the sequence?"
+  },
+  {
+    "input": "Move 4 units left. Move 3 units down. Move 1 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units left.\nB: Move 3 units down.\nC: Move 1 units up.\nD: Move 4 units left.\nE: Move 3 units down.\nF: Move 1 units up.\nG: Move 4 units left.\nH: Move 3 units down.\nI: Move 1 units up.\nJ: Move 4 units left.\nK: Move 3 units down.\nL: Move 1 units up.\nM: Move 4 units left.\nN: Move 3 units down.\nO: Move "
+  },
+  {
+    "input": "Move 3 units down. Move 5 units up. Move 5 units down. Move 2 units down. Move 5 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 4 units up. Move 5 units left. Move 5 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "B: Move 4 units up",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 4 units up.\nC: Move 5 units left.\nD: Move 5 units right.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 4 units down.\nB: Move 4 units up.\nC: Move 5 units left.\nD: Move 5 units right.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 4 units down.\nB: Move 4 units up"
+  },
+  {
+    "input": "Move 4 units down. Move 1 units left. Move 4 units down. Move 5 units right. Move 4 units left. Move 8 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "6. Move 8 units up",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I can't answer that question.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 4 units down\n2. Move 1 units left\n3. Move 4 units down\n4. Move 5 units right\n5. Move 4 units left\n6. Move 8 units up\n"
+  },
+  {
+    "input": "Move 3 units down. Move 1 units right. Move 3 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 3 units down.\nB: Move 1 units right.\nC: Move 3 units right.\nD: Move 3 units down.\nE: Move 1 units right.\nF: Move 3 units right.\nG: Move 3 units down.\nH: Move 1 units right.\nI: Move 3 units right.\nJ: Move 3 units down.\nK: Move 1 units right.\nL: Move 3 units right.\nM: Move 3 units down.\nN: Move 1 units right.\nO: Move "
+  },
+  {
+    "input": "Move 1 units left. Move 2 units down. Move 2 units right. Move 1 units left. Move 2 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units left. Move 1 units up. Move 5 units down. Move 4 units down. Move 3 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units left. Move 5 units left. Move 3 units right. Move 4 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 4 units left.\nB: Move 5 units left.\nC: Move 3 units right.\nD: Move 4 units down.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 4 units left\nB) Move 5 units left\nC) Move 3 units right\nD) Move 4 units down\nE) Return to the starting point\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving 4 units left, then"
+  },
+  {
+    "input": "Move 5 units up. Move 3 units down. Move 2 units left. Move 5 units down. Move 2 units right. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E: No, I did not return to the starting point",
+    "correct": false,
+    "gen_text": " Move 5 units up.\nB: Move 3 units down.\nC: Move 2 units left.\nD: Move 5 units down.\nE: Move 2 units right.\nF: Move 3 units up.\n\nDid you return to the starting point?\n\nA: Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: Yes, I returned to the starting point.\nE: No, I did not return to the starting point."
+  },
+  {
+    "input": "Move 2 units down. Move 2 units right. Move 1 units left. Move 4 units left. Move 4 units down. Move 3 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units right. Move 2 units right. Move 3 units right. Move 4 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 5 units right.\nB: Move 2 units right.\nC: Move 3 units right.\nD: Move 4 units down.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 5 units right.\nB) Move 2 units right.\nC) Move 3 units right.\nD) Move 4 units down.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 5 units right. Move 3 units left. Move 2 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units left. Move 4 units up. Move 5 units left. Move 10 units right. Move 4 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units up. Move 5 units left. Move 4 units right. Move 2 units left. Move 4 units right. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "G",
+    "correct": false,
+    "gen_text": " Move 3 units up.\nB: Move 5 units left.\nC: Move 4 units right.\nD: Move 2 units left.\nE: Move 4 units right.\nF: Move 5 units down.\nG: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 3 units up.\nB: Move 5 units left.\nC: Move 4 units right.\nD: Move 2 units left.\nE: Move 4 units right.\nF: Move 5 units down.\nG"
+  },
+  {
+    "input": "Move 3 units up. Move 4 units down. Move 5 units up. Move 1 units right. Move 3 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "If we start at the starting point (0, 0), then the final position",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 3 units up\n2. Move 4 units down\n3. Move 5 units up\n4. Move 1 unit right\n5. Move 3 units down\n\nIf we start at the starting point (0, 0), then the final position"
+  },
+  {
+    "input": "Move 4 units up. Move 2 units right. Move 5 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "Q:",
+    "correct": false,
+    "gen_text": " Move 4 units up\nB: Move 2 units right\nC: Move 5 units left\nD: Move 4 units up\nE: Move 2 units right\nF: Move 5 units left\nG: Move 4 units up\nH: Move 2 units right\nI: Move 5 units left\nJ: Move 4 units up\nK: Move 2 units right\nL: Move 5 units left\nM: Move 4 units up\nN: Move 2 units right\nO: Move 5 units left\nP: Move 4 units up\nQ:"
+  },
+  {
+    "input": "Move 1 units left. Move 3 units right. Move 2 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is the correct answer?\n\nA: Yes, I did return to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 1 unit left.\n2. Move 3 units right.\n3. Move 2 units left.\n\nThe final position is the same as the starting position, so the answer is A."
+  },
+  {
+    "input": "Move 4 units up. Move 5 units up. Move 3 units down. Move 1 units right. Move 5 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units right. Move 4 units right. Move 1 units left. Move 7 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 4 units right.\nB: Move 4 units right.\nC: Move 1 units left.\nD: Move 7 units left.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 4 units right\nB) Move 4 units right\nC) Move 1 units left\nD) Move 7 units left\nE) Return to the starting point\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving 4 units right, then"
+  },
+  {
+    "input": "Move 3 units left. Move 5 units down. Move 4 units left. Move 4 units up. Move 4 units right. Move 3 units right. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "7. Move 1 units",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 3 units left.\n2. Move 5 units down.\n3. Move 4 units left.\n4. Move 4 units up.\n5. Move 4 units right.\n6. Move 3 units right.\n7. Move 1 units"
+  },
+  {
+    "input": "Move 4 units right. Move 4 units down. Move 5 units down. Move 4 units up. Move 1 units up. Move 4 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units up. Move 4 units right. Move 2 units left. Move 3 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "B: No, I did not return to the starting point. I moved 4 units right, then 2",
+    "correct": true,
+    "gen_text": " Move 3 units up\nB: Move 4 units right\nC: Move 2 units left\nD: Move 3 units left\nE: Move 1 units down\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point. I moved 3 units up, then 4 units right, then 2 units left, then 3 units left, and finally 1 unit down. I did not return to the starting point.\n\nB: No, I did not return to the starting point. I moved 4 units right, then 2"
+  },
+  {
+    "input": "Move 1 units down. Move 4 units left. Move 5 units right. Move 1 units left. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units left. Move 1 units down. Move 3 units down. Move 4 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 1 units left.\nB: Move 1 units down.\nC: Move 3 units down.\nD: Move 4 units right.\nE: Move 1 units left.\nF: Move 1 units down.\nG: Move 3 units down.\nH: Move 4 units right.\nI: Move 1 units left.\nJ: Move 1 units down.\nK: Move 3 units down.\nL: Move 4 units right.\nM: Move 1 units left.\nN: Move 1 units down.\nO: Move "
+  },
+  {
+    "input": "Move 2 units right. Move 3 units down. Move 1 units down. Move 2 units down. Move 4 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 2 units right. Move 1 units right. Move 5 units up. Move 3 units left. Move 6 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "G",
+    "correct": false,
+    "gen_text": " Move 1 units up.\nB: Move 2 units right.\nC: Move 1 units right.\nD: Move 5 units up.\nE: Move 3 units left.\nF: Move 6 units down.\nG: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 1 units up.\nB: Move 2 units right.\nC: Move 1 units right.\nD: Move 5 units up.\nE: Move 3 units left.\nF: Move 6 units down.\nG"
+  },
+  {
+    "input": "Move 2 units left. Move 4 units left. Move 2 units right. Move 5 units right. Move 2 units left. Move 1 units right. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 5 units up. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 1 unit up.\nB: Move 5 units up.\nC: Move 2 units right.\nD: Move 1 unit down.\nE: Move 5 units down.\nF: Move 2 units left.\nG: Move 1 unit up.\nH: Move 5 units up.\nI: Move 2 units right.\nJ: Move 1 unit down.\nK: Move 5 units down.\nL: Move 2 units left.\nM: Move 1 unit up.\nN: Move 5 units up.\nO: Move "
+  },
+  {
+    "input": "Move 4 units down. Move 1 units left. Move 5 units down. Move 5 units down. Move 4 units right. Move 3 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 2 units left. Move 1 units up. Move 3 units left. Move 4 units left. Move 9 units right. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units up. Move 4 units down. Move 2 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "The first step is to move 2 units up, which brings us to the starting point. The second step is to",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 2 units up.\n2. Move 4 units down.\n3. Move 2 units up.\n\nThe first step is to move 2 units up, which brings us to the starting point. The second step is to"
+  },
+  {
+    "input": "Move 2 units right. Move 4 units up. Move 4 units up. Move 2 units left. Move 8 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units left. Move 5 units right. Move 4 units left. Move 2 units right. Move 5 units down. Move 5 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "G:",
+    "correct": false,
+    "gen_text": " Move 3 units left.\nB: Move 5 units right.\nC: Move 4 units left.\nD: Move 2 units right.\nE: Move 5 units down.\nF: Move 5 units up.\nG: Did you return to the starting point?\n\nWhat is the next step?\n\nA: Move 3 units left.\nB: Move 5 units right.\nC: Move 4 units left.\nD: Move 2 units right.\nE: Move 5 units down.\nF: Move 5 units up.\nG:"
+  },
+  {
+    "input": "Move 4 units down. Move 1 units right. Move 1 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 1 unit right.\nC: Move 1 unit left.\nD: Move 4 units down.\nE: Move 1 unit right.\nF: Move 1 unit left.\nG: Move 4 units down.\nH: Move 1 unit right.\nI: Move 1 unit left.\nJ: Move 4 units down.\nK: Move 1 unit right.\nL: Move 1 unit left.\nM: Move 4 units down.\nN: Move 1 unit right.\nO: Move "
+  },
+  {
+    "input": "Move 1 units down. Move 3 units left. Move 1 units left. Move 1 units down. Move 3 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units right. Move 2 units right. Move 4 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The final position is 5 units right from the starting point. Since the starting point is 0 units right, the final position is 5 units right",
+    "correct": false,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is the correct answer?\n\nA: Yes, I did return to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 5 units right.\n2. Move 2 units right.\n3. Move 4 units left.\n\nThe final position is 5 units right from the starting point. Since the starting point is 0 units right, the final position is 5 units right"
+  },
+  {
+    "input": "Move 2 units down. Move 1 units left. Move 4 units down. Move 1 units right. Move 6 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units left. Move 4 units up. Move 4 units left. Move 4 units up. Move 1 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units left. Move 3 units left. Move 4 units up. Move 5 units up. Move 6 units right. Move 9 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "G",
+    "correct": false,
+    "gen_text": " Move 3 units left.\nB: Move 3 units left.\nC: Move 4 units up.\nD: Move 5 units up.\nE: Move 6 units right.\nF: Move 9 units down.\nG: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 3 units left.\nB: Move 3 units left.\nC: Move 4 units up.\nD: Move 5 units up.\nE: Move 6 units right.\nF: Move 9 units down.\nG"
+  },
+  {
+    "input": "Move 1 units right. Move 3 units down. Move 2 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 1 unit right.\nB: Move 3 units down.\nC: Move 2 units up.\nD: Move 1 unit right.\nE: Move 3 units down.\nF: Move 2 units up.\nG: Move 1 unit right.\nH: Move 3 units down.\nI: Move 2 units up.\nJ: Move 1 unit right.\nK: Move 3 units down.\nL: Move 2 units up.\nM: Move 1 unit right.\nN: Move 3 units down.\nO: Move "
+  },
+  {
+    "input": "Move 5 units down. Move 3 units right. Move 1 units up. Move 3 units right. Move 4 units right. Move 2 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 5 units down.\nB: Move 3 units right.\nC: Move 1 units up.\nD: Move 3 units right.\nE: Move 4 units right.\nF: Move 2 units left.\nG: Move 5 units down.\nH: Move 3 units right.\nI: Move 1 units up.\nJ: Move 3 units right.\nK: Move 4 units right.\nL: Move 2 units left.\nM: Move 5 units down.\nN: Move 3 units right.\nO: Move "
+  },
+  {
+    "input": "Move 5 units down. Move 2 units left. Move 2 units right. Move 5 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 5 units down.\nB: Move 2 units left.\nC: Move 2 units right.\nD: Move 5 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 5 units down.\nB) Move 2 units left.\nC) Move 2 units right.\nD) Move 5 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 2 units left. Move 5 units down. Move 1 units right. Move 3 units up. Move 5 units left. Move 3 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E: No, I did not return to the starting",
+    "correct": true,
+    "gen_text": " Move 2 units left.\nB: Move 5 units down.\nC: Move 1 units right.\nD: Move 3 units up.\nE: Move 5 units left.\nF: Move 3 units left.\n\nDid you return to the starting point?\n\nA: Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting"
+  },
+  {
+    "input": "Move 1 units left. Move 1 units up. Move 4 units up. Move 3 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The starting point is the top left corner of the grid. The final position of the robot is the bottom right corner",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 1 unit left.\n2. Move 1 unit up.\n3. Move 4 units up.\n4. Move 3 units up.\n\nThe starting point is the top left corner of the grid. The final position of the robot is the bottom right corner"
+  },
+  {
+    "input": "Move 1 units up. Move 4 units left. Move 5 units right. Move 4 units up. Move 5 units down. Move 5 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units up. Move 3 units down. Move 4 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "Q:",
+    "correct": false,
+    "gen_text": " Move 4 units up\nB: Move 3 units down\nC: Move 4 units right\nD: Move 4 units left\nE: Move 3 units up\nF: Move 4 units right\nG: Move 4 units left\nH: Move 3 units up\nI: Move 4 units right\nJ: Move 4 units left\nK: Move 3 units up\nL: Move 4 units right\nM: Move 4 units left\nN: Move 3 units up\nO: Move 4 units right\nP: Move 4 units left\nQ:"
+  },
+  {
+    "input": "Move 1 units right. Move 4 units down. Move 3 units right. Move 2 units down. Move 1 units right. Move 5 units left. Move 6 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units left. Move 2 units right. Move 3 units up. Move 4 units right. Move 5 units left. Move 3 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 1 unit left.\nB: Move 2 units right.\nC: Move 3 units up.\nD: Move 4 units right.\nE: Move 5 units left.\nF: Move 3 units down.\nG: Move 1 unit left.\nH: Move 2 units right.\nI: Move 3 units up.\nJ: Move 4 units right.\nK: Move 5 units left.\nL: Move 3 units down.\nM: Move 1 unit left.\nN: Move 2 units right.\nO: Move "
+  },
+  {
+    "input": "Move 1 units left. Move 3 units left. Move 4 units down. Move 4 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "When we start at the starting point, we move 1 unit left, which takes us to the point (0, -1",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 1 unit left\n2. Move 3 units left\n3. Move 4 units down\n4. Move 4 units right\n\nWhen we start at the starting point, we move 1 unit left, which takes us to the point (0, -1"
+  },
+  {
+    "input": "Move 2 units right. Move 2 units right. Move 5 units down. Move 2 units right. Move 1 units up. Move 6 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units left. Move 3 units right. Move 3 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units left.\nB: Move 3 units right.\nC: Move 3 units up.\nD: Move 4 units left.\nE: Move 3 units right.\nF: Move 3 units up.\nG: Move 4 units left.\nH: Move 3 units right.\nI: Move 3 units up.\nJ: Move 4 units left.\nK: Move 3 units right.\nL: Move 3 units up.\nM: Move 4 units left.\nN: Move 3 units right.\nO: Move "
+  },
+  {
+    "input": "Move 5 units left. Move 2 units left. Move 5 units down. Move 3 units down. Move 4 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units right. Move 3 units down. Move 4 units right. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The third move is to move 4 units right, which takes us to the position",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe first move is to move 1 unit right, which takes us to the position (1, 0).\nThe second move is to move 3 units down, which takes us to the position (1, 3).\nThe third move is to move 4 units right, which takes us to the position"
+  },
+  {
+    "input": "Move 4 units right. Move 1 units left. Move 3 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units right.\nB: Move 1 units left.\nC: Move 3 units up.\nD: Move 4 units right.\nE: Move 1 units left.\nF: Move 3 units up.\nG: Move 4 units right.\nH: Move 1 units left.\nI: Move 3 units up.\nJ: Move 4 units right.\nK: Move 1 units left.\nL: Move 3 units up.\nM: Move 4 units right.\nN: Move 1 units left.\nO: Move "
+  },
+  {
+    "input": "Move 5 units left. Move 5 units right. Move 3 units right. Move 2 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The starting point is the center of the grid. After the first move, the robot is 5 units left of the",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe sequence of moves is:\n\n1. Move 5 units left.\n2. Move 5 units right.\n3. Move 3 units right.\n4. Move 2 units left.\n\nThe starting point is the center of the grid. After the first move, the robot is 5 units left of the"
+  },
+  {
+    "input": "Move 1 units right. Move 3 units down. Move 4 units right. Move 2 units up. Move 5 units right. Move 10 units left. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units up. Move 3 units up. Move 6 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 3 units up.\n2. Move 3 units up.\n3. Move 6 units down.\n\nIf we follow these steps, we will end up at the starting point. Therefore, the correct answer is A: Yes"
+  },
+  {
+    "input": "Move 1 units up. Move 5 units down. Move 4 units down. Move 3 units left. Move 5 units left. Move 4 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units left. Move 2 units left. Move 2 units left. Move 3 units up. Move 8 units right. Move 3 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units up. Move 5 units down. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units down. Move 3 units down. Move 3 units left. Move 1 units up. Move 3 units right. Move 5 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "So, the",
+    "correct": false,
+    "gen_text": " Move 3 units down.\nB: Move 3 units left.\nC: Move 1 units up.\nD: Move 3 units right.\nE: Move 5 units up.\n\nDid you return to the starting point?\n\nA: No, I did not return to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nSo, the"
+  },
+  {
+    "input": "Move 1 units down. Move 1 units left. Move 2 units right. Move 2 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "B: Move 1 units left",
+    "correct": false,
+    "gen_text": " Move 1 units down.\nB: Move 1 units left.\nC: Move 2 units right.\nD: Move 2 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 1 units down.\nB: Move 1 units left.\nC: Move 2 units right.\nD: Move 2 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA: Move 1 units down.\nB: Move 1 units left"
+  },
+  {
+    "input": "Move 4 units right. Move 1 units up. Move 4 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 4 units right.\nB: Move 1 units up.\nC: Move 4 units left.\nD: Move 1 units down.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 4 units right.\nB) Move 1 units up.\nC) Move 4 units left.\nD) Move 1 units down.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 2 units left. Move 5 units down. Move 2 units right. Move 5 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 2 units left.\nB: Move 5 units down.\nC: Move 2 units right.\nD: Move 5 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 2 units left.\nB) Move 5 units down.\nC) Move 2 units right.\nD) Move 5 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 4 units left. Move 3 units down. Move 3 units right. Move 4 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 4 units left.\nB: Move 3 units down.\nC: Move 3 units right.\nD: Move 4 units left.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 4 units left\nB) Move 3 units down\nC) Move 3 units right\nD) Move 4 units left\nE) Return to the starting point\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving 4 units left, then"
+  },
+  {
+    "input": "Move 1 units right. Move 5 units up. Move 5 units down. Move 2 units up. Move 2 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) It is two",
+    "correct": false,
+    "gen_text": " Move 1 unit right.\nB: Move 5 units up.\nC: Move 5 units down.\nD: Move 2 units up.\nE: Move 2 units left.\nF: Return to the starting point.\n\nWhat is the final position of the square?\n\nA) It is in the same position as it was before the sequence of moves.\nB) It is one unit to the right of its original position.\nC) It is five units up from its original position.\nD) It is five units down from its original position.\nE) It is two"
+  },
+  {
+    "input": "Move 4 units left. Move 2 units up. Move 5 units right. Move 3 units down. Move 1 units left. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units left.\nB: Move 2 units up.\nC: Move 5 units right.\nD: Move 3 units down.\nE: Move 1 units left.\nF: Move 1 units up.\nG: Move 4 units left.\nH: Move 2 units up.\nI: Move 5 units right.\nJ: Move 3 units down.\nK: Move 1 units left.\nL: Move 1 units up.\nM: Move 4 units left.\nN: Move 2 units up.\nO: Move "
+  },
+  {
+    "input": "Move 5 units up. Move 5 units up. Move 1 units left. Move 1 units right. Move 10 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units left. Move 4 units left. Move 4 units left. Move 5 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 3 units left.\nB: Move 4 units left.\nC: Move 4 units left.\nD: Move 5 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 3 units left.\nB) Move 4 units left.\nC) Move 4 units left.\nD) Move 5 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the player moving "
+  },
+  {
+    "input": "Move 2 units down. Move 5 units right. Move 5 units left. Move 3 units left. Move 3 units right. Move 2 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 2 units down.\nB: Move 5 units right.\nC: Move 5 units left.\nD: Move 3 units left.\nE: Move 3 units right.\nF: Move 2 units up.\nG: Move 2 units down.\nH: Move 5 units right.\nI: Move 5 units left.\nJ: Move 3 units left.\nK: Move 3 units right.\nL: Move 2 units up.\nM: Move 2 units down.\nN: Move 5 units right.\nO: Move "
+  },
+  {
+    "input": "Move 5 units up. Move 3 units up. Move 2 units up. Move 4 units right. Move 4 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The final position is the same as the",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 5 units up.\n2. Move 3 units up.\n3. Move 2 units up.\n4. Move 4 units right.\n5. Move 4 units down.\n\nThe final position is the same as the"
+  },
+  {
+    "input": "Move 5 units right. Move 2 units up. Move 4 units up. Move 3 units right. Move 2 units right. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 3 units down. Move 2 units left. Move 2 units right. Move 7 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units right. Move 2 units right. Move 3 units right. Move 3 units down. Move 5 units up. Move 9 units left. Move 2 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units right. Move 5 units down. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "The third move is to move 2 units right, which takes",
+    "correct": false,
+    "gen_text": " Yes, I did return to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is the correct answer?\n\nA: Yes, I did return to the starting point.\n\nExplanation:\n\nThe first move is to move 2 units right, which takes us to the position (1, 5).\nThe second move is to move 5 units down, which takes us to the position (1, 0).\nThe third move is to move 2 units right, which takes"
+  },
+  {
+    "input": "Move 5 units right. Move 1 units up. Move 3 units right. Move 3 units up. Move 2 units left. Move 6 units left. Move 4 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units up. Move 1 units up. Move 5 units down. Move 2 units down. Move 5 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units right. Move 1 units down. Move 3 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 5 units right.\nB: Move 1 units down.\nC: Move 3 units down.\nD: Move 5 units right.\nE: Move 1 units down.\nF: Move 3 units down.\nG: Move 5 units right.\nH: Move 1 units down.\nI: Move 3 units down.\nJ: Move 5 units right.\nK: Move 1 units down.\nL: Move 3 units down.\nM: Move 5 units right.\nN: Move 1 units down.\nO: Move "
+  },
+  {
+    "input": "Move 4 units down. Move 3 units right. Move 3 units left. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 3 units right.\nC: Move 3 units left.\nD: Move 4 units up.\nE: Return to the starting point.\n\nWhat is the next step in the sequence?\n\nA) Move 4 units down.\nB) Move 3 units right.\nC) Move 3 units left.\nD) Move 4 units up.\nE) Return to the starting point.\n\nThe correct answer is E) Return to the starting point.\n\nExplanation:\nThe sequence starts with the following steps:"
+  },
+  {
+    "input": "Move 3 units up. Move 5 units right. Move 2 units down. Move 4 units down. Move 4 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 5 units left. Move 4 units right. Move 1 units left. Move 5 units up. Move 4 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units right. Move 4 units left. Move 3 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 4 units right.\n2. Move 4 units left.\n3. Move 3 units left.\n\nThe final position is the same as the starting position, so the answer is A."
+  },
+  {
+    "input": "Move 2 units up. Move 3 units right. Move 4 units down. Move 5 units right. Move 8 units left. Move 2 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E: No, I did not return to the starting point",
+    "correct": false,
+    "gen_text": " Move 2 units up\nB: Move 3 units right\nC: Move 4 units down\nD: Move 5 units right\nE: Move 8 units left\nF: Move 2 units up\n\nDid you return to the starting point?\n\nA: Yes, I returned to the starting point.\n\nB: No, I did not return to the starting point.\n\nC: No, I did not return to the starting point.\n\nD: No, I did not return to the starting point.\n\nE: No, I did not return to the starting point."
+  },
+  {
+    "input": "Move 2 units left. Move 3 units left. Move 3 units right. Move 3 units up. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 4 units left. Move 5 units up. Move 2 units up. Move 5 units down. Move 4 units right. Move 3 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units up. Move 4 units down. Move 3 units up. Move 2 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units right. Move 3 units up. Move 3 units left. Move 1 units up. Move 3 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units right.\nB: Move 3 units up.\nC: Move 3 units left.\nD: Move 1 units up.\nE: Move 3 units left.\nF: Move 1 units down.\nG: Move 3 units left.\nH: Move 1 units down.\nI: Move 3 units left.\nJ: Move 1 units down.\nK: Move 3 units left.\nL: Move 1 units down.\nM: Move 3 units left.\nN: Move 1 units down.\nO: Move "
+  },
+  {
+    "input": "Move 3 units up. Move 5 units left. Move 2 units down. Move 5 units right. Move 1 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "What is the correct answer",
+    "correct": false,
+    "gen_text": " Move 3 units up.\nB: Move 5 units left.\nC: Move 2 units down.\nD: Move 5 units right.\nE: Move 1 units down.\n\nDid you return to the starting point?\n\nA: Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nWhat is the correct answer"
+  },
+  {
+    "input": "Move 4 units right. Move 2 units down. Move 5 units left. Move 2 units down. Move 1 units right. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units right.\nB: Move 2 units down.\nC: Move 5 units left.\nD: Move 2 units down.\nE: Move 1 units right.\nF: Move 4 units up.\nG: Move 2 units down.\nH: Move 5 units left.\nI: Move 2 units down.\nJ: Move 1 units right.\nK: Move 4 units up.\nL: Move 2 units down.\nM: Move 5 units left.\nN: Move 2 units down.\nO: Move "
+  },
+  {
+    "input": "Move 1 units right. Move 3 units left. Move 2 units up. Move 1 units up. Move 3 units left. Move 5 units up. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 3 units right. Move 1 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 3 units right.\nC: Move 1 units left.\nD: Move 4 units down.\nE: Move 3 units right.\nF: Move 1 units left.\nG: Move 4 units down.\nH: Move 3 units right.\nI: Move 1 units left.\nJ: Move 4 units down.\nK: Move 3 units right.\nL: Move 1 units left.\nM: Move 4 units down.\nN: Move 3 units right.\nO: Move "
+  },
+  {
+    "input": "Move 5 units right. Move 3 units left. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "B: No, you did",
+    "correct": true,
+    "gen_text": " Move 5 units right.\nB: Move 3 units left.\nC: Move 5 units down.\nD: Did you return to the starting point?\n\nWhat is the correct answer?\n\nA: No, you did not return to the starting point.\nB: No, you did not return to the starting point.\nC: No, you did not return to the starting point.\nD: Yes, you returned to the starting point.\n\nWhat is the correct answer?\n\nA: No, you did not return to the starting point.\nB: No, you did"
+  },
+  {
+    "input": "Move 4 units left. Move 5 units right. Move 1 units right. Move 1 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 2 units down. Move 5 units right. Move 2 units right. Move 4 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units up. Move 2 units up. Move 4 units right. Move 2 units left. Move 3 units down. Move 2 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 1 unit up.\nB: Move 2 units up.\nC: Move 4 units right.\nD: Move 2 units left.\nE: Move 3 units down.\nF: Move 2 units right.\nG: Move 1 unit up.\nH: Move 2 units up.\nI: Move 4 units right.\nJ: Move 2 units left.\nK: Move 3 units down.\nL: Move 2 units right.\nM: Move 1 unit up.\nN: Move 2 units up.\nO: Move "
+  },
+  {
+    "input": "Move 3 units up. Move 4 units left. Move 4 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is the correct answer?\n\nA: Yes, I returned to the starting point.\n\nExplanation:\n\nThe steps are:\n\n1. Move 3 units up.\n2. Move 4 units left.\n3. Move 4 units left.\n\nIf we follow these steps, we will end up at the starting point. Therefore, the correct answer is A: Yes"
+  },
+  {
+    "input": "Move 1 units left. Move 4 units down. Move 5 units left. Move 5 units up. Move 4 units left. Move 10 units right. Move 1 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units left. Move 1 units right. Move 3 units down. Move 2 units right. Move 3 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 3 units left.\nB: Move 1 units right.\nC: Move 3 units down.\nD: Move 2 units right.\nE: Move 3 units up.\nF: Move 3 units left.\nG: Move 1 units right.\nH: Move 3 units down.\nI: Move 2 units right.\nJ: Move 3 units up.\nK: Move 3 units left.\nL: Move 1 units right.\nM: Move 3 units down.\nN: Move 2 units right.\nO: Move "
+  },
+  {
+    "input": "Move 1 units up. Move 2 units right. Move 5 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "D) Return to the starting point",
+    "correct": false,
+    "gen_text": " Move 1 unit up.\nB: Move 2 units right.\nC: Move 5 units down.\nD: Return to the starting point.\n\nWhat is the next step in this sequence?\n\nA) Move 1 unit up.\nB) Move 2 units right.\nC) Move 5 units down.\nD) Return to the starting point.\n\nThe correct answer is D) Return to the starting point.\n\nTo return to the starting point, we need to move 5 units down, which is the last step in the sequence. Therefore, the correct answer is"
+  },
+  {
+    "input": "Move 5 units up. Move 3 units up. Move 5 units down. Move 2 units left. Move 2 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units down. Move 4 units right. Move 4 units left. Move 3 units up. Move 3 units left. Move 3 units right. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "O: Move",
+    "correct": false,
+    "gen_text": " Move 4 units down.\nB: Move 4 units right.\nC: Move 4 units left.\nD: Move 3 units up.\nE: Move 3 units left.\nF: Move 3 units right.\nG: Move 4 units down.\nH: Move 4 units right.\nI: Move 4 units left.\nJ: Move 3 units up.\nK: Move 3 units left.\nL: Move 3 units right.\nM: Move 4 units down.\nN: Move 4 units right.\nO: Move "
+  },
+  {
+    "input": "Move 3 units up. Move 4 units up. Move 3 units right. Move 3 units left. Move 2 units up. Move 1 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units left. Move 2 units right. Move 3 units right. Move 5 units right. Move 9 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 1 units down. Move 3 units left. Move 2 units left. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": false,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units right. Move 2 units up. Move 5 units down. Move 1 units left. Move 1 units down. Did you return to the starting point?",
+    "target": "No",
+    "predicted": "What is the correct answer",
+    "correct": false,
+    "gen_text": " Move 3 units right.\nB: Move 2 units up.\nC: Move 5 units down.\nD: Move 1 units left.\nE: Move 1 units down.\n\nDid you return to the starting point?\n\nA: Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE: No, I did not return to the starting point.\n\nWhat is the correct answer"
+  },
+  {
+    "input": "Move 2 units up. Move 5 units right. Move 5 units left. Move 2 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "D) Move 2 units down",
+    "correct": false,
+    "gen_text": " Move 2 units up\nB: Move 5 units right\nC: Move 5 units left\nD: Move 2 units down\nE: Return to the starting point\n\nWhat is the next step?\n\nA) Move 2 units up\nB) Move 5 units right\nC) Move 5 units left\nD) Move 2 units down\nE) Return to the starting point\n\nWhat is the next step?\n\nA) Move 2 units up\nB) Move 5 units right\nC) Move 5 units left\nD) Move 2 units down\n"
+  },
+  {
+    "input": "Move 4 units left. Move 2 units left. Move 1 units down. Move 6 units right. Move 1 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 4 units right. Move 4 units right. Move 3 units right. Move 3 units left. Move 8 units left. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  },
+  {
+    "input": "Move 3 units right. Move 5 units left. Move 4 units up. Move 3 units down. Move 4 units up. Move 2 units right. Move 5 units down. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "E",
+    "correct": false,
+    "gen_text": " Move 3 units right.\nB: Move 5 units left.\nC: Move 4 units up.\nD: Move 3 units down.\nE: Move 4 units up.\nF: Move 2 units right.\nG: Move 5 units down.\nH: Did you return to the starting point?\n\nA: Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: No, I did not return to the starting point.\nD: No, I did not return to the starting point.\nE"
+  },
+  {
+    "input": "Move 1 units right. Move 3 units up. Move 3 units down. Move 4 units down. Move 5 units left. Move 4 units right. Move 4 units up. Did you return to the starting point?",
+    "target": "Yes",
+    "predicted": "A: Yes, I returned to the starting point",
+    "correct": true,
+    "gen_text": " Yes, I returned to the starting point.\nB: No, I did not return to the starting point.\nC: I don't know.\nD: I don't care.\n\nWhat is your answer?\nA: Yes, I returned to the starting point."
+  }
+]

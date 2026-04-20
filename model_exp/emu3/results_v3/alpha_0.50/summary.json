@@ -1,0 +1,30 @@
+{
+  "alpha": 0.5,
+  "condition": "early",
+  "target_layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "model": "Emu3-Chat",
+  "method": "per-layer DiffMean axes, partial removal (v3)",
+  "tasks": {
+    "navigate": {
+      "group": "spatial",
+      "accuracy": 0.0,
+      "n_examples": 250,
+      "n_correct": 0
+    },
+    "boolean_expressions": {
+      "group": "control",
+      "accuracy": 0.188,
+      "n_examples": 250,
+      "n_correct": 47
+    }
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "method": "multitask_probe_intervention",
+  "spatial_tasks": [
+    "navigate",
+    "relative_position"
+  ],
+  "nonspatial_tasks": [
+    "boolean_expressions",
+    "causal_judgement"
+  ],
+  "n_probe": 40,
+  "n_eval": 100,
+  "best_cv_layer": 4,
+  "best_loto_layer": null,
+  "best_loto_mean": 0.0,
+  "good_layers": [],
+  "probe_accuracies": {
+    "L0": {
+      "cv_accuracy": 0.8875,
+      "cv_std": 0.14334181176474645,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L4": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L8": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L12": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L16": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L20": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L24": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L28": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L32": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L36": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L40": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    },
+    "L44": {
+      "cv_accuracy": 1.0,
+      "cv_std": 0.0,
+      "loto": {
+        "navigate": 0.0,
+        "relative_position": 0.0,
+        "boolean_expressions": 0.0,
+        "causal_judgement": 0.0
+      },
+      "loto_mean": 0.0
+    }
+  },
+  "results": [
+    {
+      "condition": "baseline",
+      "alpha": 0,
+      "layers": [],
+      "navigate": 0.57,
+      "relative_position": 0.62,
+      "boolean_expressions": 0.84,
+      "causal_judgement": 0.55
+    },
+    {
+      "condition": "best_LOTO_L4",
+      "alpha": 1.0,
+      "layers": [
+        4
+      ],
+      "navigate": 0.57,
+      "relative_position": 0.62,
+      "boolean_expressions": 0.84,
+      "causal_judgement": 0.55
+    },
+    {
+      "condition": "best_LOTO_L4",
+      "alpha": 2.0,
+      "layers": [
+        4
+      ],
+      "navigate": 0.57,
+      "relative_position": 0.62,
+      "boolean_expressions": 0.84,
+      "causal_judgement": 0.55
+    },
+    {
+      "condition": "best_LOTO_L4",
+      "alpha": 3.0,
+      "layers": [
+        4
+      ],
+      "navigate": 0.57,
+      "relative_position": 0.72,
+      "boolean_expressions": 0.84,
+      "causal_judgement": 0.55
+    }
+  ]
+}
